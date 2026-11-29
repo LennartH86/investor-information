@@ -1,18 +1,18 @@
 # Energiekontor (EKT.DE)
-_Aktualisiert: 25.11.2026 | Zeitraum: 18.11.2026 – 25.11.2026_
+_Aktualisiert: 29.11.2026 | Zeitraum: 22.11.2026 – 29.11.2026_
 
 ## Portfolio-Analyse
 - **Position:** 90 Aktien
 - **Kaufkurs (Ø):** 39,00 EUR
-- **Aktueller Kurs:** 20,00 EUR
-- **Marktwert:** 1800,00 EUR
-- **Unrealisierter G/V:** -1733,47 EUR (-49,06%)
-- **Portfolioanteil:** 1,02%
+- **Aktueller Kurs:** 18,00 EUR
+- **Marktwert:** 1620,00 EUR
+- **Unrealisierter G/V:** -1913,47 EUR (-54,15%)
+- **Portfolioanteil:** 0,91%
 - **Dividenden erhalten:** 0,00 EUR
-- **Bewertung:** Der Kurs ist in der Berichtswoche weiter von 20,90 EUR auf 20,00 EUR gefallen (-4,3%), die Position liegt damit inzwischen fast 49% unter dem Einstandskurs. Neue Primärmeldungen im Zeitraum 18.–25.11.2026 wurden nicht gefunden; die Woche stand weiterhin im Schatten der Anfang/Mitte November bekannt gewordenen massiven Gewinnwarnung (EBT-Prognose 2026 von 40–60 Mio. EUR auf nur noch 5–10 Mio. EUR gesenkt, Grund: verspätete Netzanschlusstermine für schottische Windprojekte, teils erst 2029–2032). Eine für 2025 vorgeschlagene, auf 1,00 EUR je Aktie verdoppelte Dividende entspricht auf aktuellem Kursniveau rechnerisch ca. 5% Rendite, ihre Fortsetzung für 2026 ist angesichts der eingebrochenen Ergebnisprognose aber fraglich. Solange keine offizielle Bestätigung/Einordnung des Guidance-Cuts durch das Unternehmen und keine Stabilisierung des Kurses erkennbar sind, bleibt Halten die naheliegende Einschätzung; für risikoaverse Anleger ist angesichts der fortgesetzten Abwärtsbewegung auch ein Reduzieren der Position vertretbar. Ein Nachkauf erscheint verfrüht.
+- **Bewertung:** Der Kurs ist in der Berichtswoche weiter von 20,00 EUR auf 18,00 EUR gefallen (-10%), die Position liegt damit inzwischen über 54% unter dem Einstandskurs. Neue Primärmeldungen im engeren Zeitraum 22.–29.11.2026 wurden nicht gefunden; der Kurs bleibt weiterhin unter dem Druck der Anfang/Mitte November bekannt gewordenen massiven Gewinnwarnung (EBT-Prognose 2026 von 40–60 Mio. EUR auf nur noch 5–10 Mio. EUR gesenkt, Grund: verspätete Netzanschlusstermine für schottische Windprojekte, teils erst 2029–2032). Eine für 2025 vorgeschlagene, auf 1,00 EUR je Aktie verdoppelte Dividende hätte auf dem Kursniveau vor dem Einbruch rechnerisch eine auffällige Rendite ergeben, ihre Fortsetzung für 2026 ist angesichts der eingebrochenen Ergebnisprognose aber weiterhin fraglich und könnte ganz entfallen. Der fortgesetzte, beschleunigte Kursrückgang ohne erkennbare stabilisierende Nachrichten spricht gegen einen Nachkauf; für die bestehende Position bleibt angesichts des bereits hohen Verlusts Halten die naheliegende Einschätzung, ein Reduzieren zur Risikobegrenzung ist angesichts der Dynamik ebenfalls vertretbar.
 
 ## Aktuelle Meldungen
-- Im engeren Berichtszeitraum (18.–25.11.2026) wurden keine neuen Energiekontor-Pressemitteilungen gefunden; die Nachrichtenlage wird weiterhin von der Anfang November bekannt gewordenen Gewinnwarnung dominiert.
+- Im engeren Berichtszeitraum (22.–29.11.2026) wurden keine neuen Energiekontor-Pressemitteilungen gefunden; die Nachrichtenlage wird weiterhin von der Anfang November bekannt gewordenen Gewinnwarnung dominiert, und der Kurs ist in der Berichtswoche weiter gefallen.
 - 03.11.2026: Energiekontor und MPC richten gemeinsam eine direkte Stromversorgung ("Wind Park to Production Site") für K+S ein.
 - 05.11.2026: Inbetriebnahme der Windparks Elsdorf-Frankeshoven und Elsdorf-Tollhausen plangemäß; positiver Ergebnisbeitrag für das Geschäftsjahr 2026 erwartet. Die Stadt Elsdorf hat die Anlagen vollständig übernommen, Energiekontor bleibt für technische und kaufmännische Betriebsführung langfristig eingebunden.
 - 12.11.2026: Neun-Monats-Update 2026 – Projekte mit insgesamt rund 609 MW befanden sich zum 30.09.2026 im Bau oder hatten Financial Close erreicht; in Großbritannien liegen aktualisierte Netzanschlussangebote für sieben schottische Windprojekte (über 350 MW) vor, mit vorgeschlagenen Anschlussterminen zwischen 2029 und 2032.
@@ -23,7 +23,7 @@ _Aktualisiert: 25.11.2026 | Zeitraum: 18.11.2026 – 25.11.2026_
 - Mai 2026 (Q1-Bericht): Szabo bekräftigte, das Unternehmen sei weiterhin gut positioniert, die Jahresziele 2026 wie geplant zu erreichen (vor dem späteren Guidance-Cut).
 - Februar 2026: Im Zusammenhang mit der Inbetriebnahme des Windparks Oederquart betonte Szabo die Bedeutung von Repowering für die Ausbauziele erneuerbarer Energien in Deutschland.
 - März 2026: Zur Finanzierung des Repowering-Windparks Donstorf verwies Szabo auf ein Umfeld mit eingeschränkter Planungssicherheit.
-- Kein aktuelles CEO-Interview zu den jüngsten Entwicklungen (Guidance-Cut) in der Recherche gefunden; weitere Einordnung über IR-Seite oder Wirtschaftspresse empfohlen.
+- Kein aktuelles CEO-Interview zu den jüngsten Entwicklungen (Guidance-Cut, Kursrückgang) in der Recherche gefunden; weitere Einordnung über IR-Seite oder Wirtschaftspresse empfohlen.
 
 ## Finanzielles
 - FY2025: EBT 40,5 Mio. EUR; Vorschlag einer auf 1,00 EUR je Aktie verdoppelten Dividende (ca. 35% des Bilanzgewinns der Energiekontor AG), beschlossen auf der HV am 27.05.2026.
@@ -31,7 +31,7 @@ _Aktualisiert: 25.11.2026 | Zeitraum: 18.11.2026 – 25.11.2026_
 - Ursprüngliche FY2026-Prognose: EBT 40–60 Mio. EUR, zuletzt im Mai 2026 (Q1) und laut Quartr auch im August 2026 (H1) bestätigt ("from today's perspective, this range remains achievable").
 - Im Zeitraum um den 12.11.2026 wurde diese Prognose laut mehreren Drittquellen auf 5–10 Mio. EUR gesenkt – eine erhebliche Abwärtsrevision, die weiterhin nicht abschließend anhand einer vollständig einsehbaren Primärquelle (offizielle Energiekontor-Mitteilung) verifiziert werden konnte.
 - Laufender Aktienrückkauf seit Juli 2025, zuletzt im Februar 2026 mit Käufen berichtet.
-- Marktkapitalisierung lag zum 31.03.2026 bei ca. 531 Mio. EUR (vor dem jüngsten Kursrückgang); beim aktuellen Kurs von 20,00 EUR entsprechend deutlich niedriger.
+- Marktkapitalisierung lag zum 31.03.2026 bei ca. 531 Mio. EUR (vor dem jüngsten Kursrückgang); beim aktuellen Kurs von 18,00 EUR entsprechend deutlich niedriger.
 - Aktionärsstruktur (Factsheet 02/2026): Gründer Dr. Bodo Wilkens und Günter Lammers halten je 25,5%, Union Investment 3,0%.
 
 ## Strategie & Ausblick
