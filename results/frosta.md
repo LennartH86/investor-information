@@ -1,19 +1,19 @@
-# FRoSTA (NAZ.DE)
-_Aktualisiert: 25.11.2026 | Zeitraum: 18.11.2026 – 25.11.2026_
+# FRoSTA (NLM.DE)
+_Aktualisiert: 29.11.2026 | Zeitraum: 22.11.2026 – 29.11.2026_
 
 ## Portfolio-Analyse
 - **Position:** 15 Aktien
 - **Kaufkurs (Ø):** 97,40 EUR
-- **Aktueller Kurs:** 104,50 EUR
-- **Marktwert:** 1567,50 EUR
-- **Unrealisierter G/V:** +97,95 EUR (+6,67%)
+- **Aktueller Kurs:** 105,75 EUR
+- **Marktwert:** 1586,25 EUR
+- **Unrealisierter G/V:** +116,70 EUR (+7,94%)
 - **Portfolioanteil:** 0,89%
 - **Dividenden erhalten:** 0,00 EUR
-- **Bewertung:** Der Kurs legte im Berichtszeitraum wieder leicht von 104,00 EUR auf 104,50 EUR zu und liegt damit gut 6,7% über dem Einstandskurs von 97,40 EUR; belastbare aktuelle KGV-/KBV-Kennzahlen und eine Dividendenrendite ließen sich weiterhin nicht zuverlässig ermitteln, und in der Position wurden bislang keine Dividenden vereinnahmt. Die operative Datenlage bleibt uneinheitlich: Drittanbieter-Zusammenfassungen (Quartr) zum H1 2026 nennen eine Umsatzprognose für das Gesamtjahr von 9–17%, während die ursprüngliche Vorstandsprognose (Februar 2026) weiterhin 4–9% nennt. Da im Berichtszeitraum keine neuen kursrelevanten Unternehmensmeldungen auftauchten und sich der Kurs nur geringfügig erholte, erscheint **Halten** weiterhin am sinnvollsten.
+- **Bewertung:** Der Kurs legte im Berichtszeitraum weiter von 104,50 EUR auf 105,75 EUR zu und liegt damit knapp 7,9% über dem Einstandskurs von 97,40 EUR; belastbare aktuelle KGV-/KBV-Kennzahlen und eine Dividendenrendite ließen sich weiterhin nicht zuverlässig ermitteln, und in der Position wurden bislang keine Dividenden vereinnahmt. Die operative Datenlage bleibt uneinheitlich: Drittanbieter-Zusammenfassungen (Quartr) zum H1 2026 nennen eine Umsatzprognose für das Gesamtjahr von 9–17%, während die ursprüngliche Vorstandsprognose (Februar 2026) weiterhin 4–9% nennt. Da im Berichtszeitraum keine neuen kursrelevanten Unternehmensmeldungen auftauchten und sich der Kurs nur moderat weiter erholte, erscheint **Halten** weiterhin am sinnvollsten.
 
 ## Aktuelle Meldungen
-- Im Berichtszeitraum (18.11.–25.11.2026) wurde keine neue eigenständige Pressemitteilung von FRoSTA gefunden; die Finanzkalender-Seite von frosta-ag.com listet für November 2026 weiterhin keinen Termin.
-- Der Aktienkurs legte im Berichtszeitraum leicht von 104,00 EUR auf 104,50 EUR zu, ohne dass sich dafür eine konkrete neue Nachrichtenlage identifizieren ließ.
+- Im Berichtszeitraum (22.11.–29.11.2026) wurde keine neue eigenständige Pressemitteilung von FRoSTA gefunden; die Finanzkalender-Seite von frosta-ag.com listet für November 2026 weiterhin keinen Termin.
+- Der Aktienkurs legte im Berichtszeitraum weiter von 104,50 EUR auf 105,75 EUR zu, ohne dass sich dafür eine konkrete neue Nachrichtenlage identifizieren ließ.
 - Der bereits zuvor gefundene ad-hoc-news.de-Artikel zu einem neuen Produkt ("Frosta Pfannengerichte Gemüse Pfanne", ein fleischfreies Pfannengericht) bleibt die jüngste auffindbare Produktmeldung; ein Datum um den 7. November 2026 erscheint plausibel, ist aber weiterhin nicht sicher verifiziert.
 - Keine Hinweise auf eine neue Übernahme oder einen neuen Großinvestor im Berichtszeitraum; die Meldung zu Verhandlungen mit Nestlé über italienische Tiefkühlmarken (lebensmittelpraxis.de) bleibt ohne verifizierbares aktuelles Datum und wurde 2026 nicht erneut bestätigt.
 
