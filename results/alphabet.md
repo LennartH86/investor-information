@@ -1,53 +1,49 @@
 # Alphabet (GOOGL)
-_Aktualisiert: 26.11.2026 | Zeitraum: 19.11.2026 – 26.11.2026_
+_Aktualisiert: 01.12.2026 | Zeitraum: 24.11.2026 – 01.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 41,20586 Aktien
 - **Kaufkurs (Ø):** 235,73 EUR
-- **Aktueller Kurs:** 248,30 EUR
-- **Marktwert:** 10.231,42 EUR
-- **Unrealisierter G/V:** +515,89 EUR (+5,31%)
-- **Portfolioanteil:** 5,80%
-- **Dividenden erhalten:** 0 EUR
-- **Bewertung:** The share price edged up again this week (from 244.95 EUR to 248.30 EUR, +1.4%), lifting the unrealized gain from +3.89% to +5.31% and continuing the recovery from the sharp post-Q3-earnings selloff in late October; reliable, up-to-date P/E or P/B figures could not be verified through the research performed, and no dividend income is recorded for this position in the available data. Given continued double-digit revenue growth, a 31.8% operating margin, a record Google Cloud backlog (~561 bn USD), and management's confirmation that 2027 capex will "increase significantly," **Hold** remains the reasonable stance; the negative Q3 free cash flow and unresolved questions around AI-spending ROI and Search monetization still warrant monitoring before any top-up.
+- **Aktueller Kurs:** 270,00 EUR
+- **Marktwert:** 11.125,58 EUR
+- **Unrealisierter G/V:** +1.410,05 EUR (+14,51%)
+- **Portfolioanteil:** 6,13%
+- **Dividenden erhalten:** 16,46 EUR
+- **Bewertung:** Der Kurs hat sich seit der letzten Aktualisierung (248,30 EUR) kräftig erholt und steht jetzt bei 270,00 EUR, womit sich der unrealisierte Gewinn von +5,31% auf +14,51% verbessert hat; die Erholung von der scharfen Post-Q3-Verkaufswelle Ende Oktober setzt sich damit fort. Belastbare, aktuelle KGV/KBV-Kennzahlen konnten in der Recherche nicht verifiziert werden, die erste nennenswerte Dividende (16,46 EUR netto) ist nun erfasst. Angesichts des weiterhin zweistelligen Umsatzwachstums, einer 31,8%-Operating-Margin, eines Rekord-Cloud-Backlogs (~568 Mrd. USD) und der für 2027 nochmals deutlich steigenden Capex-Pläne bleibt **Halten** die angemessene Einschätzung; der negative freie Cashflow in Q3 und offene Fragen zur Monetarisierung von Search/KI rechtfertigen weiterhin Zurückhaltung bei einem Aufstocken.
 
 ## Aktuelle Meldungen
-- No new company-specific press release dated within the 19–26 November 2026 window could be confirmed directly from Alphabet's investor relations site; most coverage continues to trace back to the Q3 2026 earnings report (28 October 2026) and its aftermath.
-- Google reportedly launched a new "Gemini for desktop" app with a dedicated keyboard shortcut for launching the assistant; one source linked a roughly 1.7% share-price gain to the announcement, with GOOG quoted at 279.20 USD as of 18 November 2026.
-- Some aggregator sources (FourWeekMBA) referenced a "Gemini 4 Hydrogen" model with new pricing and benchmark claims; these could not be verified against an official Google source and should be treated with caution.
-- The mandatory convertible preferred stock dividend was payable 15 November 2026 (record date 1 November); the regular common stock dividend is scheduled for payment on 14 December 2026 (record date 7 December) — not yet reflected as received for this position.
-- Ongoing legal/regulatory backdrop (antitrust and privacy scrutiny of Alphabet's advertising and Search businesses) continues, carried over from prior weeks with no materially new development confirmed for this specific window.
+- Kein neues, unternehmensspezifisches Pressestatement innerhalb des Fensters 24.11.–01.12.2026 konnte direkt über Alphabets Investor-Relations-Seite verifiziert werden; die Berichterstattung bezieht sich weiterhin überwiegend auf die Q3-2026-Zahlen (28. Oktober 2026) und deren Nachwirkungen.
+- Die Aktie erholte sich im November deutlich von der Verkaufswelle nach den Q3-Zahlen; ein Kursstand von 295,77 USD am 13. November und 279,20 USD am 18. November wurden berichtet, wobei die Kursbewegungen teils mit dem neuen "Gemini for Desktop"-Angebot in Verbindung gebracht wurden.
+- Einige Aggregator-Quellen (FourWeekMBA) erwähnen ein "Gemini 4 Hydrogen"-Modell mit neuen Preisen und Benchmark-Angaben; dies konnte nicht über eine offizielle Google-Quelle verifiziert werden und sollte mit Vorsicht behandelt werden.
+- Die Dividende auf die Mandatory Convertible Preferred Stock wurde am 15. November 2026 ausgezahlt (Stichtag 1. November); die reguläre Dividende auf Stammaktien ist für den 14. Dezember 2026 vorgesehen (Stichtag 7. Dezember).
+- Der regulatorische Hintergrund (Kartellrecht- und Datenschutzprüfungen rund um Werbe- und Suchgeschäft) bleibt unverändert bestehen, ohne für dieses Fenster neu bestätigte materielle Entwicklung.
 
 ## Management
-- CEO Sundar Pichai's run of 2026 public appearances continues to be referenced across outlets (Cheeky Pint podcast, Fortune, BBC, ppc.land), with recurring themes: defending the roughly 180 bn USD 2026 capex budget against "AI bubble" criticism, citing a compute "supply crunch," and acknowledging "elements of irrationality" in current AI-investment markets while maintaining Google must compete at the frontier.
-- No new, date-specific Pichai statement for the 19–26 November 2026 window was identified; the items above largely carry over from earlier 2026 reporting (February, April, and undated BBC coverage).
-- CFO Anat Ashkenazi reiterated on the Q3 earnings call that capital expenditures are expected to "increase significantly" in 2027, with further detail promised on the Q4 2026 earnings call.
-- The previously reported departure of long-time AI researcher Jeff Dean and other personnel exits continue to be read by the market as a signal of competitive pressure on AI talent; no new management departures were identified this week.
+- CEO Sundar Pichais fortlaufende öffentliche Auftritte 2026 (u. a. Cheeky-Pint-Podcast, Fortune, BBC, ppc.land) drehen sich weiterhin um die Verteidigung des rund 180-Mrd.-USD-Capex-Budgets 2026 gegen "AI-Bubble"-Kritik, einen angesprochenen Compute-Lieferengpass und das Eingeständnis "irrationaler Elemente" im aktuellen KI-Investitionsmarkt.
+- Für das Fenster 24.11.–01.12.2026 wurde keine neue, datierte Pichai-Aussage identifiziert; die oben genannten Punkte stammen weiterhin aus früherer 2026-Berichterstattung.
+- CFO Anat Ashkenazi bekräftigte im Q3-Earnings-Call, dass die Investitionsausgaben 2027 "deutlich steigen" sollen, mit weiteren Details beim Q4-2026-Call.
+- Der bereits zuvor berichtete Abgang von KI-Forscher Jeff Dean und weiterer Personalwechsel wird vom Markt weiterhin als Signal für Wettbewerbsdruck bei KI-Talenten gewertet; keine neuen Management-Abgänge in diesem Zeitraum identifiziert.
 
 ## Finanzielles
-- Q3 2026 (reported 28 October 2026) remains the most recently reported quarter: revenue of $127.6 bn (+25% YoY, 13th consecutive quarter of double-digit growth); operating income +30% YoY at a 31.8% operating margin; net income fell to $26.17 bn (vs. $34.98 bn a year earlier), partly due to an $8.7 bn valuation loss on equity investments; diluted EPS of $2.12 vs. $2.87 a year earlier, below analyst expectations of roughly $3.01.
-- Google Cloud revenue more than doubled to $30.71 bn (vs. $15.16 bn a year earlier), with operating income rising to $11.12 bn (vs. $3.59 bn); the Cloud backlog stands at roughly $561 bn. Advertising's share of total revenue fell to 64.3% from 72.5% a year earlier as Cloud and AI-driven revenue grew faster.
-- Google Services grew 11% to $96.30 bn; Search & other grew 12% to $63.35 bn and YouTube ads grew 9% to $11.21 bn, though both reportedly came in below some analyst expectations.
-- Q3 capex was $51.36 bn (vs. $23.95 bn a year earlier); free cash flow was negative at approximately -$9.07 bn (vs. +$24.55 bn a year earlier). Full-year 2026 capex guidance is cited as roughly $175–185 bn, with management confirming a further significant increase for 2027.
-- For the portfolio position: market value 10.231,42 EUR, unrealized gain +515,89 EUR (+5,31%), no dividend income recorded. Reliable, verified current P/E or P/B figures could not be confirmed through the research performed.
+- Q3 2026 (veröffentlicht 28. Oktober 2026) bleibt das zuletzt berichtete Quartal: Umsatz 127,6 Mrd. USD (+25% YoY, 13. Quartal in Folge mit zweistelligem Wachstum); operatives Ergebnis +30% YoY bei 31,8% Operating-Margin; Nettogewinn sank auf 26,2 Mrd. USD (vs. 34,9 Mrd. USD im Vorjahr), u. a. wegen eines Bewertungsverlusts von 8,7 Mrd. USD auf Aktienbeteiligungen; verwässertes EPS 2,12 USD vs. Analystenerwartung von rund 3,01 USD.
+- Google Cloud-Umsatz mehr als verdoppelt auf 30,7 Mrd. USD (103% YoY), mit einem Auftragsbestand (Backlog) von rund 568 Mrd. USD (davon 560,8 Mrd. USD Cloud). Google Services wuchsen um 11% auf 96,3 Mrd. USD, Search & Other um 12% auf 63,4 Mrd. USD.
+- Operativer Cashflow betrug 42,3 Mrd. USD gegenüber Capex von 51,4 Mrd. USD, der freie Cashflow war mit rund -9,1 Mrd. USD negativ.
+- Capex-Ausblick für 2026 wird uneinheitlich berichtet (175–185 Mrd. USD laut einigen Quellen, 195–205 Mrd. USD laut anderen); für 2027 wird ein nochmals deutlich höherer Wert avisiert, Details sollen beim Q4-Call folgen.
+- Für die Portfolioposition: Marktwert 11.125,58 EUR, unrealisierter Gewinn +1.410,05 EUR (+14,51%), erfasste Dividende 16,46 EUR netto. Belastbare, verifizierte aktuelle KGV-/KBV-Werte konnten in der Recherche nicht bestätigt werden.
 
 ## Strategie & Ausblick
-- Alphabet continues to push AI product rollout across its stack, including the new "Gemini for desktop" app, continued iteration on Gemini model generations, and the Gemini Enterprise Agent Platform for enterprise "agentic AI," alongside its proprietary TPU chip lineup (TPU 8i Max and 8tx systems announced 9 November 2026).
-- The roughly $32 bn Wiz acquisition (unconditional EU antitrust clearance confirmed, called the largest acquisition in Google's 28-year history by one source) and the roughly $4.8 bn Intersect acquisition (data center and energy infrastructure) remain the dominant 2026 M&A items; H1 2026 acquisition spending was reported at roughly $33.7 bn, though the breakdown by deal is not fully disclosed.
-- Management has flagged that 2027 capital expenditures will "increase significantly" beyond the already elevated 2026 level (~$175–185 bn guided), to be detailed further on the Q4 2026 earnings call.
-- Points to watch: the trajectory of Search and advertising revenue growth; the impact of further-rising 2027 capex on free cash flow; adoption and competitiveness of new TPU systems and newer Gemini models (including unverified "Gemini 4 Hydrogen" claims); progress of ongoing antitrust and privacy proceedings; and possible further valuation swings on Alphabet's equity holdings (e.g., Anthropic).
+- Alphabet treibt den KI-Produktrollout über den gesamten Stack weiter voran, u. a. mit der neuen "Gemini for Desktop"-App, weiteren Gemini-Modellgenerationen und der Gemini Enterprise Agent Platform für Unternehmens-KI, flankiert von der eigenen TPU-Chipreihe (TPU 8i Max und 8tx, vorgestellt am 9. November 2026).
+- Die rund 32-Mrd.-USD-Wiz-Übernahme (von der EU-Kommission bedingungslos freigegeben, laut einer Quelle die größte Übernahme in Googles 28-jähriger Geschichte) und die rund 4,8-Mrd.-USD-Intersect-Übernahme (Rechenzentren/Energieinfrastruktur) bleiben die dominierenden M&A-Themen 2026; die H1-2026-Akquisitionsausgaben wurden auf rund 33,7 Mrd. USD geschätzt, ohne vollständige Aufschlüsselung nach Einzeldeal.
+- Das Management hat signalisiert, dass die Investitionsausgaben 2027 nochmals "deutlich" über das bereits hohe 2026-Niveau steigen sollen, mit weiteren Details beim Q4-2026-Call.
+- Beobachtungspunkte: Entwicklung von Search- und Werbeumsatz, Auswirkung weiter steigender 2027-Capex auf den freien Cashflow, Wettbewerbsfähigkeit neuer TPU-Systeme und neuerer Gemini-Modelle (inkl. unverifizierter "Gemini 4 Hydrogen"-Angaben), Fortschritt laufender Kartell- und Datenschutzverfahren sowie mögliche weitere Bewertungsschwankungen bei Alphabets Aktienbeteiligungen (z. B. Anthropic).
 
 ## Quellen
 - [FourWeekMBA – Alphabet (GOOGL) Ticker Hub, updated 16 November 2026](https://fourweekmba.com/google-stock/)
-- [The Motley Fool – Why Alphabet Stock Just Popped](https://www.fool.com/investing/2026/09/11/why-alphabet-stock-just-popped/)
-- [StockStory – Alphabet (GOOGL) stock is up, what you need to know](https://stockstory.org/us/stocks/nasdaq/googl/news/why-up-down/alphabet-googl-stock-is-up-what-you-need-to-know-2)
 - [9to5Google – Alphabet Q3 2026 earnings](https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/)
-- [SEC/Alphabet 8-K Exhibit 99.1 – Q3 2026 Results](https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm)
 - [TechPowerUp – Alphabet Announces Q3 2026 Results, Revenue at USD 127.6 Billion](https://www.techpowerup.com/354262/alphabet-announces-q3-2026-results-revenue-at-usd-127-6-billion)
 - [NY1/AP – Google misses revenue expectations, Alphabet stock sinks in early after-hours trading](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/28/google-misses-revenue-expectations-alphabet-stock-sinks-in-early-after-hours-trading)
-- [2026 Q3 Earnings Call Transcript (PDF)](https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf)
+- [letsdatascience – Alphabet says AI drives highest search query growth in five years](https://letsdatascience.com/news/alphabet-says-ai-drives-highest-search-query-growth-in-five-b90f4816)
 - [Cheeky Pint – The history and future of AI at Google, with Sundar Pichai](https://cheekypint.transistor.fm/31)
 - [ppc.land – Sundar Pichai's candid take on AI, Search latency, and Google's $180bn bet](https://ppc.land/sundar-pichais-candid-take-on-ai-search-latency-and-googles-180bn-bet/)
-- [Fortune – Google CEO Sundar Pichai says AI spending still makes sense despite bubble fears](https://dc.fortune.com/2026/02/19/google-ceo-sundar-pichai-says-ai-spending-still-makes-sense-despite-bubble-fears/)
 - [FourWeekMBA – Alphabet Spent ~$33.7 Billion on Acquisitions in H1 2026](https://fourweekmba.com/ai-alphabet-h1-2026-acquisition-spend-wiz-enterprise-cloud-moat/)
 - [Alphabet Announces Agreement to Acquire Intersect to Advance U.S. Energy Innovation – abc.xyz Investor Relations](https://abc.xyz/investor/news/news-details/2025/Alphabet-Announces-Agreement-to-Acquire-Intersect-to-Advance-U-S--Energy-Innovation-2025-DVIuVDM9wW/)
