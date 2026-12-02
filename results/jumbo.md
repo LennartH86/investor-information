@@ -1,48 +1,51 @@
 # Jumbo S.A. (BELA.AT)
-_Updated: 27.11.2026 | Period: 20.11.2026 – 27.11.2026_
+_Updated: 02.12.2026 | Period: 25.11.2026 – 02.12.2026_
 
 ## Portfolio Analysis
 - **Position:** 50 shares
 - **Average purchase price:** 23.74 EUR
-- **Current price:** 26.78 EUR
-- **Market value:** 1339.00 EUR
-- **Unrealized gain/loss:** +144.13 EUR (+12.06%)
-- **Portfolio weight:** 0.75%
+- **Current price:** 27.18 EUR
+- **Market value:** 1359.00 EUR
+- **Unrealized gain/loss:** +164.13 EUR (+13.74%)
+- **Portfolio weight:** 0.74%
 - **Dividends received:** 25.87 EUR
-- **Assessment:** No reliable, current P/E or P/B figure surfaced in research, but H1 2026 net profit grew ~3% on ~4–5% sales growth and the company kept FY2026 guidance of roughly 5% sales growth and €310–320 million net profit, suggesting steady (if unspectacular) earnings momentum behind the +12.06% price gain. With an extraordinary €1/share cash distribution paid from 20 November 2026 (total 2026 distributions ~€2.20/share) on top of continued expansion (Romania, Moldova, Canada), the combination of growth and shareholder returns supports a Hold/Add stance rather than Reduce.
+- **Assessment:** No fresh P/E figure surfaced this week, but the underlying business remains solid: H1 2026 net profit grew roughly 3% on 4–5% sales growth, FY2026 guidance (~5% sales growth, €310–320 million net profit) was reiterated, and monthly trading updates through November continued to show high-single-digit to double-digit sales growth in Greece and Cyprus. Combined with a zero-debt balance sheet and sizeable 2026 cash distributions (~€2.20/share in aggregate), the +13.74% unrealized gain looks well supported by fundamentals rather than purely sentiment-driven, which favors Hold/Add over Reduce at current levels.
 
 ## Recent News
-- Extraordinary gross cash distribution of €1.00 per share, with payment starting 20 November 2026 (ex-dividend date 16 November, record date 17 November 2026); combined with earlier payouts, total 2026 cash distributions reach about €2.20 per share (~€295.6 million in aggregate), per Cyprus Mail.
-- Cyprus subsidiary sales rose about 8% over the first ten months of 2026 (Cyprus Mail, 5 Nov 2026).
-- Company reiterated plans to open its first stores in Moldova and Canada (Toronto) before the end of 2026, alongside a newly extended e-commerce presence in Hungary.
-- One source (Stockopedia headline) references a share sale and purchase agreement with Eurobank involving a subsidiary named "Herald 2" and a planned merger absorbing "Herald Greece 2"; deal terms and dates could not be confirmed in this research and should be treated as unverified.
+- Cyprus Mail (5 Nov 2026) reported Cyprus subsidiary sales up about 15% for the period, with the company noted as absorbing higher costs while sustaining growth; an earlier release in the same window cited Cyprus sales up roughly 8% over the first ten months of 2026 (figures from different outlets are not fully reconciled).
+- A Stockopedia brief headlined "Greek retailer Jumbo sales rise by 24% in November" could not be dated with certainty (the year was not confirmed in the snippet) and should be treated as unverified until corroborated.
+- No company-specific press release dated within the 25.11.2026–02.12.2026 review window was found; Jumbo's monthly sales updates are typically issued early in the following month, so a late-November/December trading update may not yet be public.
+- BALFIN Group partnership (announced May 2026) to bring the Jumbo brand into six new markets (Ukraine, Georgia, Armenia, Azerbaijan, Kazakhstan, Uzbekistan) remains the most significant recent strategic development, though it predates this review period.
 
 ## Management
-- Research returned conflicting/ambiguous CEO information: a Simply Wall St profile lists Konstantina Demiri as CEO of Jumbo S.A., but no 2026 interview or management commentary specific to this company could be confirmed in the search results.
-- Note: several search results for "Jumbo CEO" actually referred to the unrelated Dutch supermarket chain Jumbo (CEO Jesper Højer, appointed 1 January 2026) — these were excluded from this report as they concern a different company.
-- No current information found on Jumbo S.A. board or senior management changes in the review period.
+- CEO is listed as Konstantina Demiri in third-party aggregator profiles (Simply Wall St), reportedly in the role for roughly 9.5 years; no new 2026 interview or management commentary specific to Jumbo S.A. could be confirmed in this week's research.
+- No current information found on board or senior management changes during the review period.
 
 ## Financials
-- H1 2026 results (published ~21–26 September 2026): sources vary on exact revenue — one puts group sales at €519.26 million (+4.42% YoY), another cites ~€590 million (+4%); net profit was reported at approximately €120.6–121 million, up roughly 3% YoY.
-- Gross margin reportedly declined ~33 basis points to 53.5%, attributed to cost/margin pressure in the Romanian market.
-- FY2026 guidance maintained at approximately 5% sales growth and €310–320 million net profit.
-- A separate figure cites projected 2026 shareholder payouts of about €157.56 million, up ~20% from 2025 (subject to AGM approval); this appears inconsistent with the ~€295.6 million total distribution figure reported elsewhere, and the discrepancy could not be resolved from available sources.
-- Next scheduled report date is unclear: one source lists 20 November 2026, another lists April 2027 for full-year results; it could not be confirmed whether a November 2026 release has already occurred.
+- Most recent reported period remains H1 2026 (released ~21–26 September 2026): group sales figures vary by source — €519.26 million (+4.42% YoY) per one aggregator versus ~€590 million (+4%) per another — with net profit of approximately €120.6–121 million, up roughly 3% YoY.
+- Gross margin reportedly declined about 33 basis points to 53.5%, attributed to cost/margin pressure in the Romanian market.
+- FY2026 budget/guidance: sales growth of approximately 5% and net profit of €310–320 million, maintained as of the most recent updates found.
+- Balance sheet strength (zero bank borrowing, high liquidity) continues to be cited as a key support for the expansion strategy and shareholder distributions.
+- No new quarterly or annual results were identified as published within the 25.11.2026–02.12.2026 window; the next full-year 2026 report is expected around April 2027 based on prior-year reporting patterns.
 
 ## Strategy & Outlook
-- Continued international expansion: first stores planned in Moldova and Canada before end of 2026, plus new online presence in Hungary.
-- Pre-agreed acquisition of a large (60,000 sqm) "Giga" distribution center in Romania, described as part of a strategic priority to strengthen regional supply-chain infrastructure.
-- Management continues to frame 2026 as an "investment and growth programme" year, balancing capital expenditure with sizeable shareholder distributions (ordinary + extraordinary dividends).
+- International expansion continues via the BALFIN Group partnership (six new markets: Ukraine, Georgia, Armenia, Azerbaijan, Kazakhstan, Uzbekistan) and existing franchise growth in Israel and Canada (Fox Group).
+- Logistics investment ongoing: planned acquisition of a 60,000 sqm "Giga" distribution center in Romania, with total distribution-center investment expected to exceed €95 million over the next three years.
+- Greece, roughly 60% of group business, is expected to see a transitional 2027 for new store openings, with the next four Greek stores in preparation and targeted to open from 2028.
+- Management continues to frame 2026 as a year balancing continued capital investment (store ownership, logistics, new-market entry) with substantial shareholder cash returns.
 
 ## Sources
-- [Brief: Jumbo Says November Sales Up Aprox. 7.0% YoY – Stockopedia](https://www.stockopedia.com/share-prices/jumbo-sa-ATH:BELA/news/brief-jumbo-says-november-sales-up-aprox-7-0-yo-y-019e6dc0-3b4d-72ee-b635-014f209ef762/)
+- [Brief: Greek retailer Jumbo sales rise by 24% in November – Stockopedia](https://www.stockopedia.com/share-prices/jumbo-sa-ATH:BELA/news/brief-greek-retailer-jumbo-sales-rise-by-24-in-november-019e6d13-c3a9-700d-95f2-8dbb5a7c0b40/)
 - [Jumbo absorbs higher costs as Cyprus sales rise 15 per cent – Cyprus Mail](https://cyprus-mail.com/2026/11/05/jumbo-absorbs-higher-costs-as-cyprus-sales-rise-15-per-cent)
 - [Jumbo lines up new Cyprus store as profit reaches €120.6m – Cyprus Mail](https://cyprus-mail.com/2026/09/25/jumbo-lines-up-new-cyprus-store-as-profit-reaches-e120-6m)
-- [Cyprus shoppers keep Jumbo sales growing in August – Cyprus Mail](https://cyprus-mail.com/2026/09/03/cyprus-shoppers-keep-jumbo-sales-growing-in-august)
-- [Jumbo S.A. earnings release filing – financialreports.eu](https://financialreports.eu/filings/jumbo-sa/earnings-release/2026/37899261/)
-- [Jumbo S.A. (ATH:BELA) Q2 2026 earnings summary – allinvestview.com](https://www.allinvestview.com/earnings/BELA.AT/q2-2026/)
+- [Jumbo maintains 2026 outlook as sales recover from conflict – Cyprus Mail](https://cyprus-mail.com/2026/07/16/jumbo-to-return-e161-million-to-shareholders-throughout-2026)
+- [Jumbo's brand enters six new markets, deal with BALFIN Group – Protothema](https://en.protothema.gr/2026/05/26/jumbos-brand-enters-six-new-markets-deal-with-balfin-group/)
+- [Jumbo expands with BALFIN Group to enter six new markets – Kiprinform](https://www.kiprinform.com/en/cyprus_news/jumbo-expands-with-balfin-group-to-enter-six-new-markets/)
 - [Jumbo S.A. H1 2026 earnings summary – Quartr](https://quartr.com/companies/jumbo-s-a_15933)
-- [Jumbo S.A. earnings call summary – Investing.com](https://ng.investing.com/equities/jumbo-earnings)
+- [Jumbo (BELA) H1 2026 earnings call summary – Quartr](https://quartr.com/events/jumbo-s-a-bela-h1-2026_F90ztWqk)
+- [Jumbo S.A. (BELA.AT) Q2 2026 earnings summary – allinvestview.com](https://www.allinvestview.com/earnings/BELA.AT/q2-2026/)
+- [Jumbo S.A. earnings release filing – financialreports.eu](https://financialreports.eu/filings/jumbo-sa/earnings-release/2026/37899261/)
 - [Jumbo outlines 2026 outlook ahead of shareholder meeting – Cyprus Mail](https://cyprus-mail.com/2026/02/04/jumbo-outlines-2026-outlook-ahead-of-shareholder-meeting)
-- [Jumbo S.A. management profile – Simply Wall St](https://simplywall.st/stocks/us/retail/otc-jums.y/jumbo/management)
+- [Jumbo: EUR 320 million profit in 2025, dividend EUR 0.7 – Euro2day](https://www.euro2day.gr/en/article/2348218/jumbo-eur-320-million-profit-in-2025-dividend-eur)
+- [Jumbo S.A. management profile – Simply Wall St](https://simplywall.st/stocks/gr/retail/ath-bela/jumbo-shares/management)
 - [Jumbo S.A. news listing – Stockopedia](https://www.stockopedia.com/share-prices/jumbo-sa-ATH:BELA/news/)
