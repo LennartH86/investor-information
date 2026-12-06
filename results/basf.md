@@ -1,44 +1,47 @@
-# BASF (BAS.DE)
-_Aktualisiert: 02.12.2026 | Zeitraum: 25.11.2026 – 02.12.2026_
+# BASF SE (BAS.DE)
+_Aktualisiert: 06.12.2026 | Zeitraum: 29.11.2026 – 06.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 50 Aktien
-- **Kaufkurs (Ø):** 44.25 EUR
-- **Aktueller Kurs:** 50.50 EUR
-- **Marktwert:** 2525.00 EUR
-- **Unrealisierter G/V:** +297.16 EUR (+13.34%)
-- **Portfolioanteil:** 1.38%
-- **Dividenden erhalten:** 165.66 EUR
-- **Bewertung:** Der Kurs hat in der Berichtswoche leicht von rund 51,00 EUR auf 50,50 EUR nachgegeben, notiert aber weiterhin deutlich über dem Einstandskurs (+13,34%). Mit der im Oktober angehobenen EBITDA-Prognose (7,4–7,8 Mrd. EUR für 2026), der laufenden Dividendenzahlung und dem aktiven Aktienrückkaufprogramm bleibt die fundamentale Lage solide; belastbare aktuelle KGV-/KBV-Werte lagen in der Recherche nicht vor. Angesichts des guten Kursverlaufs seit Kauf, der stabilen Ausschüttungspolitik und der laufenden Portfoliobereinigung erscheint ein Halten der Position weiterhin sinnvoll; eine Aufstockung böte sich vor allem bei weiteren Kursrückgängen an.
+- **Kaufkurs (Ø):** 44,25 EUR
+- **Aktueller Kurs:** 51,10 EUR
+- **Marktwert:** 2555,00 EUR
+- **Unrealisierter G/V:** +327,16 EUR (+14,69%)
+- **Portfolioanteil:** 1,40%
+- **Dividenden erhalten:** 165,66 EUR
+- **Bewertung:** Die Position liegt mit knapp +15% deutlich im Plus; BASF hat die Gewinnprognose 2026 im Jahresverlauf bereits zweimal angehoben (zuletzt auf 7,4–7,8 Mrd. EUR EBITDA vor Sondereinflüssen), was die Kursentwicklung seit dem Erstkauf im Juni 2024 stützt. Angesichts der laufenden Portfoliobereinigung (Coatings-Verkauf, mögliche Agrar-IPO, Kostenprogramm „CoreShift") und einer soliden Dividendenhistorie erscheint ein Halten der Position weiterhin sinnvoll; ein deutliches Aufstocken sollte die Entwicklung der Evonik-Gespräche und der China-Investitionen abwarten.
 
 ## Aktuelle Meldungen
-- Eine BASF-Pressemitteilung mit Datum im Berichtszeitraum (25.11.–02.12.2026) konnte in der Recherche nicht identifiziert werden; die jüngsten auffindbaren Unternehmensmeldungen stammen aus dem Zeitraum um den Capital Markets Day (23./24.11.2026) sowie dem Q3-Bericht (28.10.2026).
-- BASF treibt die Portfoliobereinigung weiter voran: Der Verkauf des Mining-Solutions-Geschäfts an SNF (vereinbart 12.11., Closing voraussichtlich ab Januar 2027) sowie frühere Verkäufe (u. a. Optical-Brighteners-Geschäft an Catexel, Closing 02.03.2026) bleiben die zuletzt wesentlichen Transaktionen.
-- Die im September 2026 gemeldeten Sondierungsgespräche mit der RAG-Stiftung zu einer möglichen Übernahme von Evonik wurden am 19.11.2026 offiziell beendet; BASF stellt seither Kapitaldisziplin und Aktionärsrückgaben in den Vordergrund.
-- BASF prüft laut Meldung vom 21.09.2026 weiterhin einen möglichen MDI-Produktionskomplex in Dahej, Indien (fortgeschrittene Machbarkeitsstudie, Industriegrundstück bereits gesichert).
+- Im unmittelbaren Berichtszeitraum (29.11.–06.12.2026) wurden keine großen eigenständigen Pressemitteilungen gefunden; die jüngste bedeutende Meldung war der Capital-Markets-Day/die Strategie-Aktualisierung vom 24.11.2026 ("Winning Ways"), kurz vor dem Betrachtungszeitraum.
+- Anfang Dezember 2026 veröffentlichte BASF eine technische Trade-News zu einem neuen Formulierungskonzept für aschefreie Mehrbereichs-Hydraulikflüssigkeiten (01.12.2026) – operative, aber nicht kursrelevante Meldung.
+- Ende November 2026 erhielt BASF am Standort Ludwigshafen eine RFNBO-Zertifizierung für aus erneuerbarem Wasserstoff produziertes Ammoniak (26.11.2026).
 
 ## Management
-- CEO Dr. Markus Kamieth leitete am 23./24.11.2026 den Capital Markets Day in Ludwigshafen mit der Konzern-Keynote; aus der laufenden Berichtswoche liegen keine neuen Einzelinterviews vor.
-- Dr. Livio Tedeschi präsentierte beim Capital Markets Day separat die Strategie der Agrarsparte im Hinblick auf den für Mitte 2027 angepeilten Teilbörsengang.
-- Kamieth äußerte sich in mehreren Interviews im Jahresverlauf 2026 zur China-Strategie ("Doubling down on China – die richtige Entscheidung") sowie zur Lage der deutschen Industrie; zum 01.01.2026 übernahm er zudem den Vorsitz des europäischen Chemieverbands Cefic.
+- CEO Dr. Markus Kamieth bekräftigte in einem Interview mit Xinhua (04.03.2026), dass das Engagement in China "die richtige Entscheidung" sei; der China-Umsatzanteil (aktuell rund 13%) soll mit dem Hochlauf des Verbundstandorts Zhanjiang auf 15–20% steigen.
+- Kamieth ist seit 01.01.2026 Präsident des europäischen Chemieverbands Cefic (Nachfolge von Ilham Kadri/Syensqo).
+- In einem Statement erläuterte Kamieth die Beweggründe für Sondierungsgespräche über eine mögliche Kombination mit Evonik; eine Entscheidung steht weiterhin aus.
+- In früheren Interviews (u. a. Handelsblatt) sprach Kamieth von der "schwierigsten Phase seit 25 Jahren" für die deutsche Chemieindustrie, betonte aber, dass Ludwigshafen weiterhin der größte Investitionsstandort des Konzerns bleibe.
 
 ## Finanzielles
-- Die im Rahmen des Q3-Berichts (28.10.2026) angehobene Jahresprognose 2026 für das EBITDA vor Sondereinflüssen (7,4–7,8 Mrd. EUR) wurde im Berichtszeitraum nicht weiter angepasst.
-- Q1 2026: Umsatz 16.020 Mio. EUR (Vorjahr: 16.509 Mio. EUR), EBITDA 2.186 Mio. EUR (Vorjahr: 2.070 Mio. EUR), Ergebnis je Aktie 1,06 EUR (Vorjahr: 0,91 EUR).
-- Das laufende Aktienrückkaufprogramm (bis zu 1 Mrd. EUR, bis Ende April 2027) läuft unverändert weiter; zudem wurden Anleihen/Darlehen mit einem Nominalvolumen von 1,6 Mrd. EUR vorzeitig zurückgezahlt.
-- Für 2026–2029 plant BASF Sachinvestitionen von rund 13 Mrd. EUR, davon ca. 3 Mrd. EUR im Jahr 2026; die neue Isocyanat-Anlage in Geismar, Louisiana, soll 2026 in Betrieb gehen.
+- Q1 2026 (veröffentlicht 30.04.2026): EBITDA vor Sondereinflüssen 2.186 Mio. EUR (Vorjahr 2.070 Mio. EUR), EBIT 1.261 Mio. EUR, Ergebnis je Aktie 1,06 EUR (Vorjahr 0,91 EUR); Umsatz 16.020 Mio. EUR (−488 Mio. EUR ggü. Vorjahr).
+- Q2 2026: Ergebnisse übertrafen die Markterwartungen; Prognose wurde auf 6,9–7,7 Mrd. EUR EBITDA vor Sondereinflüssen angehoben.
+- Q3 2026 (veröffentlicht 28.10.2026): Nach einem besser als erwarteten Quartal wurde die Jahresprognose erneut angehoben, auf 7,4–7,8 Mrd. EUR EBITDA vor Sondereinflüssen.
+- Für 2026–2029 plant BASF Sachinvestitionen von rund 13 Mrd. EUR, davon rund 3 Mrd. EUR allein für 2026.
 
 ## Strategie & Ausblick
-- Mit dem endgültigen Rückzug vom Evonik-Angebot (19.11.) rückt die Kapitalrückgabe an Aktionäre stärker in den Vordergrund der Kapitalallokationsstrategie "Winning Ways".
-- Die Vorbereitung des geplanten Teilbörsengangs der Agrarsparte bleibt zentraler strategischer Baustein; BASF hat dafür Citi, Deutsche Bank, Goldman Sachs und J.P. Morgan als Global Coordinators mandatiert, IPO-Ziel ist Mitte 2027.
-- Die laufende Portfoliobereinigung (Mining-Solutions-Verkauf an SNF, frühere Geschäftsverkäufe) sowie die geprüfte MDI-Investition in Indien setzen den Fokus auf das Kerngeschäft und mögliches selektives Wachstum in Asien fort.
-- BASF hält an der verstärkten China-Ausrichtung fest (Zhanjiang-Verbundstandort), mit einem erwarteten Anstieg des China-Umsatzanteils von aktuell rund 13 % auf 15–20 %.
+- Mit dem neuen Programm "CoreShift" sollen die Nettokassenkosten (cash fixed costs) im Kerngeschäft bis 2029 gegenüber 2024 um bis zu 20% gesenkt werden.
+- Die Beschichtungssparte (Coatings) wurde Ende Juni 2026 wie geplant an Carlyle veräußert; die Umweltkatalysator- und Metallhandelssparte wurde im September 2026 in "Metivo" umbenannt.
+- Für die Agrarsparte (Agricultural Solutions) wird eine Börsenreife (IPO) bis Mitte 2027 angestrebt; die Übernahme von AgBiTech wurde am 31.03.2026 abgeschlossen.
+- BASF prüft den Bau einer MDI-Anlage in Indien (Industriegrundstück in Dahej, Gujarat gesichert) und hat im November 2026 eine rund 1 Mrd. USD teure MDI-Anlage in Geismar, USA, eingeweiht – die bislang größte eigenständige BASF-Investition in Nordamerika.
+- Sondierungsgespräche über eine mögliche Kombination mit Evonik laufen weiter; Ausgang offen.
 
 ## Quellen
-- [Capital Markets Day 2026 – basf.com](https://www.basf.com/global/en/investors/calendar-and-publications/calendar/2026/capital-markets-day)
-- [Latest information on a possible combination of BASF and Evonik – basf.com](https://www.basf.com/global/en/evonik)
-- [Business & Financial News | October 28, 2026 – Q3 2026 Ergebnis](https://www.basf.com/global/en/media/news-releases/2026/10/p-26-180)
-- [Wirtschaftspresse | 22. Januar 2026 – basf.com](https://www.basf.com/global/de/media/news-releases/2026/01/p-26-013)
-- [Interview: BASF CEO says doubling down on China "right decision" – People's Daily](https://en.people.cn/n3/2026/0304/c90000-20431113.html)
-- [BASF Report 2025 – Material Investments – report.basf.com](https://report.basf.com/2025/en/combined-managements-report/fundamentals-of-the-group/strategy/material-investments-and-portfolio-measures/material-investments.html)
-- [BASF Portfolio Optimization – basf.com](https://www.basf.com/global/de/investors/basf-at-a-glance/strategy/portfolio-optimization)
+- [BASF Business & Financial News, 24.11.2026 – Winning Ways / CoreShift](https://www.basf.com/global/en/media/news-releases/2026/11/p-26-200)
+- [BASF Trade News, 01.12.2026 – Hydraulikflüssigkeiten](https://www.basf.com/cn/en/media/news-releases/asia-pacific/2026/11/apac-26-137)
+- [BASF Q3 2026 Ergebnisse, 28.10.2026](https://www.basf.com/ch/de/media/news-releases/2026/BASF-Gruppe-im-dritten-Quartal-2026)
+- [Boersen-Zeitung – BASF hebt Gewinnprognose erneut an](https://www.boersen-zeitung.de/unternehmen-branchen/basf-hebt-gewinnprognose-erneut-an)
+- [Interview: BASF CEO says doubling down on China "right decision" (Xinhua/People's Daily, 04.03.2026)](https://en.people.cn/n3/2026/0304/c90000-20431113.html)
+- [RTÉ/Reuters – BASF seeks more cost cuts as 2026 profit could slip (27.02.2026)](https://www.rte.ie/news/business/2026/0227/1560716-basf-seeks-more-cost-cuts-as-2026-profit-could-slip)
+- [BASF – Markus Kamieth neuer Vorsitzender von Cefic (06.01.2026)](https://www.basf.com/nl/nl/media/News-BASF-NL/Markus-Kamieth-nieuwe-voorzitter-van-Cefic)
+- [BASF – Latest information on a possible combination of BASF and Evonik](https://www.basf.com/global/en/evonik)
+- [BASF Investoren – Investitionsstrategie](https://www.basf.com/global/de/investors/basf-at-a-glance/strategy/investments)
