@@ -1,47 +1,53 @@
-# SpaceX (private)
-_Updated: 02.12.2026 | Period: 25.11.2026 – 02.12.2026_
+# SpaceX
+_Aktualisiert: 06.12.2026 | Zeitraum: 29.11.2026 – 06.12.2026_
 
-## Portfolio Analysis
+## Portfolio-Analyse
 - **Position:** 8 shares
-- **Average purchase price:** 126.17 EUR
-- **Current price:** 125.88 EUR
-- **Market value:** 1007.04 EUR
-- **Unrealized gain/loss:** -2.30 EUR (-0.23%)
-- **Portfolio weight:** 0.55%
-- **Dividends received:** 0 EUR
-- **Assessment:** Note for context: SpaceX actually completed an IPO on Nasdaq (ticker SPCX) in June 2026, so shares are now priced off public market quotes rather than a pure pre-IPO/secondary mark, though reported market caps have swung widely since listing (roughly $1.6T to $2.7T depending on source and date). The position has recovered most of last week's drawdown and is now essentially flat versus the average purchase price (-0.23%), and as expected for a company that only recently went public, no dividend has been paid. Given the small 0.55% portfolio weight, continued heavy AI-related capital commitments (xAI, Cursor), and still-volatile post-IPO valuation, Hold remains the more reasonable stance over Add or Reduce at this time.
+- **Kaufkurs (Ø):** 126.17 EUR
+- **Aktueller Kurs:** 120.74 EUR
+- **Marktwert:** 965.92 EUR
+- **Unrealisierter G/V:** -43.42 EUR (-4.30%)
+- **Portfolioanteil:** 0.53%
+- **Dividenden erhalten:** 0 EUR
+- **Bewertung:** Note: research indicates SpaceX actually completed an IPO on Nasdaq (ticker SPCX) in June 2026 at $135/share, so by the time of the first purchase here (15.10.2026) the position likely tracks the listed/secondary SPCX share rather than a purely private pre-IPO instrument; the ~126 EUR average cost roughly matches the $135 offer price once converted, and the current ~121 EUR price is consistent with reports that SPCX has traded somewhat below its IPO price after an initial post-listing spike to a much higher valuation. Given the heavy ongoing cash burn on Starship/Starlink/AI expansion and analyst expectations of large future capital needs, the ~4% unrealized loss looks like normal post-IPO volatility rather than a fundamental problem; holding seems reasonable, with any addition sized cautiously given valuation uncertainty.
 
-## Recent News
-- No SpaceX-specific press release or major news item was found dated within the 25.11.2026–02.12.2026 window itself; the most recent confirmed items are from early-to-mid November 2026.
-- Starship Flight 15 (targeted for November 13, 2026, per VP of Launch Kiko Dontchev) launched but did not complete the planned booster/ship catch at the launch tower.
-- Falcon 9/Starlink launch cadence continued into November, with missions reported around November 7, 10 and 13; by early November SpaceX had launched over 13,000 Starlink satellites in total, with roughly 11,200 operational.
-- Board member Don Harrison stepped down from SpaceX's Board of Directors effective November 4, 2026, after more than a decade of service.
-- Coverage continues to note significant valuation swings for the newly public stock since the June 2026 IPO, with reports ranging from pullbacks to roughly $1.6T to marks as high as $1.9–2.7T.
+## Aktuelle Meldungen
+- SpaceX completed its IPO and began trading on Nasdaq under ticker "SPCX" around 12 June 2026, reportedly the largest IPO on record, selling new shares at $135 each.
+- SpaceX investor relations press release (25 Nov 2026), "SpaceX to Invest in the Next Generation of Americans," announcing the company will contribute one newly issued Class A share to each currently active "Trump Account."
+- Board member Don Harrison stepped down effective 4 Nov 2026 (announced via SpaceX IR release, 6 Nov 2026).
+- Q3 2026 results (SpaceX IR, October 2026) reported quarterly revenue of roughly $14.6 billion.
+- Continued operational cadence: ongoing Starlink satellite launches (e.g., a Falcon 9 mission adding 27 satellites) and further Starship test flights, including a flight carrying the first on-orbit test of a Starlink V3-class payload.
+- CNBC reporting (secondhand) that COO Gwynne Shotwell has gifted more than 2 million SpaceX shares, with recipients expected to receive them in December 2026.
 
 ## Management
-- Elon Musk gave an extended interview to investor Ron Baron on November 6, 2026 (published November 7), covering Tesla, SpaceX, Starship, and AI, including SpaceX's growing AI/compute ambitions.
-- Musk continues to frame SpaceX's future growth increasingly around AI and compute (space-based AI data centers, renting compute to AI labs), alongside the core launch and Starlink businesses.
-- No new management changes were identified in the current period beyond the previously reported departure of board member Don Harrison (effective November 4, 2026).
+- Elon Musk (CEO) made multiple high-profile 2026 appearances: Ron Baron Investment Conference (6 Nov 2026), a virtual appearance at the DealBook Summit, a long-form interview with The Economist, an interview with Sean Hannity, and remarks at Davos/WEF (Jan 2026) alongside BlackRock's Larry Fink.
+- Recurring themes in these interviews: SpaceX's AI ambitions (space-based AI data centers, renting compute capacity to Anthropic), the Starlink/Starship roadmap, and unconfirmed speculation about a possible SpaceX–Tesla merger raised at the DealBook Summit.
+- Gwynne Shotwell continues as President/COO; reported share gifting to employees/associates (see above) adds a governance/compensation data point worth monitoring.
+- Board change: Don Harrison's departure (effective 4 Nov 2026) was formally announced; no successor named in the sources found.
 
-## Financials
-- SpaceX's most recent reported results are Q3 2026 (via official investor-relations press release), its first quarterly report as a newly public company, showing revenue of roughly $14.6 billion, up about 161% year-over-year, driven by the AI/"Super Intelligence" segment and Connectivity (Starlink) growth.
-- Q2 2026 results showed Starlink reaching about 12.0 million subscribers and overall revenue growth of roughly 92% year-over-year across Space, Connectivity and AI segments.
-- SpaceX priced a $25 billion inaugural bond issuance in June 2026, alongside its IPO (which raised a reported $75–86 billion depending on source, at an initial valuation near $1.78 trillion).
-- Standardized P/E or P/B ratios are not meaningfully available: the company has only a few months of public trading history and is mid-integration of large all-stock acquisitions (xAI, Cursor), making comparable multiples unreliable at this stage.
+## Finanzielles
+- Valuation trajectory (per multiple secondary sources, figures vary and are not fully reconciled): ~$800B in a December 2025 insider secondary sale (~$421/share) → reported ~$1.25T mark in a Feb 2026 corporate round (Forge data) → IPO pricing implying ~$1.78T in June 2026 → a brief post-listing spike reported as high as ~$2.6T → ~$1.90T market cap calculated from a $139.75 close on 11 Nov 2026 (Dealroom); other reports describe the stock trading below its $135 IPO price in late 2026.
+- IPO proceeds reported between roughly $75B and $86.2B depending on the source; a $25B inaugural bond issuance was also completed in 2026.
+- Q3 2026 revenue reported at approximately $14.6 billion for the quarter (SpaceX IR).
+- Cumulative Starship program spending reported at roughly $15 billion to date, including about $3 billion in 2025 and approximately $0.9–1.0 billion in Q1 2026 alone (figures differ by source/translation).
+- One single-source report cites total Q2 2026 investment/capex around $18.4 billion, focused on AI and Starlink infrastructure; this figure is unconfirmed by a second source.
 
-## Strategy & Outlook
-- Starship development remains a near-term operational focus; SpaceX has reportedly invested roughly $15 billion into the Starship program to date, with large vehicle size seen as necessary to loft next-generation, full-size Starlink V3 satellites.
-- SpaceX is pursuing an increasingly AI/compute-centric strategy following its February 2026 acquisition of xAI (combined entity valued near $1.25 trillion at the time) and its subsequent all-stock acquisition of coding startup Cursor (reportedly ~$60 billion), positioning the company at the intersection of launch, satellite connectivity and AI infrastructure.
-- Musk has discussed deploying space-based AI data centers within roughly two years and has set an aggressive (and widely characterized as optimistic) timeline of around five years for a crewed Mars mission.
-- Speculative commentary points to potential further AI/semiconductor-related acquisition targets, though none beyond xAI and Cursor are confirmed.
+## Strategie & Ausblick
+- Heavy continued capital investment in Starship is aimed at enabling deployment of full-size Starlink V3 satellites, with V3 launches targeted to begin as early as the second half of 2026.
+- Reported target (via Ars Technica) of reaching weekly Starship launch cadence by early 2027, alongside ongoing FAA review of updated Starship flight trajectories and ocean safety/emergency zones.
+- Expansion beyond launch/satellite internet into AI infrastructure: reported all-stock acquisition of xAI (Feb 2026) and provision of compute capacity to Anthropic; Musk has described ambitions for SpaceX to act as a space-based AI "hyperscaler."
+- Analysts cited in press coverage expect SpaceX to require "hundreds of billions" of dollars in additional capital over time to fund Starship, Starlink, terrestrial cellular, and AI infrastructure build-out — a key risk factor for future dilution/valuation volatility.
+- Unconfirmed speculation (raised by Musk himself at the DealBook Summit) about a possible future SpaceX–Tesla merger should be treated as speculative until an official announcement.
 
-## Sources
-- [SpaceX Thanks Don Harrison for His Service on the Board (IR release)](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Thanks-Don-Harrison-for-His-Service-on-the-Board--2026-Si4CNaX_y_/default.aspx)
-- [Elon Musk's Full Ron Baron Interview 2026: Tesla, SpaceX, Starship, AI and More](https://teslanorth.com/2026/11/07/elon-musks-full-ron-baron-interview-2026-tesla-spacex-starship-ai-and-more)
-- [SpaceX Reports Third Quarter 2026 Results (IR release, PDF)](https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Reports-Third-Quarter-2026-Results.pdf)
-- [SpaceX Reports Second Quarter 2026 Results (IR release, PDF)](https://s21.q4cdn.com/184289198/files/doc_financials/2026/q2/SpaceX-Reports-Second-Quarter-2026-Results.pdf)
-- [Dealroom analysis: SpaceX IPO](https://dealroom.co/charts/spacex-ipo)
-- [SpaceX Announces Closing of Initial Public Offering (IR release)](https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Closing-of-Initial-Public-Offering-Including-Full-Exercise-of-Underwriters-Option-to-Purchase-Additional-Shares-2026-RgoR-Y1Vwh/default.aspx)
-- [SpaceX Announces Pricing of $25 Billion Inaugural Bond Issuance (IR release)](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Announces-Pricing-of-25-Billion-Inaugural-Bond-Issuance-2026-33VwNgsx3O/default.aspx)
-- [SpaceX valuation history (KeepTrack)](https://keeptrack.space/deep-dive/spacex-valuation-history)
-- [SpaceX at $15.5B/year growing 18% YoY (Sacra)](https://sacra.com/research/spacex-at-15b-yr-growing-18-yoy/)
+## Quellen
+- [SpaceX IR – To Invest in the Next Generation of Americans (25 Nov 2026)](https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94)
+- [SpaceX IR – Thanks Don Harrison for His Service on the Board](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Thanks-Don-Harrison-for-His-Service-on-the-Board--2026-Si4CNaX%5Fy%5F/default.aspx)
+- [SpaceX Reports Third Quarter 2026 Results (PDF)](https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Reports-Third-Quarter-2026-Results.pdf)
+- [SpaceX IR – Announces Pricing of $25 Billion Inaugural Bond Issuance](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Announces-Pricing-of-25-Billion-Inaugural-Bond-Issuance-2026-33VwNgsx3O/default.aspx)
+- [Dealroom – SpaceX IPO analysis (November 2026)](https://dealroom.co/charts/spacex-ipo)
+- [Fortune – SpaceX IPO plan 2026, secondary offering, $800B valuation](https://fortune.com/2025/12/13/spacex-ipo-plan-2026-secondary-offering-insider-share-sale-800-billion-valuation)
+- [Fortune – Musk, space-based AI data centers, SpaceX hyperscaler, Starship](https://fortune.com/2026/02/06/elon-musk-space-based-ai-data-centers-spacex-hyperscaler-starship/)
+- [Fortune – SpaceX IPO high valuation, Starship orbital data centers, Starlink, Moon, Mars](https://fortune.com/2026/05/24/spacex-ipo-high-valuation-starship-orbital-data-centers-starlink-moon-mars/)
+- [Tesla North – Elon Musk's Full Ron Baron Interview 2026](https://teslanorth.com/2026/11/07/elon-musks-full-ron-baron-interview-2026-tesla-spacex-starship-ai-and-more)
+- [Sacra – SpaceX at $15.5B/year, growing 18% YoY](https://sacra.com/research/spacex-at-15b-yr-growing-18-yoy/)
+- [AIAA – SpaceX Stacks Super Heavy Booster for Starship's 12th Test Flight](https://aiaa.org/2026/01/07/spacex-stacks-super-heavy-booster-for-starships-12th-test-flight/)
