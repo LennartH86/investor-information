@@ -1,46 +1,44 @@
 # Allianz (ALV.DE)
-_Aktualisiert: 04.12.2026 | Zeitraum: 27.11.2026 – 04.12.2026_
+_Aktualisiert: 08.12.2026 | Zeitraum: 01.12.2026 – 08.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 6 Aktien
 - **Kaufkurs (Ø):** 367,45 EUR
-- **Aktueller Kurs:** 466,00 EUR
-- **Marktwert:** 2796,00 EUR
-- **Unrealisierter G/V:** +575,99 EUR (+25,95%)
-- **Portfolioanteil:** 1,51%
-- **Dividenden erhalten:** 75,54 EUR
-- **Bewertung:** Der Kurs ist in der laufenden Woche weiter gestiegen (466,00 EUR, zuvor 464,25 EUR) und liegt damit rund 26% über dem Kaufkurs; erstmals sind in der Position auch Netto-Dividenden von 75,54 EUR verbucht. Belastbare aktuelle KGV-/KBV-Werte ließen sich weiterhin nicht zuverlässig recherchieren, das fundamentale Bild bleibt aber stark: Rekord-Neunmonatsergebnis 2026 (14,1 Mrd. EUR operatives Ergebnis, +7,8%), eine auf rund 18,6 Mrd. EUR angehobene Jahresprognose und der bereits vollständig umgesetzte Aktienrückkauf über 2,5 Mrd. EUR. Angesichts des stabilen operativen Trends und des bereits deutlichen Kursgewinns erscheint ein Halten der Position weiterhin sinnvoll; aus den vorliegenden Informationen ergibt sich kein Anlass für ein Reduzieren.
+- **Aktueller Kurs:** 470,50 EUR
+- **Marktwert:** 2823,00 EUR
+- **Unrealisierter G/V:** +602,99 EUR (+27,16%)
+- **Portfolioanteil:** 1,56%
+- **Dividenden erhalten:** 0 EUR
+- **Bewertung:** Der Kurs hat sich im Berichtszeitraum weiter erholt (470,50 EUR) und liegt damit gut 27% über dem Kaufkurs von 367,45 EUR. Belastbare aktuelle KGV-/KBV-Werte ließen sich über die Recherche nicht zuverlässig ermitteln, das fundamentale Bild bleibt jedoch stark: Rekord-Neunmonatsergebnis 2026 (14,1 Mrd. EUR operatives Ergebnis, +7,8%), eine auf rund 18,6 Mrd. EUR angehobene Jahresprognose und ein bereits vollständig umgesetztes Aktienrückkaufprogramm über 2,5 Mrd. EUR. Angesichts des stabilen operativen Trends, der angehobenen Guidance und des bereits deutlichen Kursgewinns erscheint ein Halten der Position weiterhin sinnvoll; aus den vorliegenden Informationen ergibt sich kein Anlass für ein Reduzieren, ein signifikantes Aufstocken nach dem starken Kursanstieg erscheint aber ebenfalls nicht zwingend.
 
 ## Aktuelle Meldungen
-- Keine wesentlichen neuen Einzelmeldungen für den Zeitraum 27.11.–04.12.2026 gefunden; die Berichterstattung knüpft weiterhin an die bereits bekannten November-Themen an (Rekord-Neunmonatsergebnis, CEO-Nachfolgen, M&A-Aktivität).
-- Das Rekord-Neunmonatsergebnis 2026 (Veröffentlichung 11./12.11.2026) und die angehobene Jahresprognose bleiben das dominierende Thema in Finanzmedien.
+- Keine Allianz-Pressemitteilung mit Datum im Berichtszeitraum (01.–08.12.2026) auffindbar; die aktuellste Finanzmeldung bleibt das Rekord-Neunmonatsergebnis vom 11./12.11.2026, dessen angehobene Jahresprognose weiterhin das dominierende Thema in der Finanzberichterstattung ist.
 - Der "Green Transition Tracker 2026" (05.11.2026) wird weiterhin referenziert: Erneuerbare Energien haben Kohle global überholt, das globale Netto-Null-Ziel wird insgesamt aber verfehlt.
+- Laut Mitteilung vom 24.07.2026 läuft die Amtszeit von Vorstandsmitglied Günther Thallinger zum 31.12.2026 aus; dieser Termin fällt in den aktuellen Berichtszeitraum, eine gesonderte Bestätigungsmeldung zum Vollzug wurde in der Recherche nicht gefunden.
 
 ## Management
-- Die Amtszeit von Vorstandsmitglied Günther Thallinger endet laut Mitteilung zum 31.12.2026; Tomas Kunzmann rückt zum 01.01.2027 neu in den Vorstand der Allianz SE ein. Der Vorstand schrumpft damit von neun auf acht Mitglieder.
-- Philipp Kroetz ist seit 01.11.2026 CEO von Allianz Partners, Laurent Floquet seit demselben Datum CEO von Allianz Direct.
-- CEO Oliver Bäte äußerte sich 2026 in mehreren größeren Interviews (Semafor, Monocle, Börsen-Zeitung) zu Risikomanagement, KI-Investitionen und europäischer Wettbewerbsfähigkeit; neue CEO-Interviews für die aktuelle Berichtswoche wurden nicht gefunden.
+- Die Amtszeit von Vorstandsmitglied Günther Thallinger endet laut Mitteilung vom 24.07.2026 zum 31.12.2026; der Vorstand schrumpft damit von neun auf acht Mitglieder.
+- CEO Oliver Bäte äußerte sich im Jahresverlauf 2026 in mehreren größeren Interviews (Semafor, Monocle, Börsen-Zeitung) zu Risikomanagement, KI-Investitionen, Rekordergebnissen und europäischer Wettbewerbsfähigkeit; ein neues Interview speziell für den aktuellen Berichtszeitraum wurde nicht gefunden.
+- Im Semafor-Interview (03.07.2026) beschreibt Bäte die KI-Ausgaben des Konzerns als "aktuell noch sehr klein, aber das wird sehr groß werden."
 
 ## Finanzielles
-- **Q3/9M 2026 (11./12.11.):** Operatives Ergebnis Q3 bei 4.709 Mio. EUR (+6,2%), für die ersten neun Monate bei 14.099 Mio. EUR (+7,8%); annualisierte Core-RoE von 20,1%.
-- Reported Nettoergebnis der Aktionäre im Q3 leicht rückläufig (ca. -2,2% auf rd. 2,78 Mrd. EUR), während das Core-Nettoergebnis um rd. 1,2% auf rd. 2,89 Mrd. EUR stieg.
+- **Q3/9M 2026 (11./12.11.):** Operatives Ergebnis Q3 bei 4.709 Mio. EUR (+6,2%), für die ersten neun Monate bei 14.099 Mio. EUR (+7,8%); annualisierte Core-RoE von rund 20,1%.
 - Jahresausblick 2026 angehoben: oberes Ende der Zielspanne für das operative Ergebnis nun bei rund 18,6 Mrd. EUR (zuvor 16,4–18,4 Mrd. EUR).
-- Aktienrückkaufprogramm über bis zu 2,5 Mrd. EUR wurde bis September 2026 vollständig umgesetzt.
+- Aktienrückkaufprogramm über bis zu 2,5 Mrd. EUR wurde laut Allianz bereits bis 22.09.2026 vollständig umgesetzt.
 - Keine neuen, über die bekannten Q3-Zahlen hinausgehenden Finanzkennzahlen für die laufende Berichtswoche gefunden.
 
 ## Strategie & Ausblick
-- Expansion in Asien: Übernahme von HSBC Life Singapore (Gesamtvolumen beider Vereinbarungen 2,0 Mrd. EUR) inkl. langfristiger Vertriebspartnerschaft mit HSBC Singapore; Abschluss der Transaktion wird für die erste Hälfte 2027 erwartet.
-- Verkauf der 51%-Beteiligung an Allianz Saudi Fransi an ADNIC sowie Verkauf der 49%-Beteiligung an CPIC Fund Management an Guotai Junan Securities als Teil der Portfoliostraffung im Nahen Osten und in Asien.
-- Mit dem neuen Lloyd's-Syndikat "Allianz Commercial Syndicate 1893" (Start 01.01.2027) baut Allianz Commercial das Direct-Underwriting-Geschäft weiter aus.
+- Expansion in Asien: Übernahme von HSBC Life Singapore (Gesamtvolumen beider Vereinbarungen rund 2,0–2,1 Mrd. EUR/USD) inkl. langfristiger Vertriebspartnerschaft mit HSBC Singapore; Abschluss der Transaktion wird für die erste Hälfte 2027 erwartet.
+- Allianz Global Investors hat die Übernahme von UOB Asset Management (UOBAM) vereinbart (August 2026) und erhöht damit das verwaltete Vermögen in Asien-Pazifik auf über 170 Mrd. EUR.
+- Weitere Portfoliostraffung: Verkauf der 51%-Beteiligung an Allianz Saudi Fransi an ADNIC sowie Verkauf der 49%-Beteiligung an CPIC Fund Management an Guotai Junan Securities.
 - Nachhaltigkeit bleibt strategisch relevant: Der Green Transition Tracker 2026 unterstreicht den Fokus auf Klimarisiken und Energiewende als Teil der langfristigen Unternehmensausrichtung.
 
 ## Quellen
-- [Allianz delivers record nine-month result of 14.1 billion euros and raises 2026 outlook](https://www.allianz.com/en/investor_relations/announcements/ir_announcements/261111.html)
+- [Allianz erzielt Rekordergebnis von 14,1 Milliarden Euro und erhöht den Ausblick für das Gesamtjahr 2026](https://www.allianz.com/de/mediencenter/news/medienmitteilungen/finanzen/261111-mitteilung.html)
 - [Quartalsmitteilung: 3Q und 9M 2026 (DE)](https://www.allianz.com/de/mediencenter/news/medienmitteilungen/finanzen/261112-3q-2026-quartalsmitteilung.html)
 - [Allianz SE kündigt Veränderungen im Vorstand an](https://www.allianz.com/de/mediencenter/news/medienmitteilungen/announcements/260724-allianz-se-veraenderungen-im-vorstand.html)
 - [Allianz to acquire HSBC Life Singapore and enter a new long-term distribution partnership with HSBC Singapore](https://www.allianz.com/en/mediacenter/news/media-releases/financials/260724-allianz-to-acquire-hsbc-life-singapore-and-enter-a-new-long-term-distribution-partnership-with-hsbc-singapore.html)
-- [Allianz posts record €14.1bn 9M26 operating profit (Reinsurance News)](https://www.reinsurancene.ws/allianz-posts-record-e14-1bn-9m26-operating-profit/)
-- [Allianz raises 2026 profit outlook after record €14.1 bn (Beinsure)](https://beinsure.com/news/allianz-raises-2026-profit-outlook-after-record-e14-1-bn/)
+- [AllianzGI agrees to purchase UOBAM to strengthen its business in Asia Pacific (RankiaPro)](https://rankiapro.com/en/news/allianz-gi-agrees-to-purchase-uob-am-to-strengthen-its-business-in-asia-pacific/)
 - [How Allianz's CEO prepares for the risk of 'huge havoc' (Semafor)](https://www.semafor.com/article/07/03/2026/how-allianzs-ceo-prepares-for-the-risk-of-huge-havoc)
 - [Oliver Bäte Allianz CEO Interview (Monocle)](https://monocle.com/business/oliver-bate-allianz-ceo-interview/)
 - ["Wir haben auf allen Zylindern Leistung" (Börsen-Zeitung)](https://www.boersen-zeitung.de/banken-finanzen/wir-haben-auf-allen-zylindern-leistung)
