@@ -1,48 +1,44 @@
 # Constellation Energy (CEG)
-_Aktualisiert: 03.12.2026 | Zeitraum: 26.11.2026 – 03.12.2026_
+_Aktualisiert: 08.12.2026 | Zeitraum: 01.12.2026 – 08.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 10 Aktien
 - **Kaufkurs (Ø):** 220,98 EUR
-- **Aktueller Kurs:** 240,85 EUR
-- **Marktwert:** 2.408,50 EUR
-- **Unrealisierter G/V:** +193,20 EUR (+8,72%)
-- **Portfolioanteil:** 1,31%
-- **Dividenden erhalten:** 3,11 EUR
-- **Bewertung:** Die Position hat sich im Wochenvergleich deutlich erholt und notiert nun mit +8,72% klar im Plus – der Kurs stieg von 217,90 EUR auf 240,85 EUR, ohne dass im Beobachtungszeitraum eine konkrete, neue Einzelmeldung dafür identifiziert werden konnte; vermutlich spiegelt sich hier weiterhin die positive Aufnahme der am 09.11.2026 veröffentlichten Q3-Zahlen (angehobene FY2026-Guidance von 12,50–12,80 USD je Aktie) sowie generelle Stärke im Nuklear-/KI-Rechenzentrums-Sektor wider. Die zuvor noch ausstehende Quartalsdividende (0,4265 USD je Aktie, Zahltermin 04.12.2026) ist inzwischen mit 3,11 EUR im Portfolio verbucht. Beim aktuellen Kurs ergibt sich auf Basis der Guidance-Mitte (12,65 USD) ein KGV von rund 19x (in USD gerechnet), was für ein Nuklear-/Versorgerunternehmen mit struktureller Wachstumsstory (Rechenzentrums-Nachfrage, DOE-Finanzierung, Calpine-Integration) vertretbar, aber nicht mehr günstig erscheint. Angesichts des starken Laufs der letzten Woche und fehlender frischer fundamentaler Katalysatoren erscheint **Halten** weiterhin angemessen; Nachkäufe eher auf Rückschlägen als auf dem aktuellen, bereits gelaufenen Niveau.
+- **Aktueller Kurs:** 223,25 EUR
+- **Marktwert:** 2232,50 EUR
+- **Unrealisierter G/V:** +17,20 EUR (+0,78%)
+- **Portfolioanteil:** 1,23%
+- **Dividenden erhalten:** 0 EUR
+- **Bewertung:** The stock has pulled back sharply this week, from roughly 240.85 EUR a week ago to 223.25 EUR, giving back most of the post-Q3 rally and leaving the position only marginally in the green versus the average purchase price. No single negative catalyst stands out; the pullback looks more like profit-taking after a strong November run than a reaction to new fundamental news, since the main development this week (completion of the PJM asset divestiture to LS Power) is a neutral, previously-flagged regulatory formality. Based on the raised FY2026 adjusted operating EPS guidance midpoint ($12.65), the stock trades at roughly 19x forward earnings in USD terms — not cheap for a utility, but arguably justified by the nuclear/data-center growth story; the dividend yield remains modest (low single digits). Given the lack of fresh negative news and a still-intact growth narrative, **Hold** remains appropriate, with the dip potentially offering a slightly better entry point for a small add rather than a reason to reduce.
 
 ## Aktuelle Meldungen
-- Keine neuen, eigenständigen Unternehmensmeldungen für das Fenster 26.11.–03.12.2026 identifiziert; die Berichterstattung bezieht sich weiterhin auf die am 09.11.2026 veröffentlichten Q3-2026-Zahlen.
-- Die Quartalsdividende von 0,4265 USD je Aktie (Record Date 16.11.2026, Zahltermin 04.12.2026) ist im Portfolio nun mit 3,11 EUR als erhalten verbucht.
-- Die geplante Übernahme des Rhode Island State Energy Center von Shell (rund 715 Mio. USD) befindet sich weiterhin im regulatorischen Genehmigungsprozess; Abschluss wird für Q1 2027 erwartet.
-- Keine weiteren wesentlichen Pressemitteilungen für Dezember 2026 auffindbar; die Suchindizes scheinen aktuell noch keine neueren Meldungen als Anfang November zu erfassen.
+- Constellation completed the sale of roughly 4.4 GW of mostly gas-fired PJM generation assets (former Calpine plants) to LS Power on November 25, 2026, satisfying the final divestiture commitment tied to the DOJ's approval of the Calpine acquisition.
+- No new standalone company press releases specific to the December 1–8, 2026 window were found; the most recent substantive news remains the November items (PJM divestiture close, Q3 2026 earnings).
+- The pending acquisition of the Rhode Island State Energy Center from Shell (~$715 million) remains in the regulatory approval process, with closing still expected around Q1 2027.
+- The stock's roughly 7% decline over the past week appears to be a continuation of broader profit-taking rather than tied to any identifiable company-specific news in this period.
 
 ## Management
-- Keine neue eigenständige Stellungnahme oder Interview von CEO Joe Dominguez für das aktuelle Berichtsfenster gefunden.
-- Seine jüngsten substanziellen öffentlichen Äußerungen stammen weiterhin vom Q3-2026-Earnings-Call (09.11.2026), in dem er die angehobene Guidance mit "wachsender Nachfrage nach zuverlässiger Energie" begründete.
-- Frühere 2026-Auftritte: Davos/World Economic Forum (Januar), CERAWeek/Bloomberg-Interview (März), Axios DC+AI Summit (März) sowie das Semafor-Interview (April), in dem er sagte, die USA seien derzeit "deutlich im Rückstand" gegenüber China beim Ausbau von KI-bezogener Energiekapazität; zudem wurde er für die TIME100 AI 2026-Liste ausgewählt.
+- No new CEO statements or interviews specific to this reporting window were found.
+- CEO Joe Dominguez's most recent substantive public comments remain from the Q3 2026 earnings call (November 9, 2026), where he cited "growing demand for reliable energy" behind the raised guidance.
+- Earlier 2026 appearances already on record: Davos/Barron's interview (January), CERAWeek/Bloomberg interview (March 23), Axios DC+AI Summit (March 24), and the Semafor interview (April) where he said the US is "very behind" China on AI-related energy buildout; he was also named to the TIME100 AI 2026 list (August).
 
 ## Finanzielles
-- Q3 2026 (veröffentlicht 09.11.2026): bereinigtes operatives Ergebnis je Aktie von 5,06 USD (Vorjahr: 3,04 USD), über dem Konsens von 3,89 USD; GAAP-Ergebnis je Aktie 5,19 USD; Umsatz 9,55 Mrd. USD (+45% ggü. Vorjahr).
-- Nettogewinn von rund 1,835 Mrd. USD gegenüber 930 Mio. USD im Vorjahresquartal.
-- FY2026-Guidance für das bereinigte operative Ergebnis je Aktie wurde auf 12,50–12,80 USD angehoben (zweite Anhebung in diesem Jahr); zuvor lag die Spanne noch bei 11,50–12,50 USD (nach Q2) bzw. tiefer nach Q1.
-- Kapazitätsfaktor der Nuklearflotte (exkl. Salem und STP) lag in Q3 2026 bei 97,2% (Vorjahr: 96,8%).
-- Bedingte DOE-Kreditzusage über bis zu 5 Mrd. USD (gesichert im Oktober 2026) zur Finanzierung von Nuklear-Uprates über die Federal Financing Bank, weiterhin abhängig von der endgültigen Kreditdokumentation.
-- Die Quartalsdividende von 0,4265 USD je Aktie (Record Date 16.11.2026, Zahltermin 04.12.2026) ist für diese Position nun mit 3,11 EUR verbucht.
+- Q3 2026 (reported November 9, 2026): adjusted operating EPS of $5.06 (vs. $3.04 a year earlier), above consensus; GAAP EPS of $5.19; revenue of $9.55 billion (+45% year-over-year); net income of approximately $1.835 billion vs. $930 million a year earlier.
+- FY2026 adjusted operating EPS guidance raised and narrowed to $12.50–$12.80 (from $11.50–$12.50 after Q2), the second upward revision this year.
+- No new quarterly results were published in the current window; Q4/full-year 2026 results are expected around February 2027.
+- A conditional DOE loan commitment of up to $5 billion (secured October 2026) to help finance nuclear uprates remains subject to final loan documentation.
 
 ## Strategie & Ausblick
-- Nach Abschluss der Calpine-Übernahme (abgeschlossen 07.01.2026, Gesamtkaufpreis von rund 26,6 Mrd. USD inkl. übernommener Schulden) bleibt Constellation der größte unabhängige Stromerzeuger der USA mit rund 55 GW Nuklear-, Gas- und erneuerbarer Kapazität.
-- Das rund 4,3 Mrd. USD schwere Nuklear-Erweiterungsprogramm im Zusammenhang mit der Google-Partnerschaft (Hinzufügung von ca. 890–1.200 MW über 11 Reaktoreinheiten) wird durch die ausstehende DOE-Finanzierungszusage über 5 Mrd. USD unterstützt und deutet auf anhaltend hohe Investitionen in bestehende Nuklearanlagen hin.
-- Langfristige Lieferverträge mit Hyperscalern (Google, Amazon, Meta, Microsoft) sowie die neue 270-MW-/20-Jahres-Peak+-Vereinbarung untermauern weiterhin die Rechenzentrums-Nachfragethese; das Management hat zugleich wiederholt darauf hingewiesen, dass Interconnection-Queue-Zahlen die tatsächlich realisierte Nachfrage überzeichnen können.
-- Zu beobachtende Themen: Fortschritt bei der regulatorischen Genehmigung der Rhode-Island-Übernahme (Zielabschluss Q1 2027); Fortschritte bei den DOE-finanzierten Nuklear-Uprates; Bestätigung der angehobenen FY2026-Guidance bei Vorlage der Q4-Zahlen (voraussichtlich Februar 2027); sowie ob sich der jüngste deutliche Kursanstieg fundamental bestätigt oder teilweise korrigiert wird.
+- With the PJM divestiture now complete, Constellation has fully satisfied the regulatory conditions from its Calpine acquisition (closed January 7, 2026, ~$26.6 billion enterprise value), cementing its position as the largest independent power producer in the US with roughly 55 GW of nuclear, gas and renewable capacity.
+- The nuclear uprate program tied to hyperscaler partnerships (Google, Amazon, Meta, Microsoft) and the DOE financing commitment continues to underpin the data-center demand growth story.
+- Key items to watch: closing of the Rhode Island State Energy Center acquisition (targeted Q1 2027); progress on DOE-backed nuclear uprates; and whether the FY2026 guidance is reaffirmed when Q4 results are released (expected February 2027).
+- This week's pullback, absent any clear negative catalyst, suggests the market may be digesting the strong November run-up; no change to the underlying long-term growth thesis is apparent from available news.
 
 ## Quellen
+- [Constellation completes divestiture of legacy Calpine PJM generation assets to LS Power](https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html)
 - [Constellation Reports Third Quarter 2026 Results](https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html)
 - [Constellation Q3 updates: New Peak+, uprates, restart, midterm elections](https://www.ans.org/news/article-8576/constellation-q3-updates-new-peak-uprates-restart-midterm-elections/)
 - [Constellation to acquire Rhode Island State Energy Center from Shell](https://www.constellationenergy.com/news/2026/09/constellation-to-acquire-rhode-island-state-energy-center-from-shell.html)
 - [Constellation secures conditional DOE loan commitment of up to $5 billion to expand nuclear output](https://www.constellationenergy.com/news/2026/10/constellation-secures-conditional-doe-loan-commitment-of-up-to-5-billion-to-expand-nuclear-output.html)
-- [Constellation Reports Second Quarter 2026 Results](https://www.constellationenergy.com/news/2026/08/constellation-reports-second-quarter-2026-results.html)
-- [Constellation Completes Calpine Transaction Powering America's Clean Energy Future](https://www.constellationenergy.com/newsroom/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html)
 - [Constellation CEO says US not 'going to win' race with China on building out energy for AI – Semafor](https://www.semafor.com/article/04/14/2026/constellation-energy-ceo-joe-dominguez-says-us-not-going-to-win-the-race-with-china-ai-energy-buildout)
 - [Constellation Energy – In the News](https://www.constellationenergy.com/news/in-the-news.html)
-- [CEG, SHEL Stocks Rise Overnight: Constellation Energy To Acquire Rhode Island State Energy Center From Shell For $715M – Stocktwits](https://stocktwits.com/news-articles/markets/equity/ceg-shel-stocks-rise-overnight-constellation-energy-to-acquire-rhode-island-state-energy-center-from-shell-for-715-m/cZtXbThRJ6r)
