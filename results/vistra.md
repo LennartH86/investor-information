@@ -1,34 +1,34 @@
-# Vistra Corp. (VST)
-_Updated: 07.12.2026 | Period: 30.11.2026 – 07.12.2026_
+# Vistra Corp (VST)
+_Updated: 11.12.2026 | Period: 04.12.2026 – 11.12.2026_
 
 ## Portfolio Analysis
 - **Position:** 25 shares
 - **Average purchase price:** 120.46 EUR
-- **Current price:** 116.93 EUR
-- **Market value:** 2923.25 EUR
-- **Unrealized gain/loss:** -90.67 EUR (-3.01%)
-- **Portfolio allocation:** 1.60%
+- **Current price:** 122.06 EUR
+- **Market value:** 3051.50 EUR
+- **Unrealized gain/loss:** +37.58 EUR (+1.25%)
+- **Portfolio allocation:** 1.71%
 - **Dividends received:** 5.52 EUR
-- **Assessment:** The position has slipped back into the red this week (from +2.49% to -3.01%), giving back last week's recovery as the stock pulled back from 123.56 EUR to 116.93 EUR without any new company-specific news driving the move. The fundamental picture is unchanged and remains solid: record Q3 2026 Adjusted EBITDA (+50%+ YoY), raised 2026 guidance ($7.1-7.5bn) plus initial 2027 guidance ($7.7-8.5bn), the completed ~$4.0bn Cogentrix acquisition (~5,500 MW), and a new $1.5bn buyback program through 2028. Given the still-attractive long-term demand story (data centers, nuclear/gas PPAs) and no deterioration in fundamentals, the pullback looks like short-term volatility rather than a trend change; Hold remains sensible, with a possible Add on further weakness given the modest dividend yield and the stock trading only slightly above its average purchase price territory.
+- **Assessment:** The stock has recovered this week, moving from 116.93 EUR back to 122.06 EUR and returning the position to a modest unrealized gain (+1.25%) after last week's pullback into the red. No new company-specific news emerged in the period to explain the move, suggesting it reflects a continuation of the post-earnings recovery and broader power-sector sentiment rather than a fresh catalyst. The fundamental backdrop remains unchanged and solid: record Q3 2026 Adjusted EBITDA (+50%+ YoY), raised 2026 guidance ($7.1-7.5bn) plus initial 2027 guidance ($7.7-8.5bn), the completed ~$4.0bn Cogentrix acquisition (~5,500 MW, now nearly 50,000 MW total fleet), and a new $1.5bn buyback program through 2028. With the dividend yield still modest and the stock trading only slightly above the average purchase price, Hold remains the sensible stance, with a possible Add on any renewed weakness given the intact long-term demand story (data centers, nuclear/gas PPAs).
 
 ## Recent News
-- No new company-specific press releases were found for the period 30.11.-07.12.2026; the most recent substantial announcement remains the Q3 2026 earnings report from November 6, 2026.
+- No new company-specific press releases were identified for the period 04.12.-11.12.2026; the most recent substantial announcement remains the Q3 2026 earnings report from November 6, 2026.
 - Vistra reported Q3 2026 GAAP net income of $1,140 million (including a $559 million unrealized hedging gain) and Ongoing Operations Adjusted EBITDA of $2,378 million (+50%+ YoY).
 - The board authorized an additional $1.5 billion share repurchase program, expected to be utilized by year-end 2028.
-- The ~$4.0 billion Cogentrix Energy acquisition (~5,500 MW of gas-fired generation capacity in PJM, ISO-NE, and ERCOT) closed in October 2026, bringing Vistra's generation fleet to nearly 50,000 MW.
-- New projects came online: the 405 MW Pulaski Solar Facility (Illinois, partnership with Microsoft) and the 100 MW Deer Creek solar and storage facility (California); a new 20-year, 207 MW agreement was also signed with New Era Energy and Digital for the Odessa gas plant in Texas.
-- Reminder of recent volatility: the stock dropped roughly 13.9% on November 4 following a KeyCorp downgrade to "Sector Weight," before recovering about 10.6% after the November 6 earnings beat; that recovery has since partially reversed over the past week without a clear catalyst.
+- The ~$4.0 billion Cogentrix Energy acquisition (~5,500 MW of gas-fired generation capacity in PJM, ISO-NE, and ERCOT) closed on October 30, 2026, bringing Vistra's generation fleet to nearly 50,000 MW.
+- New projects online: the 405 MW Pulaski Solar Facility (Illinois, partnership with Microsoft) and the 100 MW Deer Creek solar and storage facility (California); a new 20-year, 207 MW agreement was also signed with New Era Energy and Digital for the Odessa gas plant in Texas.
+- The share price has swung notably since the November 6 earnings beat (roughly 116.93 EUR a week ago to 122.06 EUR now), continuing a choppy but net-positive recovery with no single identifiable catalyst this week.
 
 ## Management
-- CEO Jim Burke received the Legacy Award at the D CEO Energy Awards 2026 (November 20, 2026) and spoke on stage with D CEO editor Christine Perez about the decisions behind Vistra's growth, including its nuclear and gas bets; the company's market cap has grown from roughly $10bn (2017) to around $48bn today.
+- CEO Jim Burke received the Legacy Award at the D CEO Energy Awards 2026 (late October/November 2026) and spoke with D CEO editor Christine Perez about the decisions behind Vistra's growth, including its nuclear and gas bets; the company's market cap has grown from roughly $10bn (2017) to around $48bn today.
 - Burke was profiled in D Magazine's "D CEO" (November 2026 issue, "Ahead of the Surge"), highlighting Vistra's nuclear power purchase agreements totaling 3.8 GW with AWS and Meta.
 - Burke also appeared at CERAWeek 2026, discussing rising data-center-driven power demand, grid reliability, and the growing role of nuclear energy.
-- Burke was a guest on the Texas Power Podcast (Episode 7, host Doug Lewin), discussing ERCOT market redesign proposals (including Vistra's favored Performance Credit Mechanism), reliability, and the Inflation Reduction Act.
-- No new management changes or appointments were identified for the current reporting period.
+- Burke was a guest on the Texas Power Podcast (Episode 7, host Doug Lewin), discussing ERCOT market redesign proposals (including Vistra's favored Performance Credit Mechanism), reliability, and his "technology agnosticism" approach to the generation mix.
+- No new management changes, appointments, or interviews were identified for the current reporting period (04.12.-11.12.2026).
 
 ## Financials
 - Q3 2026: GAAP net income of $1,140 million; Ongoing Operations Adjusted EBITDA of $2,378 million (+50%+ YoY), driven by higher power prices and strong retail margins.
-- Q2 2026: Net income of $305 million (down YoY from $327 million), impacted by unrealized mark-to-market derivative losses; Ongoing Operations Adjusted EBITDA of $1,767 million (+30%+ YoY). The "Helix Digital Infrastructure" venture with NVIDIA, KKR, and the Kuwait Investment Authority was also announced this quarter, with an initial Vistra commitment of up to $1.0 billion.
+- Q2 2026: Net income of $305 million (including a $472 million unrealized mark-to-market hedging loss); Ongoing Operations Adjusted EBITDA of $1,767 million (+30%+ YoY). The "Helix Digital Infrastructure" venture with NVIDIA, KKR, and the Kuwait Investment Authority was also announced this quarter, with an initial Vistra commitment of up to $1.0 billion.
 - Q1 2026: GAAP net income of $1,029 million (including a significant unrealized hedging gain); Adjusted EBITDA of $1,494 million; adjusted EPS of approximately $2.87, beating consensus of roughly $2.21. Revenue of $5.64 billion beat consensus of ~$5.45 billion.
 - FY2025 (reported 26.02.2026): EPS of $2.34, slightly below estimates.
 - 2026 guidance: Ongoing Operations Adjusted EBITDA narrowed/raised to $7.1-7.5 billion; initial 2027 guidance of $7.7-8.5 billion.
@@ -36,7 +36,7 @@ _Updated: 07.12.2026 | Period: 30.11.2026 – 07.12.2026_
 - Long-term leverage target remains unchanged at net debt below 3x EBITDA.
 
 ## Strategy & Outlook
-- The Cogentrix acquisition (~$4.0bn, ~5,500 MW of gas-fired generation in PJM, ISO-NE, and ERCOT) closed in October 2026 and is expected to contribute mid-single-digit percentage accretion to Adjusted Free Cash Flow before Growth (AFCFbG) per share starting in 2027, averaging high-single-digit accretion over 2027-2029.
+- The Cogentrix acquisition (~$4.0bn, ~5,500 MW of gas-fired generation in PJM, ISO-NE, and ERCOT) closed on October 30, 2026 and is expected to contribute mid-single-digit percentage accretion to Adjusted Free Cash Flow before Growth (AFCFbG) per share starting in 2027, averaging high-single-digit accretion over 2027-2029.
 - This follows the 2025 acquisition of seven gas plants (2,600 MW) from Lotus Infrastructure Partners for $1.9 billion, continuing a pattern of expanding dispatchable generation capacity.
 - Vistra continues to position itself around data-center- and AI-driven power demand through long-term power purchase agreements (PPAs), including the 2.6 GW, 20-year nuclear PPA with Meta (announced January 2026) and new agreements with Microsoft (solar) and New Era Energy and Digital (gas); management expects annual ERCOT load growth of 5-6% through 2030.
 - The "Helix Digital Infrastructure" venture (with NVIDIA, KKR, and the Kuwait Investment Authority) adds a new foothold in digital infrastructure for data centers.
