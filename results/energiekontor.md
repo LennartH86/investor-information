@@ -1,45 +1,46 @@
 # Energiekontor (EKT)
-_Aktualisiert: 09.12.2026 | Zeitraum: 02.12.2026 – 09.12.2026_
+_Aktualisiert: 12.12.2026 | Zeitraum: 05.12.2026 – 12.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 90 Aktien
 - **Kaufkurs (Ø):** 39,00 EUR
-- **Aktueller Kurs:** 19,76 EUR
-- **Marktwert:** 1.778,40 EUR
-- **Unrealisierter G/V:** -1.755,07 EUR (-49,67%)
-- **Portfolioanteil:** 0,98%
-- **Dividenden erhalten:** 44,18 EUR
-- **Bewertung:** Nach der drastischen Gewinnwarnung vom 13.08.2026 (EBT-Prognose von 40-60 Mio. EUR auf nur noch 5-10 Mio. EUR gekappt) hat sich der Kurs fast gehalbiert und die Position liegt fast 50% im Minus. Operativ wächst der Umsatz zwar kräftig (+31% im H1), doch verzögerte Netzanschlüsse und Projektverschiebungen belasten das Ergebnis stark. Angesichts der fundamentalen Verschlechterung der Ertragslage erscheint eine Reduzierung oder zumindest ein Halten ohne Nachkauf sinnvoller als Aufstocken, bis sich die Prognosesicherheit wieder verbessert.
+- **Aktueller Kurs:** 20,20 EUR
+- **Marktwert:** 1.818,00 EUR
+- **Unrealisierter G/V:** -1.715,47 EUR (-48,55%)
+- **Portfolioanteil:** 1,02%
+- **Dividenden erhalten:** 0 EUR
+- **Bewertung:** Der Kurs hat sich gegenüber der Vorwoche leicht erholt (19,76 EUR auf 20,20 EUR, +2,2%), bleibt aber durch die drastische EBT-Prognosekappung vom August 2026 (von 40-60 Mio. EUR auf 5-10 Mio. EUR) und die neue, Ende November bekannt gewordene BaFin-Prüfung der Finanzberichterstattung stark belastet. Mit einem Minus von knapp 49% zum Einstandskurs und anhaltender Unsicherheit über Ergebnisqualität und Bilanzprüfung erscheint ein Halten ohne Nachkauf weiterhin die sinnvollste Option, bis die BaFin-Prüfung abgeschlossen ist und sich die Ergebnisprognose stabilisiert.
 
 ## Aktuelle Meldungen
-- Ad-hoc-Meldung vom 13.08.2026: Energiekontor senkt die EBT-Prognose für 2026 drastisch von 40-60 Mio. EUR auf nur noch 5-10 Mio. EUR – Grund sind spätere Netzanschlusstermine und verschobene Projektrealisierungen.
-- H1 2026: Konzernumsatz steigt um rund 31% auf 99,9 Mio. EUR, das Ergebnis rutscht jedoch durch die Verzögerungen ins Minus.
-- November 2026: Die Windparks in Elsdorf wurden in Betrieb genommen und erweitern den Projektbestand.
-- Juli 2026: Financial Close für das Solarprojekt Kolitzheim-Herlheim erreicht, Realisierung des Projektportfolios wird weiter vorangetrieben.
-- Januar 2026: Verkauf der Windparks Haberloh und Heidkrug (zusammen ca. 93 MW) in Niedersachsen an die österreichische illwerke vkw AG.
-- Dezember 2025: Windpark Beiersdorf-Freudenberg erreicht Financial Close, Realisierungsarbeiten konnten beginnen.
+- 26.11.2026: Energiekontor berichtet über eine Prüfung der Finanzberichterstattung durch die BaFin und kündigt an, mit der Aufsichtsbehörde zu kooperieren (Details zum Prüfungsgegenstand wurden nicht veröffentlicht).
+- Boerse-Express berichtete Ende des Jahres über einen weiteren Deal ("Energiekontor Aktie: Deal zum Jahresende") – nähere Angaben zum Inhalt waren über die verfügbaren Suchergebnisse nicht einsehbar.
+- 13.08.2026 (weiterhin relevant): Ad-hoc-Meldung zur drastischen Senkung der EBT-Prognose 2026 von 40-60 Mio. EUR auf 5-10 Mio. EUR, Grund sind verzögerte Netzanschlusstermine (u.a. in Schottland) und verschobene Projektrealisierungen/-verkäufe ins Folgejahr.
+- H1 2026: Konzernumsatz stieg um rund 31,4% auf 99,9 Mio. EUR, das Ergebnis geriet durch die Verzögerungen jedoch in die Verlustzone.
+- Keine neue dezidierte Pressemitteilung im engeren Zeitraum 05.12.–12.12.2026 auffindbar; die Unternehmens-Newsroom-Seite (energiekontor.de) war über die Recherche nicht direkt erreichbar.
 
 ## Management
-- CEO Peter Szabo (Bestellung bis Ende 2027) verantwortet zusätzlich Auslandsmärkte, Finance & Controlling, Investor & Public Relations, Vertrieb und ESG.
-- Im Februar 2026 betonte Szabo im Zusammenhang mit dem Repowering-Windpark Oederquart den Wert des Repowerings älterer Anlagen für die deutschen Erneuerbaren-Ziele.
-- Im März 2026 äußerte sich Szabo zum Donstorf-Repowering-Projekt und zur begrenzten Planungssicherheit im regulatorischen Umfeld.
+- CEO Peter Szabo (Bestellung bis Ende 2027) verantwortet weiterhin Auslandsmärkte, Finance & Controlling, Investor & Public Relations, Vertrieb und ESG.
+- Kein neues CEO-Interview für den aktuellen Zeitraum gefunden; frühere 2026er Aussagen (Februar: Repowering Oederquart, März: Donstorf-Projekt und begrenzte Planungssicherheit im regulatorischen Umfeld, Mai: Bestätigung der Jahresziele trotz schwierigem Marktumfeld) bleiben die jüngsten verfügbaren Management-Statements.
+- Die BaFin-Prüfung der Finanzberichterstattung (bekannt seit 26.11.2026) wirft zusätzliche Fragen zur Governance und Berichtsqualität auf; das Management hat angekündigt, kooperativ mit der Aufsicht zusammenzuarbeiten.
 
 ## Finanzielles
 - Konzern-EBT-Prognose 2026 nach Kappung: 5-10 Mio. EUR (zuvor 40-60 Mio. EUR; 2025: 40,5 Mio. EUR).
-- Umsatzwachstum H1 2026: +31,4% auf 99,9 Mio. EUR.
-- Aktienrückkaufprogramm, gestartet im Juli 2025, lief im Februar 2026 noch weiter.
-- Geschäftsjahr 2025 abgeschlossen mit sieben Projektverkäufen und 14 Financial Closes; Ergebnisprognose für 2025 wurde bestätigt (EBT 30-40 Mio. EUR Zielkorridor, tatsächlich 40,5 Mio. EUR erreicht).
+- Umsatzwachstum H1 2026: +31,4% auf 99,9 Mio. EUR, Ergebnis jedoch negativ.
+- Q3-2026-Zahlen wurden laut Quartr-Terminübersicht um den 12.11.2026 erwartet; inhaltliche Details zum Q3-Bericht waren über die Recherche nicht zu ermitteln.
+- Aktienrückkaufprogramm (gestartet Juli 2025) lief laut letzten verfügbaren Informationen noch.
+- Laufende BaFin-Prüfung der Finanzberichterstattung könnte zusätzlichen Klärungsbedarf bei den ausgewiesenen Kennzahlen mit sich bringen.
 
 ## Strategie & Ausblick
-- Fokus bleibt auf Projektentwicklung, -verkauf und -repowering von Wind- und Solarparks in Deutschland sowie internationalen Märkten.
-- Trotz der Prognosekappung hält das Unternehmen an seiner Wachstumsstrategie über Financial Closes und Inbetriebnahmen fest (z.B. Elsdorf, Kolitzheim-Herlheim).
-- Regulatorische Unsicherheit bei Netzanschlussterminen bleibt laut Management das größte kurzfristige Risiko für die Prognosetreue.
+- Fokus bleibt auf Projektentwicklung, -verkauf und Repowering von Wind- und Solarparks in Deutschland sowie internationalen Märkten.
+- Trotz der Prognosekappung hält das Unternehmen an seiner Wachstumsstrategie über Financial Closes und Inbetriebnahmen fest.
+- Regulatorische Unsicherheit bei Netzanschlussterminen bleibt laut Management das größte kurzfristige Risiko für die Prognosetreue; hinzu kommt nun die laufende BaFin-Prüfung als zusätzlicher Unsicherheitsfaktor für Anleger.
+- Keine Hinweise auf eine Übernahme oder einen Kontrollwechsel bei Energiekontor; die einzige größere Transaktion 2026 war der Verkauf der Windparks Haberloh/Heidkrug (ca. 93 MW) an illwerke vkw im Januar 2026 – ein reiner Projektverkauf, kein Unternehmensverkauf.
 
 ## Quellen
-- [Energiekontor Q1 2026 Quartalsmitteilung](https://www.energiekontor.de/fileadmin/user_upload/IR/berichte/finanzberichte/2026/2026-Q1_Energiekontor_Quartalsmitteilung.pdf)
+- [Energiekontor – CEO Peter Szabo](https://www.energiekontor.de/en/company/management-board-and-supervisory-board/peter-szabo.html)
 - [Energiekontor steigert H1-Umsatz um 31% – doch Verlustzone drückt Ergebnis und trübt 2026-Ausblick](https://goldesel.de/aktien/news/energiekontor-steigert-h1-umsatz-um-31-doch-verlustzone-druckt-ergebnis-und-trubt-2026-ausblick)
 - [EQS-Adhoc: Energiekontor adjusts earnings guidance for the 2026 financial year](https://www.finanzen.ch/nachrichten/aktien/eqs-adhoc-energiekontor-ag-energiekontor-adjusts-earnings-guidance-for-the-2026-financial-year-1036454968)
-- [Energiekontor: Windparkprojekt Beiersdorf-Freudenberg erreicht Financial Close](https://www.boerse-online.de/dpa-afx/eqs-news-energiekontor-windparkprojekt-beiersdorf-freudenberg-erreicht-financial-close-realisierungsarbeiten-koennen-beginnen-deutsch-489278.html)
-- [Energiekontor illwerke sign deal for two onshore wind parks of around 93 MW in Germany](https://www.rttnews.com/3612102/energiekontor-illwerke-sign-deal-for-two-onshore-wind-parks-of-around-93-mw-in-germany.aspx)
-- [Energiekontor erreicht Financial Close für Solarprojekt Kolitzheim-Herlheim](https://www.pv-magazine.de/unternehmensmeldungen/energiekontor-erreicht-financial-close-fuer-solarprojekt-kolitzheim-herlheim-und-treibt-realisierung-des-projektportfolios-weiter-voran/)
-- [Energiekontor AG – Management Board: Peter Szabo](https://www.energiekontor.de/en/company/management-board-and-supervisory-board/peter-szabo.html)
+- [Börsen-Zeitung: Energiekontor kappt Prognose – spätere Netzanschlusstermine](https://www.boersen-zeitung.de/unternehmen-branchen/energiekontor-kappt-prognose)
+- [Energiekontor (EKT) Q3 2026 Termin-Übersicht – Quartr](https://quartr.com/companies/energiekontor-ag_13618)
+- [Energiekontor Aktie: Deal zum Jahresende – Börse Express](https://www.boerse-express.com/news/articles/energiekontor-aktie-deal-zum-jahresende-862969)
+- [Energiekontor Aktie: 30,37 Prozent Anstieg im Jahr – Börse Express](https://www.boerse-express.com/news/articles/energiekontor-aktie-3037-prozent-anstieg-im-jahr-907912)
