@@ -1,52 +1,53 @@
-# Alphabet 'A' (GOOGL)
-_Aktualisiert: 09.12.2026 | Zeitraum: 02.12.2026 – 09.12.2026_
+# Alphabet Inc 'A' (GOOGL)
+_Updated: 14.12.2026 | Period: 07.12.2026 – 14.12.2026_
 
-## Portfolio-Analyse
-- **Position:** 41.21 Aktien
-- **Kaufkurs (Ø):** 235.73 EUR
-- **Aktueller Kurs:** 261.85 EUR
-- **Marktwert:** 10789.75 EUR
-- **Unrealisierter G/V:** +1074.22 EUR (+11.06%)
-- **Portfolioanteil:** 5.95%
-- **Dividenden erhalten:** 16.46 EUR
-- **Bewertung:** The share price has pulled back from the roughly 270 EUR seen in late November/early December to about 262 EUR, narrowing the unrealized gain to ~11% from ~14% a week earlier, in line with broader AI-valuation jitters rather than any company-specific bad news. Verified current P/E or P/B figures could not be confirmed in this research pass, but Q3 2026 showed continued double-digit revenue growth (+25% YoY), a strong 31.8% operating margin, and a record ~$51 Mrd. USD quarterly capex tied to AI infrastructure. Given the still-strong fundamentals, the EU-cleared Wiz acquisition, and the committed Anthropic investment, **Hold** remains the appropriate stance; this is one of the largest single positions in the portfolio (~6%), so further concentration risk should be weighed before any additional buying, especially amid ongoing "AI bubble" valuation debate and reports of a possible Asia bond issuance to help fund 2027 capex.
+## Portfolio Analysis
+- **Position:** 41.20586 shares
+- **Average purchase price:** 235.73 EUR
+- **Current price:** 249.27 EUR
+- **Market value:** 10271.38 EUR
+- **Unrealized gain/loss:** +555.85 EUR (+5.72%)
+- **Portfolio allocation:** 5.78%
+- **Dividends received:** 16.46 EUR
+- **Assessment:** The stock has pulled back from roughly 262 EUR a week ago to 249.27 EUR, trimming the unrealized gain from about +11% to +5.72%, consistent with broader "AI bubble" valuation jitters rather than any company-specific setback. No reliably sourced current P/E or P/B figure could be confirmed in this research pass, but Q3 2026 showed continued double-digit revenue growth (+25% YoY) alongside a sharp earnings miss (EPS $2.12 vs. ~$3.01 expected) and negative free cash flow driven by record AI capex. Given still-robust top-line growth, the closed/near-closed Wiz acquisition, and the committed Anthropic investment, **Hold** remains reasonable; at 5.78% of the portfolio this is a sizable single-stock position, so adding further should be weighed against concentration risk and the ongoing capex/valuation debate.
 
-## Aktuelle Meldungen
-- No new Alphabet-specific press release could be confirmed strictly within 02.12.–09.12.2026; coverage continues to center on the aftermath of Q3 2026 earnings (28.10.2026) and year-end dividend logistics.
-- The regular Q4 2026 common-stock dividend is scheduled for payment on 14.12.2026, with a record date of 07.12.2026 (falls just before this reporting window's close).
-- The European Commission's unconditional clearance of the roughly $32 Mrd. USD Wiz cloud-security acquisition remains the most significant recent corporate event, as the deal nears closing — Google's largest acquisition to date.
-- Reports from late November 2026 that Alphabet is considering an Asia-based bond issuance to help fund its AI infrastructure buildout remain relevant context, amid broader market concern about an "AI bubble."
-- Regulatory scrutiny in the EU (DMA, antitrust, and privacy matters around Search and advertising) continues in the background; no new verified fine or ruling with a confirmed date in this window was found.
+## Recent News
+- No Alphabet-specific press release could be confirmed strictly within the 07.12.–14.12.2026 window; coverage continues to center on the aftermath of Q3 2026 earnings (28.10.2026) and year-end dividend logistics.
+- The regular Q4 2026 common-stock dividend of $0.22/share is payable on 14.12.2026 to stockholders of record as of 07.12.2026 — exactly spanning this reporting period.
+- One source (NewsBytes, undated) reports Alphabet raised its 2026 capex guidance further to a $195–205 billion range, while another (Newsquawk, dated 03.12.2026) still cites the earlier $180–190 billion figure as "unchanged" — the two could not be reconciled with certainty in this pass.
+- Reports of longtime Google engineering leader Jeff Dean departing after 27 years to launch a new AI venture with Sanjay Ghemawat continue to circulate, alongside commentary on a reported ~6% share-price drop tied to search-growth concerns, AI spending, and executive departures; exact dates could not be confirmed.
+- EU regulatory scrutiny (DMA, antitrust, privacy matters around Search and advertising) continues in the background; no new verified fine or ruling with a confirmed date in this window was found.
 
 ## Management
-- CEO Sundar Pichai's public appearances through 2026 (Cheeky Pint podcast, Fortune, 60 Minutes, ppc.land, The Verge's Decoder) have consistently defended the company's elevated capex against "AI bubble" criticism, acknowledged compute/silicon supply constraints, and conceded "irrational" elements in the current AI investment cycle.
-- No new, specifically dated Pichai statement from within 02.12.–09.12.2026 was identified; the points above reflect the ongoing 2026 interview cycle.
-- CFO Anat Ashkenazi reiterated on the Q3 earnings call that capital expenditures are expected to rise "significantly" again in 2027, with further detail expected at the Q4 2026 earnings call (early 2027).
-- No new executive departures or management changes specific to this window were found.
+- CEO Sundar Pichai's public appearances through 2026 (Cheeky Pint podcast, Fortune, ppc.land, CMSWire/Alex Kantrowitz interview in October) have consistently defended elevated AI capex against "bubble" criticism, called wafer/compute supply the "fundamental bottleneck," and pushed back on doubts about Google's ability to compete at the AI frontier.
+- No new, specifically dated Pichai statement from within 07.12.–14.12.2026 was identified; the points above reflect the ongoing 2026 interview cycle rather than news from this exact week.
+- CFO Anat Ashkenazi reiterated on the Q3 earnings call that capital expenditures are expected to rise "significantly" again in 2027, with further detail expected at the Q4 2026 earnings call (early 2027); she is also scheduled to appear at investor conferences into 2026/2027.
+- Unconfirmed reports describe the departure of longtime engineering leader Jeff Dean (after 27 years) alongside Sanjay Ghemawat to start a new venture; this could not be independently verified with a firm date.
 
-## Finanzielles
-- Q3 2026 (reported 28.10.2026) remains the latest reported quarter: revenue of $127.6 Mrd. USD (+25% YoY, 13th consecutive quarter of double-digit growth); operating income +30% YoY at a 31.8% operating margin; net income fell to $26.2 Mrd. USD (vs. $35.0 Mrd. USD a year earlier), partly due to a loss on equity investments; diluted EPS of $2.12 vs. an analyst expectation of roughly $3.01.
-- Google Cloud revenue roughly doubled to about $30.7 Mrd. USD (~+103% YoY); Search & Other revenue grew 12% to about $63.4 Mrd. USD.
-- Capital expenditures reached about $51.4 Mrd. USD in Q3 2026 (vs. ~$24 Mrd. USD a year earlier), pushing free cash flow negative at roughly -$9.1 Mrd. USD for the quarter.
-- Full-year 2026 capex guidance is reported at roughly $180–205 Mrd. USD depending on the source, with management signaling a further significant step-up for 2027; reports of a possible Asia bond issuance point to a supplementary debt-financing component for the AI buildout.
-- For this portfolio position: market value 10789.75 EUR, unrealized gain +1074.22 EUR (+11.06%), dividends received 16.46 EUR. No verified current P/E or P/B figures could be confirmed in this research pass.
+## Financials
+- Q3 2026 (reported 28.10.2026) remains the latest reported quarter: revenue of $127.6 billion (+25% YoY, extending a streak of double-digit growth); net income fell to $26.2 billion (vs. $35.0 billion a year earlier), partly due to a loss on equity investments; diluted EPS of $2.12 missed analyst expectations of roughly $3.01.
+- Google Cloud revenue roughly doubled YoY; cloud backlog reportedly reached around $462–514 billion over the course of 2026 (figures vary by quarter/source: Q1 ~$462bn, Q2 ~$514bn).
+- Capital expenditures reached roughly $51 billion in Q3 2026 alone (vs. ~$24 billion a year earlier), pushing free cash flow negative for the quarter.
+- Full-year 2026 capex guidance is reported in a range of roughly $180–205 billion depending on the source (not fully reconciled in this pass), with management signaling a further significant step-up for 2027.
+- For this portfolio position: market value 10271.38 EUR, unrealized gain +555.85 EUR (+5.72%), dividends received 16.46 EUR. No verified current P/E or P/B ratio could be confirmed in this research pass.
 
-## Strategie & Ausblick
-- Alphabet continues to push AI products across its stack (Gemini model generations, Gemini app reportedly surpassing 1 billion users, Gemini Enterprise/agent platforms, in-house TPU chips), backed by continued heavy capital investment.
-- The EU clearance of the ~$32 Mrd. USD Wiz acquisition marks a major milestone in Alphabet's largest-ever M&A deal; the planned investment of up to $40 Mrd. USD in Anthropic (with $10 Mrd. USD committed upfront and $30 Mrd. USD tied to milestones) remains a key strategic theme, aimed in part at securing roughly 5 GW of TPU compute capacity for Anthropic.
-- Management has signaled that 2027 capital expenditures will again increase "significantly" above the already-elevated 2026 level, with further detail expected at the Q4 2026 earnings call.
-- Watch points: trajectory of Search and advertising revenue, the impact of further capex increases on free cash flow, possible debt financing (including a potential Asia bond issuance), progress of ongoing EU antitrust and privacy proceedings, and further potential mark-to-market swings in Alphabet's equity investments.
+## Strategy & Outlook
+- Alphabet continues pushing AI products across its stack (Gemini model generations, reportedly over 1 billion app users, Gemini Enterprise/agent platforms, in-house TPU chips), backed by sustained heavy capital investment.
+- The Wiz cloud-security acquisition (Alphabet's largest-ever deal, reported variously at ~$29.5–32 billion) and the planned investment of up to $40 billion in Anthropic ($10 billion committed upfront, $30 billion tied to milestones, reportedly helping secure roughly 5 GW of TPU compute capacity) remain key strategic themes.
+- Acquisition spending overall surged in 2026, with one analysis estimating ~$33.7 billion spent on M&A in H1 2026 alone — roughly a hundred times the H1 2025 pace — alongside the earlier announced Intersect Power deal to expand energy supply for data centers.
+- Management has signaled that 2027 capital expenditures will again increase "significantly" above the already-elevated 2026 level, with further detail expected at the Q4 2026 earnings call in early 2027.
+- Watch points: reconciling the conflicting 2026 capex guidance figures, trajectory of Search and advertising revenue amid reported growth concerns, impact of further capex increases on free cash flow, progress of ongoing EU antitrust/privacy proceedings, and any confirmation of senior engineering departures (e.g., Jeff Dean).
 
-## Quellen
+## Sources
+- [Newsquawk – Alphabet (GOOG) expects FY26 capex at ~USD 180-190bln (unchanged)](https://www.newsquawk.com/headlines/alphabet-goog-expects-fy26-capex-at-usd-180-190bln-unchanged)
+- [NewsBytes – Alphabet shares fall 6% amid search slowdown, AI costs, departures](https://www.newsbytesapp.com/news/business/alphabet-shares-fall-6-amid-search-slowdown-ai-costs-departures/tldr)
+- [Börse Express – Alphabet: 59 Millionen Marvell-Aktien gesichert](https://www.boerse-express.com/news/articles/alphabet-59-millionen-marvell-aktien-gesichert-942446)
+- [Alphabet Investor Relations – Second Quarter 2026 Results](https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Second-Quarter-2026-Results-2026-Y3uQ6H4ZJa/default.aspx)
 - [TechPowerUp – Alphabet Announces Q3 2026 Results, Revenue at USD 127.6 Billion](https://www.techpowerup.com/354262/alphabet-announces-q3-2026-results-revenue-at-usd-127-6-billion)
-- [NY1/AP – Google misses revenue expectations, Alphabet stock sinks in early after-hours trading](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/28/google-misses-revenue-expectations-alphabet-stock-sinks-in-early-after-hours-trading)
 - [9to5Google – Alphabet Q3 2026 earnings](https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/)
-- [Alphabet Inc. – Form 8-K Q3 2026 exhibit (SEC)](https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm)
-- [Verdict – Alphabet Q3 2026 results coverage](https://www.verdict.co.uk/?p=404597)
-- [ppc.land – Google Search sales gain just $79M on Q2 as query growth hits 5-year high](https://ppc.land/google-search-sales-gain-just-79m-on-q2-as-query-growth-hits-5-year-high/)
+- [blog.google – Q3 2026 earnings call: Remarks from our CEO](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/)
+- [ppc.land – Sundar Pichai's candid take on AI search latency and Google's $180bn bet](https://ppc.land/sundar-pichais-candid-take-on-ai-search-latency-and-googles-180bn-bet/)
+- [CMSWire – Sundar Pichai: Google's frontier imperative, compute scarcity dilemmas, future AI products and business](https://www.cmswire.com/digital-experience/sundar-pichai-googles-frontier-imperative-compute-scarcity-dilemmas-future-ai-products-and-busin/)
 - [FourWeekMBA – Alphabet Spent ~$33.7 Billion on Acquisitions in H1 2026](https://fourweekmba.com/ai-alphabet-h1-2026-acquisition-spend-wiz-enterprise-cloud-moat/)
 - [PrivSource – Alphabet (Google) Plans Up to $40B Investment in Anthropic](https://www.privsource.com/acquisitions/deal/alphabet-google-plans-up-to-40b-investment-in-anthropic-ane_5ZSEkD)
 - [Alphabet Investor Relations – Agreement to Acquire Intersect (abc.xyz)](https://abc.xyz/investor/news/news-details/2025/Alphabet-Announces-Agreement-to-Acquire-Intersect-to-Advance-U-S--Energy-Innovation-2025-DVIuVDM9wW/)
-- [Cheeky Pint – The history and future of AI at Google, with Sundar Pichai](https://cheekypint.transistor.fm/31)
-- [ppc.land – Sundar Pichai's candid take on AI, Search latency, and Google's $180bn bet](https://ppc.land/sundar-pichais-candid-take-on-ai-search-latency-and-googles-180bn-bet/)
-- [Fortune – Google CEO Sundar Pichai says AI spending still makes sense despite bubble fears](https://dc.fortune.com/2026/02/19/google-ceo-sundar-pichai-says-ai-spending-still-makes-sense-despite-bubble-fears/)
