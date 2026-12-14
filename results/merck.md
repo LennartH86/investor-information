@@ -1,46 +1,48 @@
-# Merck Gruppe / Merck KGaA (MRK.DE)
-_Aktualisiert: 09.12.2026 | Zeitraum: 02.12.2026 – 09.12.2026_
-
-> Hinweis: Es handelt sich um die deutsche Merck KGaA (Darmstadt), nicht um das US-amerikanische Unternehmen Merck & Co.
+# Merck KGaA (MRK.DE)
+_Aktualisiert: 14.12.2026 | Zeitraum: 07.12.2026 – 14.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 27 Aktien
 - **Kaufkurs (Ø):** 102,97 EUR
-- **Aktueller Kurs:** 159,00 EUR
-- **Marktwert:** 4.293,00 EUR
-- **Unrealisierter G/V:** +1.494,95 EUR (+53,43%)
-- **Portfolioanteil:** 2,37%
+- **Aktueller Kurs:** 153,15 EUR
+- **Marktwert:** 4135,05 EUR
+- **Unrealisierter G/V:** +1337,00 EUR (+47,78%)
+- **Portfolioanteil:** 2,33%
 - **Dividenden erhalten:** 154,74 EUR
-- **Bewertung:** Der Kurs ist im Berichtszeitraum weiter gestiegen (156,90 EUR → 159,00 EUR), der unrealisierte Gewinn liegt inzwischen bei gut +53%. Verlässliche aktuelle KGV-/KBV-Kennzahlen lassen sich aus den ausgewerteten Quellen weiterhin nicht direkt ableiten; auf Basis der EPS-pre-Guidance 2026 ergibt sich rechnerisch ein KGV im niedrigen bis mittleren Zwanziger-Bereich. JPMorgan nennt ein Kursziel von 180 EUR, was bei aktuellem Kurs noch rund 13% Potenzial implizieren würde. Die Dividende von 2,20 EUR/Aktie entspricht beim jetzigen Kurs nur noch einer Rendite von rund 1,4%. Mit dem nun vollzogenen Closing der Bio-Techne-Übernahme ist die größte strategische Unsicherheit des Jahres beseitigt; angesichts der soliden operativen Entwicklung, der wiederholten Guidance-Anhebungen und des positiven Analysten-Kursziels bleibt **Halten** die naheliegende Einschätzung, eine punktuelle Aufstockung wäre angesichts des bereits sehr deutlichen Kursplus seit Kauf nicht zwingend, aber angesichts des Kursziel-Potenzials vertretbar. (EN: The share price continued to rise over the reporting window (€156.90 → €159.00), pushing the unrealized gain to just over +53%. Reliable current P/E or P/B figures still cannot be derived directly from the sources reviewed; based on the 2026 EPS-pre guidance this implies a P/E in the low-to-mid twenties. JPMorgan has a price target of €180, implying roughly 13% further upside from the current price. The €2.20/share dividend now implies a yield of only around 1.4%. With the Bio-Techne acquisition now completed, the year's largest strategic uncertainty has been removed; given the solid operating trend, the repeated guidance upgrades and the positive analyst price target, **Hold** remains the sensible stance, with a selective top-up defensible given the price-target upside, though not essential given the already sizeable gain since purchase.)
+- **Bewertung:** Die Position entwickelt sich sehr erfreulich: Der Kurs hat sich seit Erstkauf um fast 50% erhöht, gestützt durch angehobene Jahresprognosen (Q1–Q3 2026) und den erfolgreichen Abschluss der milliardenschweren Bio-Techne-Übernahme Anfang Dezember 2026. Risiken liegen im Integrationsaufwand mehrerer großer Zukäufe (Bio-Techne, SpringWorks, Rapid Micro Biosystems) sowie im geplanten Verkauf des CDMO-Geschäfts an Lonza. EN summary: The position shows strong gains (+47.78%), supported by raised full-year guidance and the completed Bio-Techne acquisition, though integration risk from multiple large deals remains a watch item.
 
 ## Aktuelle Meldungen
-- Merck KGaA hat am 2. Dezember 2026 den Abschluss (Closing) der Übernahme von Bio-Techne Corporation (USA) für rund 11,3 Mrd. USD bekanntgegeben; damit erweitert sich die Präsenz im wachstumsstarken Life-Science-Bereich (Spatial Biology, Multi-Omics, Proteomics, Diagnostik, Zell- und Gentherapie). (EN: On December 2, 2026, Merck KGaA announced the completion of its acquisition of Bio-Techne Corporation (US) for approximately $11.3 billion, expanding its presence in high-growth life science markets such as spatial biology, multi-omics, proteomics, diagnostics, and cell and gene therapy.)
-- Am 1. Dezember 2026 wurde bekannt, dass Khadija Ben Hammada den Vorstand (Executive Board) verlässt, um sich anderen Aufgaben außerhalb des Unternehmens zu widmen. (EN: On December 1, 2026, it was announced that Khadija Ben Hammada will step down from the Executive Board to pursue opportunities outside the company.)
-- Die Aktie legte in der Berichtswoche weiter zu und schloss am 4. Dezember bei 159,00 EUR (+rund 5,5% auf Wochensicht); JPMorgan nennt ein Kursziel von 180 EUR. (EN: The share price continued to climb during the reporting week, closing on December 4 at €159.00, up roughly 5.5% for the week; JPMorgan has a price target of €180.)
+- 02./03.12.2026: Merck KGaA schließt die rund 11,3 Mrd. USD (9,9 Mrd. EUR) schwere Übernahme von Bio-Techne Corporation (USA) ab und erweitert damit die Präsenz im wachstumsstarken Life-Science-Markt – die größte Akquisition des Konzerns seit über zehn Jahren.
+- 01.12.2026: Vorstandsmitglied Khadija Ben Hammada verlässt den Executive Board des Konzerns, um sich außerhalb des Unternehmens neuen Aufgaben zu widmen.
+- 16.11.2026: Merck unterzeichnet eine verbindliche Vereinbarung zur Übernahme von Rapid Micro Biosystems, einem Anbieter automatisierter mikrobiologischer Qualitätskontrolllösungen.
+- 13.11.2026: Veröffentlichung der Q3-2026-Zahlen ("Merck Delivers Solid Q3 2026 Results") inkl. erneuter Anhebung der Jahresprognose.
+- Merck hat zudem eine verbindliche Vereinbarung zum Verkauf des CDMO-Geschäfts (Life-Science-Sparte) an Lonza unterzeichnet; die Übernahme von Silence Therapeutics soll im 1. Quartal 2027 abgeschlossen werden.
 
 ## Management
-- Kai Beckmann ist seit 1. Mai 2026 Vorsitzender der Geschäftsleitung (CEO) von Merck KGaA, als Nachfolger von Belén Garijo; er treibt das nun abgeschlossene Bio-Techne-Closing sowie die weiterhin laufende Silence-Therapeutics-Übernahme voran. (EN: Kai Beckmann has been Chairman of the Executive Board (CEO) of Merck KGaA since May 1, 2026, succeeding Belén Garijo; he is driving the now-completed Bio-Techne closing as well as the still-pending Silence Therapeutics acquisition.)
-- Khadija Ben Hammada verlässt zum 1. Dezember 2026 den Vorstand; ein Nachfolger bzw. eine Nachfolgerin sowie Details zur künftigen Ressortaufteilung wurden in den ausgewerteten Quellen nicht gefunden. (EN: Khadija Ben Hammada is leaving the Executive Board as of December 1, 2026; a successor and details on the future division of responsibilities were not found in the sources reviewed.)
-- Belén Garijo ist seit Ende April/Anfang Mai 2026 CEO von Sanofi; kein neues Interview aus dem aktuellen Berichtszeitraum gefunden. (EN: Belén Garijo has been Sanofi's CEO since late April/early May 2026; no new interview from the current reporting window was found.)
+- Seit 01.05.2026 ist Kai Beckmann (zuvor CEO der Sparte Electronics) neuer Vorsitzender des Executive Boards (CEO) von Merck KGaA. Die Ablösung erfolgte planmäßig auf der Hauptversammlung im April 2026.
+- Belén Garijo, die bisherige CEO, hat den Konzern nach fünfjähriger Amtszeit verlassen und wechselt als CEO zum französischen Pharmakonzern Sanofi (Amtsantritt dort laut Berichten Ende April 2026).
+- Am 01.12.2026 gab Merck zudem den Abgang von Vorstandsmitglied Khadija Ben Hammada bekannt (siehe "Aktuelle Meldungen").
 
 ## Finanzielles
-- Q3 2026 (veröffentlicht 12./13.11.2026, weiterhin jüngster Berichtszeitpunkt): Konzernumsatz rund 5,6 Mrd. EUR (+5,1% organisch ggü. 5,3 Mrd. EUR im Vorjahr), EBITDA pre rund 1,7 Mrd. EUR (nahezu unverändert ggü. Vorjahr). (EN: Q3 2026 (published Nov 12/13, 2026, still the latest reporting point): group net sales of roughly €5.6bn (+5.1% organically vs. €5.3bn prior year), EBITDA pre roughly €1.7bn (nearly flat year-on-year).)
-- Jahresprognose 2026 (dritte Anhebung in Folge): Umsatz 21,5–21,9 Mrd. EUR, EBITDA pre 6,2–6,4 Mrd. EUR; die Prognose unterstellt die Konsolidierung von Bio-Techne bereits ab Dezember 2026, was durch das nun vollzogene Closing bestätigt wird. (EN: Full-year 2026 guidance (third consecutive upgrade): sales €21.5–21.9bn, EBITDA pre €6.2–6.4bn; the guidance assumes Bio-Techne consolidation already from December 2026, now confirmed by the completed closing.)
-- Dividende für das Geschäftsjahr 2025 lag bei 2,20 EUR je Aktie; beim jetzigen Kurs von 159,00 EUR ergibt sich eine Dividendenrendite von rund 1,4%. (EN: The dividend for fiscal year 2025 was €2.20 per share; at the current price of €159.00 this implies a dividend yield of roughly 1.4%.)
-- Bio-Techne wurde für rund 11,3 Mrd. USD (ca. 9,9 Mrd. EUR Unternehmenswert) übernommen, finanziert über vorhandene Barmittel und neue Schulden bei Erhalt des Investment-Grade-Ratings; erwartete jährliche Kostensynergien von rund 140 Mio. EUR sollen bis zum dritten Jahr nach Abschluss vollständig realisiert werden. (EN: Bio-Techne was acquired for approximately $11.3bn (~€9.9bn enterprise value), financed through existing cash and new debt while maintaining investment-grade rating; expected annual cost synergies of roughly €140 million are to be fully realized by the third year after completion.)
+- **Q1 2026 (13.05.):** Konzernumsatz 5,1 Mrd. EUR (Q1 2025: 5,3 Mrd. EUR), EBITDA pre 1,5 Mrd. EUR, organisches Wachstum +5,3%. Prognoseanhebung auf 20,4–21,4 Mrd. EUR Umsatz.
+- **Q2 2026 (08.06.):** Konzernumsatz 5,4 Mrd. EUR (Q2 2025: 5,3 Mrd. EUR), organisches Wachstum +4,1%. Erneute Prognoseanhebung sowie Ankündigung der Bio-Techne-Übernahme.
+- **Q3 2026 (13.11.):** Konzernumsatz organisch +5,1% auf 5,6 Mrd. EUR (Q3 2025: 5,3 Mrd. EUR), EBITDA pre stabil bei 1,7 Mrd. EUR. Jahresprognose erneut angehoben auf Umsatz 21,5–21,9 Mrd. EUR und EBITDA pre 6,2–6,4 Mrd. EUR.
+- Hinweis: Die Q3-Prognose berücksichtigt den Bio-Techne-Beitrag voraussichtlich erst für den Monat Dezember 2026 als Portfolioeffekt; das tatsächliche Closing-Datum kann hiervon abweichen.
 
 ## Strategie & Ausblick
-- Mit dem Closing der Bio-Techne-Übernahme am 2. Dezember 2026 ist der größte strategische Schritt des Jahres abgeschlossen; der Fokus verschiebt sich nun auf die Integration und die Realisierung der angestrebten Synergien. (EN: With the closing of the Bio-Techne acquisition on December 2, 2026, the year's largest strategic step is complete; the focus now shifts to integration and realizing the targeted synergies.)
-- Die Übernahme von Silence Therapeutics (siRNA-Biotech, u.a. Wirkstoff Divesiran gegen Polycythaemia vera, vereinbart Oktober 2026, rund 1,3 Mrd. USD) soll weiterhin im ersten Quartal 2027 abgeschlossen werden. (EN: The acquisition of Silence Therapeutics (siRNA biotech, including the divesiran asset for polycythemia vera, agreed October 2026, roughly $1.3bn) is still expected to close in Q1 2027.)
-- Der im November besiegelte Verkauf des CDMO-Geschäfts an Lonza bleibt ein weiterer Baustein der Portfoliokonzentration auf innovationsgetriebene Geschäfte; Closing weiterhin Mitte 2027 erwartet. (EN: The sale of the CDMO business to Lonza, signed in November, remains a further step in focusing the portfolio on innovation-driven businesses; closing still expected mid-2027.)
-- Zu beobachten: Integration von Bio-Techne und erste Konsolidierungseffekte, Nachfolgeregelung für die ausscheidende Vorständin Ben Hammada, finaler Abschluss der Silence-Therapeutics-Übernahme, sowie mögliche weitere Prognoseanpassungen mit dem Jahresabschluss 2026 (voraussichtlich März 2027). (EN: To watch: Bio-Techne integration and initial consolidation effects, the succession arrangement for the departing board member Ben Hammada, final completion of the Silence Therapeutics acquisition, and possible further guidance adjustments with the FY2026 annual report (expected March 2027).)
+- Fokus auf Ausbau des Life-Science-Geschäfts durch mehrere große Zukäufe 2026: Bio-Techne (~11,3 Mrd. USD, abgeschlossen Dez. 2026), SpringWorks Therapeutics (Enterprise Value 3 Mrd. EUR / 3,4 Mrd. USD, bereits abgeschlossen), Rapid Micro Biosystems (Nov. 2026) sowie die laufende Übernahme von Silence Therapeutics (Closing erwartet Q1 2027).
+- Gleichzeitige Portfoliobereinigung: geplanter Verkauf des CDMO-Geschäfts (Life Science) an Lonza.
+- Erwartete jährliche Kostensynergien aus der Bio-Techne-Übernahme von rund 140 Mio. EUR, vollständig realisiert bis zum dritten Jahr nach Abschluss.
+- Unter neuem CEO Kai Beckmann (seit Mai 2026) wird die Wachstumsstrategie über alle drei Unternehmensbereiche (Healthcare, Life Science, Electronics) fortgeführt; die Jahresprognose 2026 wurde im Jahresverlauf dreimal angehoben.
 
 ## Quellen
-- [Merck KGaA, Darmstadt, Germany, Completes US$11.3 Billion Acquisition of Bio-Techne – chemanager-online.com](https://chemanager-online.com/en/news/merck-completes-acquisition-of-bio-techne)
-- [Merck KGaA Secures $11.3 Billion Purchase of Bio-Techne – news.bloomberglaw.com](https://news.bloomberglaw.com/health-law-and-business/merck-kgaa-to-buy-us-company-bio-techne-for-11-3-billion)
-- [Merck KGaA to acquire Bio-Techne in $11.3bn deal to strengthen life sciences leadership – leadersleague.com](https://www.leadersleague.com/en/news/merck-kgaa-to-acquire-bio-techne-in-11-3bn-deal-to-strengthen-life-sciences-leadership)
-- [Merck erzielt solides Ergebnis im 3. Quartal 2026 – chemanager-online.com](https://chemanager-online.com/de/news/merck-erzielt-solides-ergebnis-im-3-quartal-2026)
-- [Merck KGaA, Darmstadt, Germany: Q3 2026 News – emdgroup.com](https://www.emdgroup.com/en/news-stories.html)
-- [Kai Beckmann wird zum 1. Mai 2026 neuer CEO von Merck – chemie.de](https://www.chemie.de/news/1188594/)
-- [Belén Garijo's prescription for Germany's Merck – semafor.com](https://www.semafor.com/article/11/14/2025/beln-garijos-prescription-for-germanys-merck)
-- [Aktiencheck: Merck Aktie DAX-Gewinner der Woche – aktiencheck.de](https://aktiencheck.de/artikel/merck-aktie-dax-gewinner-der-woche-drei-plustage-neues-jahreshoch-wie-weit)
+- [Merck KGaA, Darmstadt, Germany: Guidance for 2025 Delivered, Growth Foundation in Place](https://www.emdgroup.com/en/news/q4-2025-05-03-2026)
+- [Merck Delivers Solid Q3 2026 Results and Advances Strategic Priorities Across the Business](https://www.chemeurope.com/en/news/1190328/merck-delivers-solid-q3-2026-results-and-advances-strategic-priorities-across-the-business.html)
+- [Merck erzielt solides Ergebnis im 3. Quartal 2026 und treibt strategische Prioritäten voran (chemie.de)](https://www.chemie.de/news/1190328/merck-erzielt-solides-ergebnis-im-3-quartal-2026-und-treibt-strategische-prioritaeten-voran.html)
+- [Merck hebt Prognose für das Gesamtjahr an und erwartet bis zu 21,4 Mrd. € Umsatz](https://www.chemie.de/news/1188686/merck-hebt-prognose-fuer-das-gesamtjahr-an-und-erwartet-bis-zu-21-4-mrd-umsatz.html)
+- [03.12.2026 • Merck completes acquisition of Bio-Techne (chemanager-online.com)](https://chemanager-online.com/en/news/merck-completes-acquisition-of-bio-techne)
+- [Merck KGaA throws down $11.3B for Bio-Techne in its biggest deal since 2015 Sigma-Aldrich buy (FiercePharma)](https://www.fiercepharma.com/pharma/merck-kgaa-throws-down-113b-bio-techne-biggest-deal-2015-sigma-aldrich-buy)
+- [Merck concludes SpringWorks acquisition for $3.4bn (Yahoo Finance)](https://finance.yahoo.com/news/merck-concludes-springworks-acquisition-3-110317716.html)
+- [Kai Beckmann folgt im Mai 2026 auf Belén Garijo als neuer CEO von Merck (chemie.de)](https://www.chemie.de/news/1187235/)
+- [Merck KGaA, grappling with geopolitical tensions, reveals CEO transition (FiercePharma)](https://www.fiercepharma.com/pharma/merck-kgaa-names-new-ceo-geopolitical-tension-roils-pharma-semiconductor-giant)
+- [Belén Garijo (Wikipedia)](https://en.wikipedia.org/wiki/Bel%C3%A9n_Garijo)
