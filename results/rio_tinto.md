@@ -1,43 +1,46 @@
 # Rio Tinto (RIO.L)
-_Aktualisiert: 09.12.2026 | Zeitraum: 02.12.2026 – 09.12.2026_
+_Updated: 14.12.2026 | Period: 07.12.2026 – 14.12.2026_
 
-## Portfolio-Analyse
-- **Position:** 80 Aktien
-- **Kaufkurs (Ø):** 57.28 EUR
-- **Aktueller Kurs:** 73.75 EUR
-- **Marktwert:** 5900.00 EUR
-- **Unrealisierter G/V:** +1286.34 EUR (+27.88%)
-- **Portfolioanteil:** 3.26%
-- **Dividenden erhalten:** 1128.54 EUR
-- **Bewertung:** No fresh KGV/KBV figures surfaced this week, but the stock remains near recent highs and comfortably above the average purchase price, supported by steady Q3 production (copper, lithium, iron ore) and continued progress at Simandou and Oyu Tolgoi. This position has already received substantial dividends (over 1,100 EUR), reinforcing Rio Tinto's role as a reliable income holding on top of the ~28% unrealized capital gain. Given the strong run since purchase and no major new catalyst this week, **Hold** remains the sensible stance; the current price level is not particularly attractive for adding to the position.
+## Portfolio Analysis
+- **Position:** 80 shares
+- **Average purchase price:** 57.28 EUR
+- **Current price:** 73.86 EUR
+- **Market value:** 5908.80 EUR
+- **Unrealized gain/loss:** +1295.14 EUR (+28.07%)
+- **Portfolio allocation:** 3.32%
+- **Dividends received:** 1128.54 EUR
+- **Assessment:** No fresh P/E or P/B figures surfaced this week, but the stock continues to trade near recent highs, supported by the $2.75bn Franco-Nevada streaming deal and the $2.9bn Kennecott life-extension investment announced just before this window, plus confirmation of the 14 December year-end investor update. The position is up roughly 28% on a capital basis and has already returned over 1,100 EUR in dividends, a sum equal to about 19% of the current market value — underscoring Rio Tinto's role as a reliable income holding on top of solid capital appreciation. With no new red flags and continued portfolio optimisation (capital returns, copper/aluminium growth), **Hold** remains sensible; the current level is not a compelling entry point for adding.
 
-## Aktuelle Meldungen
-- No major Rio Tinto-specific press release was found dated within this exact window (02–09 December 2026); the newsroom's most recent dated item before this window was the 3 December 2026 ASX/LSE notice on PDMR (persons discharging managerial responsibility) shareholdings, covering deferred bonus shares awarded to executives on 1 December 2026, some of which were sold to cover withholding tax.
-- A Rio Tinto 2026 year-end investor update webcast, hosted by CEO Simon Trott and CFO Peter Cunningham, is scheduled for 14 December 2026 (just after this reporting window) and will be the next notable company event.
-- The Yinhawangka Aboriginal Corporation and Rio Tinto signed an interim modernised agreement (originally reported December 2025), with the full agreement still expected to be finalised in 2026.
-- Rio Tinto confirmed it is no longer considering a possible merger or other business combination with Glencore plc.
+## Recent News
+- **Franco-Nevada streaming agreement (9 December 2026):** Rio Tinto announced a $2.75 billion streaming deal with Franco-Nevada, under which Rio Tinto receives a $2.75bn upfront cash payment at completion in exchange for silver deliveries referenced to production from its Kennecott copper operation in Utah. Completion was expected before year-end, with no third-party or regulatory approvals required beyond customary closing conditions.
+- **Kennecott life extension (around 9–10 December 2026):** Rio Tinto approved a $2.9 billion investment to extend the life of the Kennecott copper mine in Utah, reinforcing its copper growth strategy alongside the Franco-Nevada deal.
+- **Year-end investor update (14 December 2026):** CEO Simon Trott and CFO Peter Cunningham hosted Rio Tinto's 2026 year-end investor update webcast on this date, the key scheduled event within this reporting window.
+- **Shareholding notice (3 December 2026):** Rio Tinto filed a routine ASX/LSE notice of director/PDMR share dealings, including vested bonus-deferral shares for Trott and Cunningham.
+- Rio Tinto reiterated it is no longer pursuing a possible merger or business combination with Glencore plc, as no deal delivering shareholder value could be reached.
 
 ## Management
-- CEO **Simon Trott** remains in post; no new leadership changes were identified this week.
-- Trott's public remarks continue to emphasise capital discipline, portfolio optimisation and long-term growth, in line with the "stronger, sharper and simpler" strategic messaging reiterated earlier in 2026.
+- CEO **Simon Trott** (successor to Jakob Stausholm) remains in post; no new leadership changes identified this week.
+- Trott personally hosted the 14 December year-end investor update alongside CFO Peter Cunningham, continuing to emphasise capital discipline, portfolio optimisation and the "stronger, sharper and simpler" strategic direction.
+- Trott's public messaging frames his goal as moving Rio Tinto into "a new era of delivery and growth" and becoming "the most valued metals and mining business."
 
-## Finanzielles
-- Latest operational disclosure remains the Q3 2026 production results (14 October 2026): consolidated copper production roughly flat year-on-year at 205kt for the quarter (646kt year-to-date), Oyu Tolgoi copper output up 29% YTD, and Simandou reaching a run-rate of about 10 Mtpa. Full-year 2026 copper guidance of 800-870kt was reaffirmed.
+## Financials
+- The $2.75bn Franco-Nevada streaming payment and the $2.9bn Kennecott investment are the most significant financial items this week, both centred on strengthening the copper business.
+- Latest operational disclosure remains the Q3 2026 production results (14 October 2026): copper production roughly flat year-on-year at 205kt for the quarter (646kt year-to-date, +1%), Oyu Tolgoi copper output up 29% YTD, and Simandou reaching a run-rate of about 10 Mtpa. Full-year 2026 copper guidance of 800-870kt was reaffirmed.
 - The company remains on track for a $1.8 billion annualised productivity benefit run-rate by the end of 2026.
-- No new quarterly or annual financial statements were released this week; the next scheduled major financial disclosure is the Q4/full-year 2026 production and results update expected in January/February 2027, alongside the 14 December year-end investor webcast.
+- No new quarterly or annual financial statements were released this week; the next scheduled major financial disclosure is the Q4/full-year 2026 production and results update expected in January/February 2027.
 
-## Strategie & Ausblick
-- Copper remains the central long-term growth driver, underpinned by Oyu Tolgoi's ramp-up, the Resolution Copper project in Arizona (~$144 million total investment approved, Rio Tinto's share ~$79 million), and the Nuton copper bioleaching technology milestone reported in the US.
-- The joint acquisition (with Chalco) of Votorantim's stake in CBA (Brazilian low-carbon aluminium business; Rio Tinto's share valued at roughly $297.8 million) remains pending regulatory approval; no closing has been reported yet.
+## Strategy & Outlook
+- Copper remains the central long-term growth driver: the Kennecott life extension ($2.9bn) and Franco-Nevada streaming deal ($2.75bn upfront) both reinforce this, alongside Oyu Tolgoi's ramp-up and the Resolution Copper project in Arizona.
+- The joint acquisition (with Chalco) of Votorantim's stake in CBA (Brazilian low-carbon aluminium business; Rio Tinto's share valued at roughly $297.8 million) remains pending regulatory approval.
 - Simandou's ramp toward full capacity and the ongoing integration of Arcadium Lithium continue as medium-term growth drivers, alongside the now-closed chapter on a potential Glencore combination.
-- The 14 December 2026 year-end investor update is expected to provide fresh guidance and strategic commentary shortly after this reporting window.
+- The 14 December 2026 year-end investor update is expected to have provided fresh guidance and strategic commentary for 2027, with further detail likely to surface in coming weeks.
 
-## Quellen
-- [Rio Tinto Newsroom – riotinto.com](https://riotinto.com/en/news)
-- [Rio Tinto news feed – riotinto.com](https://www.riotinto.com/news/feed/)
-- [Notice to ASX/LSE – PDMR shareholding, 3 Dec 2026 – investegate.co.uk](https://www.investegate.co.uk/announcement/rns/rio-tinto--rio/director-pdmr-shareholding/9908294)
+## Sources
+- [Rio Tinto announces $2.75 billion streaming agreement with Franco-Nevada – riotinto.com](https://www.riotinto.com/en/news/releases/2026/rio-tinto-announces-2-75-billion-streaming-agreement-with-franco-nevada)
+- [Rio Tinto $2.75bn streaming agreement – London Stock Exchange](https://www.londonstockexchange.com/en/news/article/RIO/rio-tinto-announces-2-75bn-streaming-agreement/a965-af-e1-b3-61-4eec91)
+- [Rio Tinto invests billions to extend Kennecott operations, strengthen copper supply – Utah Business](https://www.utahbusiness.com/press-releases/2026/12/10/rio-tinto-invests-billions-extend-kennecott-operations-strengthen-copper-supply/)
+- [Notice to ASX/LSE – director/PDMR shareholding, 3 Dec 2026 – investegate.co.uk](https://www.investegate.co.uk/announcement/rns/rio-tinto--rio/director-pdmr-shareholding/9908294)
 - [Rio Tinto releases third quarter 2026 production results – riotinto.com](https://www.riotinto.com/en/news/releases/2026/rio-tinto-releases-third-quarter-2026-production-results)
 - [ASX announcement, Q3 2026 production – announcements.asx.com.au](https://announcements.asx.com.au/asxpdf/20261014/pdf/07591gbn3g6c6g.pdf)
 - [Rio Tinto strengthens its global low carbon aluminium footprint through joint acquisition with Chalco of Votorantim's interest in CBA – riotinto.com](https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-its-global-low-carbon-aluminium-footprint-through-joint-acquisition-with-chalco-of-votorantims-interest-in-cba)
-- [Rio Tinto announces Chief Executive succession plan – businesswire.com](https://www.businesswire.com/news/home/20250521376149/en/Rio-Tinto-announces-Chief-Executive-succession-plan)
-- [Rio Tinto posts stronger first quarter as operations stay resilient – Morningstar UK](https://www.morningstar.co.uk/uk/news/AN_1776730843169624600/rio-tinto-posts-stronger-first-quarter-as-operations-stay-resilient-.aspx)
+- [Rio Tinto Newsroom – riotinto.com](https://riotinto.com/en/news)
