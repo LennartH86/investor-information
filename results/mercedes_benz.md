@@ -1,48 +1,52 @@
-# Mercedes-Benz (MBG.DE)
-_Aktualisiert: 09.12.2026 | Zeitraum: 02.12.2026 – 09.12.2026_
+# Mercedes-Benz Group (MBG.DE)
+_Aktualisiert: 14.12.2026 | Zeitraum: 07.12.2026 – 14.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 20 Aktien
 - **Kaufkurs (Ø):** 65,00 EUR
-- **Aktueller Kurs:** 37,22 EUR
-- **Marktwert:** 744,40 EUR
-- **Unrealisierter G/V:** -563,75 EUR (-43,10%)
+- **Aktueller Kurs:** 36,63 EUR
+- **Marktwert:** 732,60 EUR
+- **Unrealisierter G/V:** -575,55 EUR (-44,00%)
 - **Portfolioanteil:** 0,41%
 - **Dividenden erhalten:** 114,86 EUR
-- **Bewertung:** Der Kurs ist gegenüber der Vorwoche (37,71 EUR) nochmals leicht um rund 1,3% auf 37,22 EUR gefallen, der Buchverlust hat sich dadurch von -42,35% auf -43,10% weiter vergrößert. Belastbare aktuelle KGV-/KBV-Werte sind weiterhin nicht sauber ableitbar; die zuletzt bekannten Q3-Zahlen (Umsatz 30,7 Mrd. EUR, EBIT 1,77 Mrd. EUR, gesenkte Margenprognose für Mercedes-Benz Cars auf 2-3%) sowie die neue "Produktivitätsoffensive für Deutschland" mit über 7 Mrd. EUR Investitionszusage signalisieren, dass der Konzern strukturell an Kostensenkung und Standortsicherung arbeitet, ohne dass kurzfristig eine Trendwende beim Kurs erkennbar wäre. Die bislang erhaltenen 114,86 EUR Dividende mildern den Buchverlust nur geringfügig. Angesichts des weiter gestiegenen Buchverlusts, anhaltender China-Schwäche und fehlender kurzfristiger Erholungssignale bleibt Halten die naheliegende Einschätzung; ein Nachkauf auf dem aktuell niedrigen Niveau könnte für sehr risikofreudige Anleger mit langem Zeithorizont interessant sein, sollte angesichts der strukturellen Branchenrisiken (China, chinesische Wettbewerber, US-Zölle) aber nur in kleinen Schritten erfolgen.
+- **Bewertung:** Der Kurs notiert seit dem Erstkauf 2024 mit rund -44% deutlich im Minus, belastet durch China-Schwäche, Zölle und sinkende Margen im Pkw-Geschäft über weite Teile 2026; die erhaltenen Dividenden von 114,86 EUR mildern den Verlust nur geringfügig. Der Konzern bestätigt für 2026 einen gegenüber dem Vorjahr "deutlich" höheren operativen Gewinn (vor allem wegen ausbleibender Restrukturierungslasten des Vorjahres) sowie den Erhalt aller deutschen Produktionsstandorte samt Investitionszusagen von über 7 Mrd. EUR, was auf eine gewisse Stabilisierung hindeutet. Angesichts des bereits sehr niedrigen Kurses, der laufenden Dividendenzahlungen und der bestätigten Jahresprognose erscheint ein Halten der bestehenden Position vertretbar; ein aktives Aufstocken sollte von einer klaren Bestätigung der Margenerholung in China und im Pkw-Geschäft abhängig gemacht werden.
 
 ## Aktuelle Meldungen
-- Mercedes-Benz, der Gesamtbetriebsrat, IG Metall und der Arbeitgeberverband Südwestmetall haben sich nach intensiven Verhandlungen auf gemeinsame Eckpunkte zur "Produktivitätsoffensive für Deutschland" verständigt (Anfang Dezember 2026); das Paket sieht Investitionen von über 7 Mrd. EUR in die deutschen Montage- und Komponentenwerke vor und muss noch von den jeweiligen Gremien bestätigt werden.
-- Mercedes-Benz bereitet ab Dezember 2026 ein Vorabprogramm für neue freihändige Fahrassistenzfunktionen auf Autobahnen in Deutschland und den USA vor, bevor diese breiter ausgerollt werden sollen.
-- Für den engeren Berichtszeitraum 02.-09.12.2026 liegen darüber hinaus keine weiteren großen Einzelmeldungen vor; die Nachrichtenlage bleibt von der Tarifeinigung und dem laufenden Produktprogramm (u.a. S-Klasse, kommende VLE-Weltpremiere März 2026) geprägt.
+- Zukunftspaket/Produktivitätsoffensive für Deutschland: Arbeitgeber- und Arbeitnehmervertreter haben dem Verhandlungsergebnis am 10.12.2026 mehrheitlich zugestimmt; die Regelungen gelten längstens bis 31.12.2031.
+- Alle deutschen Produktionsstandorte der Mercedes-Benz AG bleiben im Rahmen des Tarifvertrags „Investition und Beschäftigung" erhalten; zugesagt sind Investitionen von über 7 Mrd. EUR in die deutschen Aufbau- und Komponentenwerke.
+- Der Vorstand verzichtet auf 20% seines Bonus für 2026 als Teil des Sparpakets.
+- Finanzvorstand Harald Wilhelm hat den Aufsichtsrat gebeten, seinen zum 31.03.2027 auslaufenden Vertrag nicht zu verlängern.
+- Der Aufsichtsrat schlägt der Hauptversammlung am 15.04.2027 Silke Maurer und Alan Hippe zur Wahl als neue Aufsichtsratsmitglieder vor.
 
 ## Management
-- CEO Ola Källenius bekräftigt weiterhin seine Position für "Technologieoffenheit statt Verbote" beim EU-Verbrenner-Ausstieg 2035 und sieht die bisherigen EU-Regeln als nicht wirksam genug für den gewünschten Umstieg auf Elektroautos.
-- Källenius wurde im Dezember 2025 für eine zweite Amtszeit als ACEA-Präsident für 2026 bestätigt und positioniert sich damit weiterhin als zentrale Stimme der europäischen Autoindustrie gegenüber der Politik.
-- Die Einigung mit IG Metall und dem Gesamtbetriebsrat zur Produktivitätsoffensive deutet auf einen kooperativeren Kurs im andauernden Kostensenkungs- und Standortsicherungsprozess hin, nach teils konfliktreichen Verhandlungen im Jahresverlauf.
-- Källenius hatte sich im Jahresverlauf 2026 mehrfach besorgt zur wirtschaftlichen Lage Deutschlands geäußert und zeigte sich zudem offen gegenüber einem möglichen Einstieg in die Rüstungs-/Verteidigungsproduktion.
+- CEO Ola Källenius äußerte sich 2026 mehrfach zur wirtschaftspolitischen Lage Deutschlands (u. a. Spiegel-Interview Februar 2026) und mahnte mehr Reformbereitschaft und Arbeitsbereitschaft an, auch mit Blick auf eine mögliche Abschaffung des Rechtsanspruchs auf Teilzeit.
+- Källenius bekräftigte im Jahresverlauf 2026 seine grundsätzliche Zuversicht in die Elektrostrategie, räumte aber ein, dass Mercedes beim Hochlauf der E-Autos zeitweise "überinvestiert" habe.
+- Laut einem WSJ-Interview (Mai 2026) zeigte sich Källenius offen für eine stärkere Rolle von Mercedes in der Rüstungs-/Verteidigungsproduktion, mit Verweis auf die Präzisionstechnik des Konzerns.
+- Wechsel an der Finanzspitze angekündigt: CFO Harald Wilhelm verlässt den Vorstand spätestens zum 31.03.2027.
 
 ## Finanzielles
-- Q3 2026: Umsatz rund 30,7 Mrd. EUR (Vorjahr 32,1 Mrd. EUR), EBIT rund 1,77 Mrd. EUR (Vorjahr 0,75 Mrd. EUR), Konzernergebnis rund 1,52 Mrd. EUR (Vorjahr 1,19 Mrd. EUR); Mercedes-Benz Cars erwartet für das Gesamtjahr 2026 eine bereinigte Umsatzrendite von nur noch 2-3%, u.a. wegen des schwächeren China-Geschäfts und höherer Kosten.
-- Q2 2026: Konzernergebnis laut einer Quelle rund 1,09 Mrd. EUR (+13,5% ggü. Vorjahr) bei rückläufigem Umsatz und Absatz; bereinigte Umsatzrendite Cars bei 4,0% (Vorjahr 5,1%), Vans bei 10,2%.
-- Q1 2026: Umsatz sank um rund 4,9% auf 31,6 Mrd. EUR, EBIT fiel um rund 17% auf ca. 1,9-1,90 Mrd. EUR, Konzernergebnis rund 1,4 Mrd. EUR (-17%); Jahresprognose zu diesem Zeitpunkt bestätigt.
-- Vollzug des Konzern-Absatzes 2025 (Meldung Januar 2026): rund 2,16 Mio. verkaufte Pkw und Vans, Mercedes-AMG-Auslieferungen +7%, bestes G-Klasse-Jahr überhaupt.
-- Die Zahlen bestätigen den im Jahresverlauf erkennbaren Margendruck bei Mercedes-Benz Cars, während die Finanzdienstleistungs- und Van-Sparte robuster abschneiden.
+- Q1 2026: Umsatz ca. 31,6 Mrd. EUR (-5%), EBIT ca. 1,90 Mrd. EUR (-16,8%), Nettogewinn ca. 1,4 Mrd. EUR (-17%); Absatz 499.700 Fahrzeuge (-6%).
+- Q2 2026: Nettogewinn stieg auf ca. 1,09 Mrd. EUR (+13,5% ggü. Vorjahr), bei weiterhin rückläufigem Umsatz/Absatz.
+- Q3 2026 (unbestätigte Zweitquelle): Umsatz 30,7 Mrd. EUR (Vj. 32,1 Mrd. EUR), EBIT 1,77 Mrd. EUR (Vj. 0,75 Mrd. EUR), Konzernergebnis 1,52 Mrd. EUR (Vj. 1,19 Mrd. EUR).
+- Mercedes-Benz Cars erwartet für Q4 2026 wegen härterem China-Geschäft und höheren Kosten nur noch eine bereinigte Umsatzrendite von 2-3%.
+- Ausblick Gesamtjahr 2026: Konzernumsatz leicht unter Vorjahresniveau erwartet, operatives Ergebnis aber "deutlich" über Vorjahr (bedingt v. a. durch fehlende Restrukturierungskosten des Vorjahres).
+- Keine aktuellen Angaben zu KGV oder KBV in den Suchergebnissen gefunden.
 
 ## Strategie & Ausblick
-- Neue Produktivitätsoffensive für Deutschland (Dezember 2026) mit über 7 Mrd. EUR Investitionszusage in deutsche Werke als zentrales strategisches Signal zur Standortsicherung, vorbehaltlich finaler Zustimmung der Gremien.
-- Teilverkauf der rund 35%-Beteiligung an Daimler Truck bleibt im Fokus; CFO Harald Wilhelm hatte rund 6 Mrd. EUR Rückflüsse an Aktionäre für 2026 in Aussicht gestellt.
-- Weiterer Ausbau von Fahrassistenz-Technologien: Vorabprogramm für freihändige Autobahn-Assistenzsysteme ab Dezember 2026 in Deutschland und den USA, flankiert von der vertieften NVIDIA-Partnerschaft und geplanter Steer-by-Wire-Einführung.
-- Strategische Beteiligungen an Wayve (autonomes Fahren, Series-D-Runde Februar 2026) und am chinesischen Unternehmen Qianli Technology (rund 3%, Dezember 2025) bleiben Bausteine der Technologiestrategie.
-- Strukturelle Branchenrisiken bleiben bestimmend: anhaltende China-Absatzschwäche, verschärfter Wettbewerb durch chinesische E-Auto-Hersteller, gesunkene Pkw-Marge sowie politische Risiken rund um mögliche US-Zölle und -Importbeschränkungen; die Tarifeinigung zur Produktivitätsoffensive ist ein Versuch, die Kostenbasis in Deutschland trotz dieser Gegenwinde zu stabilisieren.
+- Fortsetzung der Produktoffensive (u. a. S-Klasse der sechsten Generation) als zentraler Baustein zur Stabilisierung der Marge.
+- Investitionszusage von über 7 Mrd. EUR für deutsche Standorte bis 2031 als Signal für langfristiges Bekenntnis zum Produktionsstandort Deutschland.
+- Beteiligung an autonomem Fahren/KI: laut Drittquelle (CB Insights) Beteiligung an einer Series-D-Finanzierungsrunde des Partners Wayve über 1,2 Mrd. USD (24.02.2026); Ausstieg aus der Beteiligung an Luminar Technologies (27.01.2026) gemeldet. Diese Angaben stammen aus einer Datenbank-Drittquelle und sind nicht offiziell bestätigt.
+- Mögliche Ausweitung der Aktivitäten im Sicherheits-/Verteidigungsbereich laut CEO-Aussagen, ohne bislang konkrete Übernahme oder Transaktion.
+- Risiken bleiben die China-Schwäche, US-Zölle und der margenschwache Hochlauf der Elektromodelle; Chancen liegen in der bestätigten Jahresprognose und der Kostendisziplin durch das Zukunftspaket.
 
 ## Quellen
-- [Mercedes-Benz, Gesamtbetriebsrat, IG Metall und Südwestmetall: Eckpunkte Produktivitätsoffensive für Deutschland](https://group.mercedes-benz.com/unternehmen/news/zukunftspaket.html)
-- [Mercedes-Benz: Hände weg vom Lenkrad – aber nicht vom Verkehr](https://vision-mobility.de/news/mercedes-benz-haende-weg-vom-lenkrad-aber-nicht-vom-verkehr-395894.html)
-- [Mercedes-Benz Q3 2026 Ergebnisse (jesmb.de)](https://jesmb.de/36882/)
-- [Mercedes-Benz Q2 2026 Ergebnisse (Businesswire)](https://www.businesswire.com/news/home/20260727819510/en/Advancing-Its-Product-Launch-Programme-Mercedes-Benz-Cars-Performs-in-Line-With-Guidance-Strong-Earnings-at-Financial-Services-and-Vans-Full-year-Outlook-Confirmed)
-- [Mercedes-Benz Q1 2026 Zwischenbericht](https://group.mercedes-benz.com/investoren/berichte-news/zwischenberichte/q1-2026/)
-- [Mercedes-Benz posts lower Q1 profit, keeps full-year outlook](https://finance.yahoo.com/markets/stocks/articles/mercedes-benz-posts-lower-q1-115613600.html)
-- [Mercedes-Benz Group: Absatz 2025](https://group.mercedes-benz.com/unternehmen/news/absatz-2025.html)
-- [Mercedes CEO warns of economic decline, urges Germans to work more](https://www.nst.com.my/amp/business/corporate/2026/02/1373816/mercedes-ceo-warns-economic-decline-urges-germans-work-more)
-- [Mercedes-Benz plans to sell portion of Daimler Truck stake](https://uk.marketscreener.com/news/mercedes-benz-plans-to-sell-portion-of-daimler-truck-stake-ce7e5ddedc81fe21)
+- [Future package approved – Mercedes-Benz Group](https://group.mercedes-benz.com/company/news/future-package-approved.html)
+- [Zustimmung zum Zukunftspaket – Mercedes-Benz Group](https://group.mercedes-benz.com/unternehmen/news/zustimmung-zum-zukunftspaket.html)
+- [Aufsichtsrat Maurer/Hippe – Mercedes-Benz Group](https://group.mercedes-benz.com/unternehmen/unternehmensfuehrung/aufsichtsrat/aufsichtsrat-maurer-hippe.html)
+- [Mercedes CEO warns of economic decline, urges Germans to work more – NST](https://www.nst.com.my/amp/business/corporate/2026/02/1373816/mercedes-ceo-warns-economic-decline-urges-germans-work-more)
+- [Källenius: Mercedes hat bei E-Autos „überinvestiert"](https://www.elektroauto-news.net/news/kaellenius-mercedes-bei-eautos-ueberinvestiert)
+- [Mercedes-Benz Upbeat on Full Year Despite Booking Lower Revenue, Profit – Morningstar/Dow Jones](https://www.morningstar.com/news/dow-jones/202604291162/mercedes-benz-upbeat-on-full-year-despite-booking-lower-revenue-profit)
+- [Mercedes-Benz Q1 2026 Zwischenbericht – Mercedes-Benz Group](https://group.mercedes-benz.com/investoren/berichte-news/zwischenberichte/q1-2026/)
+- [Mercedes Q3 EBIT bei 1,77 Mrd. EUR – bereinigt nur 560 Mio. € – jesmb.de](https://jesmb.de/36882/)
+- [Advancing Its Product Launch Programme... Full Year Outlook Confirmed – Businesswire](https://www.businesswire.com/news/home/20260727819510/en/Advancing-Its-Product-Launch-Programme-Mercedes-Benz-Cars-Performs-in-Line-With-Guidance-Strong-Earnings-at-Financial-Services-and-Vans-Full-year-Outlook-Confirmed)
+- [Mercedes-Benz – CB Insights Financials](https://www.cbinsights.com/company/mercedes-benz/financials)
