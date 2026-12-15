@@ -1,48 +1,45 @@
 # BASF SE (BAS)
-_Aktualisiert: 10.12.2026 | Zeitraum: 03.12.2026 – 10.12.2026_
+_Aktualisiert: 15.12.2026 | Zeitraum: 08.12.2026 – 15.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 50 Aktien
 - **Kaufkurs (Ø):** 44,25 EUR
-- **Aktueller Kurs:** 51,76 EUR
-- **Marktwert:** 2.588,00 EUR
-- **Unrealisierter G/V:** +360,16 EUR (+16,17%)
-- **Portfolioanteil:** 1,42%
+- **Aktueller Kurs:** 49,56 EUR
+- **Marktwert:** 2.478,00 EUR
+- **Unrealisierter G/V:** +250,16 EUR (+11,23%)
+- **Portfolioanteil:** 1,40%
 - **Dividenden erhalten:** 165,66 EUR
-- **Bewertung:** Der Kurs hat seit Ende November weiter leicht zugelegt (von rund 51,10 EUR auf 51,76 EUR) und liegt damit gut 16 % über dem Einstandskurs von 44,25 EUR. Belastbare aktuelle KGV-/KBV-Kennzahlen lagen in der Recherche nicht vor, doch die im Oktober erneut angehobene EBITDA-Prognose (7,4–7,8 Mrd. EUR für 2026), der Abschluss der Coatings-Veräußerung an Carlyle, die Inbetriebnahme der Geismar-MDI-Anlage sowie die fortschreitende Portfolioschärfung ("Winning Ways") stützen das fundamentale Bild. Angesichts der stabilen Dividendenpolitik und der positiven operativen Entwicklung erscheint ein Halten der Position weiterhin sinnvoll; eine Aufstockung böte sich eher bei Kursrückgängen an.
+- **Bewertung:** Der Kurs ist gegenüber Anfang Dezember (rd. 51,76 EUR) wieder auf 49,56 EUR zurückgekommen, nachdem Morgan Stanley die Aktie Anfang Dezember auf "Equal Weight" (Kursziel 53,50 EUR) zurückgestuft hatte; RBC sieht dagegen mit "Outperform" und Kursziel 62 EUR deutlich mehr Potenzial. Mit +11,2% über dem Einstandskurs und der im Q3-Bericht angehobenen EBITDA-Prognose (7,4–7,8 Mrd. EUR für 2026) sowie der bestätigten Mindestdividende von 2,25 EUR je Aktie bleibt das fundamentale Bild stabil bis leicht positiv. Ein Halten der Position erscheint weiterhin sinnvoll, zumal belastbare KGV-/KBV-Kennzahlen aus der Recherche nicht vorlagen.
 
 ## Aktuelle Meldungen
-- Eine BASF-Pressemitteilung mit Datum direkt im engsten Berichtszeitraum (03.–10.12.2026) konnte in der Recherche nicht identifiziert werden; die jüngste auffindbare Meldung stammt vom 01.12.2026 und betrifft ein neues Formulierungskonzept für aschefreie Mehrbereichs-Hydraulikflüssigkeiten (Trade News).
-- Am 12.11.2026 unterzeichnete BASF eine Vereinbarung zum Verkauf des Mining-Solutions-Geschäfts an SNF – ein weiterer Schritt der laufenden Portfoliobereinigung.
-- Am 26.11.2026 erhielt der Standort Ludwigshafen eine RFNBO-Zertifizierung für Ammoniak aus erneuerbarem Wasserstoff.
-- Laut Mitteilung vom 24./25.11.2026 kommt BASF bei der Umsetzung seiner "Winning Ways"-Strategie gut voran; der Verkauf der Coatings-Sparte an Carlyle wurde bereits Ende Juni 2026 als wichtiger Meilenstein abgeschlossen, und die frühere Umweltkatalysator-/Metallsparte firmiert seit September 2026 unter der neuen Marke "Metivo".
-- Am 11.11.2026 wurde am Standort Geismar (USA) eine neue MDI-Produktionsanlage im Wert von rund 1 Mrd. USD offiziell eingeweiht.
+- BASF erreichte beim CDP-Klima-/Wasser-Reporting am 9.12.2026 erneut den Leadership-Status.
+- Am 4.12.2026 gab BASF ein Joint Venture mit Aether Industries in Indien zur Produktion von Lichtstabilisatoren für Kunststoffe bekannt (Aether 50,1%, BASF 49,9%).
+- Der geplante Verkauf des Natriumsilikat-Geschäfts an PQ ist laut Berichten Anfang Dezember 2026 gescheitert.
+- RBC startete die Coverage am 8.12.2026 mit "Outperform" und Kursziel 62 EUR; Morgan Stanley stufte die Aktie am 1.12.2026 von "Overweight" auf "Equal Weight" zurück (Kursziel 53,50 EUR, zuvor 55 EUR).
 
 ## Management
-- CEO Dr. Markus Kamieth leitete Ende November den Capital Markets Day (23./24.11.2026) in Ludwigshafen; aus der aktuellen Berichtswoche (03.–10.12.2026) liegen keine neuen Einzelinterviews vor.
-- Kamieth äußerte sich im Jahresverlauf 2026 wiederholt zur China-Strategie ("Doubling down on China – die richtige Entscheidung") und erwartet, dass der China-Umsatzanteil mit dem Hochlauf des Verbundstandorts Zhanjiang von rund 13 % auf 15–20 % steigt.
-- In einem Handelsblatt-Interview bezeichnete Kamieth die aktuelle Lage als die schwierigste seit 25 Jahren, rechnete für 2026 nicht mit einer deutlichen konjunkturellen Erholung, betonte aber, Ludwigshafen bleibe das Herz des Unternehmens und BASF investiere dort mehr als überall sonst, auch mehr als in China.
-- In einem Rheinpfalz-Interview äußerte sich Kamieth zudem zu Standortpolitik, US-Zöllen und Stellenabbau.
+- CEO Markus Kamieth bekräftigte, dass es 2026 keine signifikante konjunkturelle Erholung geben werde und bezeichnete die aktuelle Phase als die schwierigste der letzten 25 Jahre.
+- Kamieth betonte, dass Ludwigshafen weiterhin das Herzstück des Konzerns bleibt und BASF dort mehr investiert als irgendwo sonst, auch mehr als in China.
+- Seit 1.1.2026 ist Kamieth zudem Vorsitzender des europäischen Chemieverbands Cefic.
+- Die im September 2026 bestätigten explorativen Gespräche über eine mögliche Übernahme von Evonik wurden laut früheren Meldungen inzwischen beendet, ohne dass eine Transaktion zustande kam.
 
 ## Finanzielles
-- Q3 2026 (veröffentlicht 28.10.2026): Umsatz von 16,4 Mrd. EUR; BASF hob die Jahresprognose 2026 für das EBITDA vor Sondereinflüssen auf 7,4–7,8 Mrd. EUR an (zuvor 6,9–7,7 Mrd. EUR nach Q2).
-- Q1 2026 (zum Vergleich, veröffentlicht 30.04.2026): Umsatz 16.020 Mio. EUR (Vorjahr: 16.509 Mio. EUR), EBITDA 2.186 Mio. EUR (Vorjahr: 2.070 Mio. EUR), Ergebnis je Aktie 1,06 EUR (Vorjahr: 0,91 EUR).
-- Q2 2026 übertraf laut Presseberichten die Markterwartungen; im Zuge dessen wurde die Jahresprognose erstmals angehoben.
-- Für 2026–2029 plant BASF Sachinvestitionen von rund 13 Mrd. EUR, davon ca. 3 Mrd. EUR im Jahr 2026; das laufende Aktienrückkaufprogramm (bis zu 1 Mrd. EUR, bis Ende April 2027) läuft unverändert weiter.
+- Q3 2026: Umsatz rund 16,4 Mrd. EUR (+14% ggü. Vorjahr), EBITDA vor Sondereinflüssen 1,6 Mrd. EUR (+15%).
+- Berichtetes EBITDA rund 1,2 Mrd. EUR (Vorjahresniveau), belastet durch Sondereinflüsse von rund -437 Mio. EUR (v.a. Restrukturierung Ludwigshafen, Rechtsvergleich).
+- Nettoergebnis 155 Mio. EUR (Q3 2025: 172 Mio. EUR); Ergebnis je Aktie 0,18 EUR (Vorjahr: 0,19 EUR).
+- Freier Cashflow 523 Mio. EUR, ein Plus von 125 Mio. EUR ggü. Vorjahresquartal.
+- FY26-Prognose für EBITDA vor Sondereinflüssen auf 7,4–7,8 Mrd. EUR angehoben (zuvor 6,9–7,7 Mrd. EUR); Cashflow-Prognose (1,5–2,3 Mrd. EUR) unverändert.
 
 ## Strategie & Ausblick
-- BASF treibt die Vorbereitung eines Teilbörsengangs der Agrarsparte (Agricultural Solutions) voran und hat dafür vier Investmentbanken (u. a. Citi, Deutsche Bank, Goldman Sachs, J.P. Morgan) als Global Coordinators mandatiert.
-- Die Portfoliobereinigung setzt sich fort: Verkauf von Coatings an Carlyle (abgeschlossen Ende Juni 2026), Umbenennung der Katalysator-/Metallsparte in "Metivo" (September 2026), Verkauf des Silicates-Geschäfts an PQ (Mai 2026) und des Mining-Solutions-Geschäfts an SNF (November 2026).
-- Zu möglichen Gesprächen über eine Kombination mit Evonik bestätigte BASF im September 2026 explorative Sondierungen mit der RAG-Stiftung; der aktuelle Stand dieser Gespräche ließ sich in der Recherche nicht abschließend klären, BASF stellt aber zunehmend Kapitaldisziplin und Aktionärsrückgaben in den Vordergrund.
-- BASF hält an der verstärkten China-Ausrichtung über den Verbundstandort Zhanjiang fest und treibt parallel Nachhaltigkeitsprojekte wie die RFNBO-zertifizierte Ammoniakproduktion in Ludwigshafen voran.
+- Fortsetzung der "Winning Ways"-Strategie mit weiterer Portfolioschärfung; am Capital Markets Day (24.11.2026) bekräftigte BASF Kapitaldisziplin und Aktionärsausschüttungen.
+- Vorbereitungen für einen möglichen Börsengang der Agrarsparte (Agricultural Solutions) laufen weiter, IPO-Bereitschaft bis Mitte 2027 angestrebt.
+- Divestment-Kurs setzt sich fort: Verkauf des Mining-Solutions-Geschäfts an SNF (12.11.2026) sowie vorheriger Verkauf der Coatings-Sparte an Carlyle.
+- Nächste Jahreszahlen werden für Februar 2027 erwartet.
 
 ## Quellen
-- [Trade News | December 1, 2026 – basf.com](https://www.basf.com/global/en/media/news-releases)
-- [Business & Financial News | November 24, 2026 – Winning Ways Update](https://www.basf.com/global/en/media/news-releases/2026/11/p-26-200)
-- [Trade News | November 12, 2026 – Mining Solutions / SNF](https://www.basf.com/global/en/media/news-releases/2026/11/p-26-193)
-- [BASF inaugurates new $1 billion MDI production facility at Geismar – basf.com](https://www.basf.com/us/en/media)
-- [Business & Financial News | October 28, 2026 – Q3 2026 Ergebnis](https://www.basf.com/global/en/media/news-releases/2026/10/p-26-180)
-- [Latest information on a possible combination of BASF and Evonik – basf.com](https://www.basf.com/global/en/evonik)
-- [Interview: BASF CEO says doubling down on China "right decision"](https://www.thestar.com.my/news/world/2026/03/04/interview-basf-ceo-says-doubling-down-on-china-right-decision)
-- [CEO of pharma-giant BASF foresees no deindustrialization in Germany – Yahoo Finance](https://finance.yahoo.com/news/ceo-pharma-giant-basf-foresees-160638782.html)
-- [Interview (1) RHEINPFALZ Plus: BASF-Chef Kamieth](https://www.rheinpfalz.de/politik_artikel,-basf-chef-kamieth-viele-in-der-chemieindustrie-beneiden-uns-_arid,5785536.html)
+- [BASF Business & Financial News, 9.12.2026 (CDP)](https://www.basf.com/global/de/media/news-releases/2026/12/p210-26)
+- [BASF/Aether Industries Joint Venture](https://aktiencheck.de/artikel/basf-news-aktuell)
+- [BASF Q3 2026 Ergebnisse (RTTNews)](https://www.rttnews.com/3703922/basf-group-q3-net-income-declines-updates-fy26-guidance.aspx)
+- [BASF Capital Markets Day, 24.11.2026](https://www.basf.com/global/en/media/news-releases/2026/11/p-26-200)
+- [Kamieth zu China-Strategie (Xinhua/thestar.com.my)](https://www.thestar.com.my/news/world/2026/03/04/interview-basf-ceo-says-doubling-down-on-china-right-decision)
+- [BASF Mining Solutions Verkauf an SNF](https://www.basf.com/global/en/media/news-releases/2026/11/p-26-193)
