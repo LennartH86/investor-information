@@ -1,41 +1,47 @@
 # Sto SE & Co. KGaA (Vz) (STO3.DE)
-_Aktualisiert: 10.12.2026 | Zeitraum: 03.12.2026 – 10.12.2026_
+_Aktualisiert: 15.12.2026 | Zeitraum: 08.12.2026 – 15.12.2026_
 
 ## Portfolio-Analyse
-- **Position:** 7 Vorzugsaktien
+- **Position:** 7 Aktien (Vorzugsaktien)
 - **Kaufkurs (Ø):** 174,40 EUR
-- **Aktueller Kurs:** 94,00 EUR
-- **Marktwert:** 658,00 EUR
-- **Unrealisierter G/V:** -570,75 EUR (-46,45%)
+- **Aktueller Kurs:** 92,00 EUR
+- **Marktwert:** 644,00 EUR
+- **Unrealisierter G/V:** -584,75 EUR (-47,59%)
 - **Portfolioanteil:** 0,36%
 - **Dividenden erhalten:** 59,91 EUR
-- **Bewertung:** Der Kurs ist in der Berichtswoche von 97,30 EUR auf 94,00 EUR zurückgefallen (-3,4%) und liegt damit weiterhin rund 46% unter dem Einstandskurs von 174,40 EUR. Operativ bleibt die Lage laut Neunmonatsbericht (Umsatz +4,2% auf 1.269,1 Mio. EUR) stabil, die EBIT-Prognose 2026 von 56-76 Mio. EUR wurde trotz der Umsatzsteigerung nicht angehoben. Das Analysehaus Montega senkte Ende November sein Kursziel auf 125 EUR (von 150 EUR), bestätigte aber die Kaufempfehlung – das implizierte Potenzial zum aktuellen Kurs bleibt damit erheblich. Angesichts des geringen Portfolioanteils (0,36%) und der weiterhin bestätigten operativen Stabilität erscheint Halten weiterhin sinnvoller als ein Verkauf; eine Aufstockung wäre erst bei erkennbarer Stabilisierung der Baukonjunktur bzw. des Kurses zu erwägen.
+- **Bewertung:** Die Aktie notiert mit 92,00 EUR deutlich unter dem Analysten-Kursziel von Montega AG (125 EUR, Einstufung „Kaufen", zuvor 150 EUR), was auf theoretisches Aufholpotenzial hindeutet, jedoch wurde das Kursziel wegen der anhaltenden Baukrise bereits deutlich gekappt. Der Kaufkurs von 174,40 EUR liegt weit über dem aktuellen Niveau (-47,59% unrealisiert), während die erhaltenen Dividenden von 59,91 EUR den Verlust nur geringfügig abfedern. Da der Konzern trotz schwieriger Rahmenbedingungen operativ stabil bleibt und seine Jahresprognose bislang bestätigt, erscheint angesichts der geringen Portfoliogewichtung (0,36%) eher Halten als ein Verkauf zu aktuellen Kursen sinnvoll; eine Aufstockung sollte von einer nachhaltigen Erholung des Baugeschäfts abhängig gemacht werden.
 
 ## Aktuelle Meldungen
-- Seit dem letzten Update (07.12.2026) wurden keine neuen Pressemitteilungen von Sto SE & Co. KGaA veröffentlicht; der Neunmonatsbericht vom 19.11.2026 bleibt die aktuellste Unternehmensmeldung.
-- Das Analysehaus Montega AG bestätigte am 23.11.2026 die Einstufung "Kaufen" für die Sto-Vorzugsaktie, senkte das Kursziel aber von 150 EUR auf 125 EUR.
-- Keine Hinweise auf eine neue Übernahme oder größere Beteiligungsänderung im Jahr 2026; bekannt sind lediglich ältere Komplettübernahmen von Minderheitsanteilen bei Sto Italia Srl (48%) und Viacor Polymer GmbH (49,9%), ohne genaues Datum in den Quellen.
-- Der nächste reguläre Termin ist voraussichtlich der Jahresabschluss/Bericht für das Geschäftsjahr 2026 Ende April 2027 (analog zum Berichtskalender der Vorjahre).
+- Keine Sto-spezifische Pressemitteilung mit Datum im Dezember 2026 gefunden; die jüngste Unternehmensmeldung stammt vom 19.11.2026 (Neunmonatszahlen 2026).
+- Ein Nachrichtenaggregator (aktiencheck.de) listet einen Eintrag vom 09.12.2026, jedoch ohne inhaltlich neue Informationen zum Datum des nächsten Zahlentermins (Frühjahr 2027: Zahlen für 2026).
+- Montega AG hat in einer Original-Research-Studie die Einstufung „Kaufen" bestätigt, das Kursziel aber von 150 EUR auf 125 EUR gesenkt.
 
 ## Management
-- Keine neuen Management-Meldungen in der Berichtswoche. CEO Rainer Hüttenberger (Vorstandsvorsitzender der STO Management SE) ist seit der Vertragsverlängerung durch den Aufsichtsrat bis 30.06.2029 im Amt.
-- Désirée Konrad (Finanzen) ist seit 01.05.2026 wieder im Vorstand aktiv; weitere Vorstandsmitglieder sind laut Lobbyregister Michael Keller (Markenvertrieb) und Jost Joseph Bendel (Technik).
+- Der Aufsichtsrat der STO Management SE (persönlich haftende Gesellschafterin) hat im April 2026 den Vertrag von Vorstandsvorsitzendem Rainer Hüttenberger bis zum 30.06.2029 verlängert.
+- Désirée Konrad wurde zum 01.05.2026 als Finanzvorständin wiederbestellt.
+- Der Vorstand setzt sich laut Lobbyregister-Eintrag zusammen aus: Rainer Hüttenberger (Vorsitz), Michael Keller (Marke & Vertrieb), Désirée Konrad (Finanzen) und Jost Joseph Bendel (Technologie).
+- Die Hauptversammlung fand am 18.06.2026 in Donaueschingen statt; in der Rede des Vorstands wurden die schwachen Q1-Zahlen sowie ein vorsichtiger Ausblick thematisiert.
 
 ## Finanzielles
-- Letzter verfügbarer Berichtsstand bleibt der Neunmonatsbericht (Stand 30.09.2026, veröffentlicht 19.11.2026): Konzernumsatz +4,2% auf 1.269,1 Mio. EUR.
-- Prognose für das Gesamtjahr 2026 unverändert: Umsatzerwartung rund 1,62 Mrd. EUR (2025: 1,59 Mrd. EUR); EBIT-Prognose 56-76 Mio. EUR.
-- Kursentwicklung in der Berichtswoche: Rückgang von 97,30 EUR (07.12.2026) auf 94,00 EUR (10.12.2026), entsprechend -3,4%.
-- Montega AG: Kursziel 125 EUR (zuvor 150 EUR), Einstufung "Kaufen" (Stand 23.11.2026).
+- **Q1 2026:** Konzernumsatz sank um 1,9% auf 318,5 Mio. EUR, belastet durch Witterung und anhaltende Bauflaute.
+- **H1 2026 (Stand 30.06.2026):** Konzernumsatz stieg um 3,7% auf 805,5 Mio. EUR; EBIT legte um 20,6% auf 30,5 Mio. EUR zu – der Rückstand aus Q1 wurde damit aufgeholt.
+- **9M 2026 (Stand 30.09.2026, veröffentlicht 19.11.2026):** Konzernumsatz stieg um 4,2% auf 1.269,1 Mio. EUR; die leicht höhere Umsatzerwartung führte jedoch nicht zu einer Anhebung der Ergebnisprognose, da die Rahmenbedingungen schwierig bleiben.
+- **Prognose Gesamtjahr 2026:** Konzernumsatz von rund 1,62 Mrd. EUR erwartet; EBIT-Spanne von 56 bis 76 Mio. EUR (Vorjahr: 64,4 Mio. EUR).
+- **Mitarbeiter:** Zum 30.09.2026 beschäftigte die Sto-Gruppe weltweit 5.539 Mitarbeitende.
+- **Dividende:** Für das Geschäftsjahr 2025 wurde auf der HV 2026 eine unveränderte Dividendensumme von 21.036.780,00 EUR beschlossen.
 
 ## Strategie & Ausblick
-- Keine neuen strategischen Ankündigungen in der Berichtswoche; das Management hält an der bestehenden EBIT-Prognose für 2026 fest und verweist weiterhin auf Kostendruck und eine unsichere Baukonjunktur.
-- Als weiterhin bestehendes Risiko gilt möglicher zusätzlicher Preisdruck bei der Beschaffung im Zusammenhang mit geopolitischen Spannungen, der sich laut Unternehmen noch nicht vollständig in den Ergebnissen niedergeschlagen hat.
-- Keine aktuellen Informationen zu neuen Übernahmen oder größeren Investitionsprojekten im Berichtszeitraum gefunden.
+- Das Management bestätigt die Umsatzprognose für 2026, hebt die Ergebnisprognose aber trotz höherer Umsatzerwartung nicht an – die Baukonjunktur bleibt der zentrale Belastungsfaktor.
+- Laut Analysteneinschätzung (Montega AG) bleibt die Aktie fundamental ein „Kaufen", allerdings mit reduziertem Kursziel (125 EUR statt zuvor 150 EUR), was eine vorsichtigere Wachstumserwartung widerspiegelt.
+- Keine Hinweise auf Übernahmeangebote, Investoreneinstieg oder M&A-Aktivitäten rund um Sto SE & Co. KGaA im Jahr 2026 gefunden.
+- Nächster größerer Zahlentermin ist laut Marktdaten erst im Frühjahr 2027 (Jahreszahlen 2026) zu erwarten.
 
 ## Quellen
-- [EQS-News: Konzernumsatz der Sto SE & Co. KGaA steigt in den ersten neun Monaten 2026 um 4,2% auf 1.269,1 Mio. EUR](https://live.deutsche-boerse.com/news/EQS-News-Sto-SE---Co-KGaAs-consolidated-turnover-increases-by-42--to-EUR-12691-million-in-the-first-nine-months-of-2026-difficult-general-conditions-persist-5d4300bb-7972-49fb-9779-f7841e8553cf)
-- [EQS-News: Sto SE & Co. KGaA erhöht Konzernumsatz bis Ende Juni 2026 um 3,7% auf 805,5 Mio. EUR](https://live.deutsche-boerse.com/nachrichten/EQS-News-Sto-SE---Co-KGaA-erhoeht-Konzernumsatz-bis-Ende-Juni-2026-um-37--auf-8055-Mio-EUR-be282126-1bc2-4bb3-b2f4-220c498ffe09)
-- [EQS-News: Sto-Konzern erreicht im Geschäftsjahr 2025 trotz anhaltend schwieriger Rahmenbedingungen alle Prognosewerte](https://live.deutsche-boerse.com/nachrichten/EQS-News-Sto-Group-achieves-all-forecast-figures-in-the-2025-financial-year-despite-persistently-difficult-general-conditions-551c225f-dd8f-45bb-ac34-2354ad9a1afe)
-- [deraktionaer.de: Original-Research Sto SE & Co. KGaA von Montega AG (Kaufen, Kursziel 125 EUR)](https://www.deraktionaer.de/nachricht/original-researchstosecokgaavonmontegaagkaufen-568034.html)
-- [Sto HV-Rede 2026 (CEO Rainer Hüttenberger)](https://www.sto.de/cepcom/de/Dokumente/Investor-Relations/Hauptversammlung-2026/Sto-HV-Rede-2026_de.pdf)
-- [Lobbyregister-Eintrag Sto SE & Co. KGaA (Vorstandsübersicht)](https://www.lobbyregister.bundestag.de/media/1d/49/755373/Lobbyregister-Registereintraege-Detailansicht-R001945-2026-06-11_09-08-06.pdf)
+- [EQS News: Sto SE & Co. KGaA's consolidated turnover increases by 4,2% to EUR 1.269,1 million in the first nine months of 2026](https://live.deutsche-boerse.com/news/EQS-News-Sto-SE---Co-KGaAs-consolidated-turnover-increases-by-42--to-EUR-12691-million-in-the-first-nine-months-of-2026-difficult-general-conditions-persist-5d4300bb-7972-49fb-9779-f7841e8553cf)
+- [EQS News: Sto SE & Co. KGaA erhöht Konzernumsatz bis Ende Juni 2026 um 3,7% auf 805,5 Mio. EUR](https://live.deutsche-boerse.com/nachrichten/EQS-News-Sto-SE---Co-KGaA-erhoeht-Konzernumsatz-bis-Ende-Juni-2026-um-37--auf-8055-Mio-EUR-be282126-1bc2-4bb3-b2f4-220c498ffe09)
+- [Sto PI 2026-05-08 Q1 2026 (PDF, sto.de)](https://www.sto.de/cepcom/de/Dokumente/Sto-PI-2026_05_08-Q1_2026.pdf)
+- [Sto PI 2026-04-30 Jahresabschluss 2025 (PDF, sto.de)](https://www.sto.de/cepcom/de/Dokumente/Investor-Relations/Pressemitteilungen/Sto-PI-2026_04_30-JA-2025.pdf)
+- [Sto HV-Rede 2026 (PDF, sto.de)](https://www.sto.de/cepcom/de/Dokumente/Investor-Relations/Hauptversammlung-2026/Sto-HV-Rede-2026_de.pdf)
+- [EQS HV: Einberufung zur Hauptversammlung am 18.06.2026 in Donaueschingen](https://live.deutsche-boerse.com/nachrichten/EQS-HV-Sto-SE---Co-KGaA-Bekanntmachung-der-Einberufung-zur-Hauptversammlung-am-18062026-in-Donaueschingen-mit-dem-Ziel-der-europaweiten-Verbreitung-gemaess-121-AktG-b5824848-4797-4922-9fd8-50683beb49f0)
+- [Original-Research: STO SE & Co. KGaA – von Montega AG (boerse-online.de)](https://www.boerse-online.de/dpa-afx/original-research-sto-se-co-kgaa-von-montega-ag-kaufen-550374.html)
+- [Lobbyregister Deutscher Bundestag – Registereintrag R001945 (PDF)](https://www.lobbyregister.bundestag.de/media/1d/49/755373/Lobbyregister-Registereintraege-Detailansicht-R001945-2026-06-11_09-08-06.pdf)
