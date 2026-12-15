@@ -1,41 +1,42 @@
 # Novo Nordisk (NOVO-B.CO)
-_Updated: 11.12.2026 | Period: 04.12.2026 – 11.12.2026_
+_Aktualisiert: 15.12.2026 | Zeitraum: 08.12.2026 – 15.12.2026_
 
-## Portfolio Analysis
-- **Position:** 120 shares
-- **Average purchase price:** 48.27 EUR
-- **Current price:** 37.64 EUR
-- **Market value:** 4516.80 EUR
-- **Unrealized gain/loss:** -1309.08 EUR (-22.47%)
-- **Portfolio allocation:** 2.54%
-- **Dividends received:** 158.63 EUR
-- **Assessment:** The share price slipped further this week (37.64 EUR vs. 38.00 EUR previously) despite continued regulatory and pipeline progress, reflecting lingering analyst caution after BofA's Underperform downgrade; no current P/E, P/B or dividend-yield figures were found in this week's research. With the position down roughly 22% against the average purchase price but the GLP-1 franchise and raised FY2026 guidance intact, Hold remains the reasonable stance pending the CagriSema FDA decision and the January 2027 US launch of the 25 mg oral semaglutide dose.
+## Portfolio-Analyse
+- **Position:** 120 Aktien
+- **Kaufkurs (Ø):** 48,265 EUR
+- **Aktueller Kurs:** 36,90 EUR
+- **Marktwert:** 4.428,00 EUR
+- **Unrealisierter G/V:** -1.397,88 EUR (-23,99%)
+- **Portfolioanteil:** 2,50%
+- **Dividenden erhalten:** 158,63 EUR
+- **Bewertung:** Der Kurs ist gegenüber der Vorwoche weiter gefallen (36,90 EUR vs. 37,64 EUR) und liegt nun rund 24% unter dem durchschnittlichen Kaufkurs; aktuelle KGV-, KBV- oder Dividendenrenditezahlen wurden in dieser Woche nicht gefunden. Da das operative Geschäft (angehobene FY2026-Prognose, laufende Aktienrückkäufe, breite GLP-1-Pipeline) intakt bleibt und die anhaltende Kursschwäche eher auf Analysten-Vorsicht und Patentablauf-Sorgen zurückzuführen ist, erscheint Halten weiterhin angemessen; ein Nachkauf käme frühestens nach einer Stabilisierung oder mit Klarheit zur CagriSema-Entscheidung in Betracht.
 
-## Recent News
-- Novo detailed its ongoing share buyback programme on 7 Dec 2026: as of 4 December 2026 it has repurchased a total of 47,047,179 B shares since 4 February 2026, worth roughly DKK 13.0 billion, under a programme covering up to DKK 15 billion over 12 months; about 1.11 million B shares were bought back in the week ending 4 December alone.
-- On 8 Dec 2026, Novo published new exploratory post-hoc STEP and STEP UP analyses in The Lancet Obstetrics, Gynaecology & Women's Health showing women with overweight or obesity (without diabetes) lost 16.5–17.8% of their starting weight on semaglutide 2.4 mg after 68 weeks, including across the menopause transition.
-- Reports indicate oral Wegovy is set to launch in Denmark and Sweden in December 2026, extending the pill's European rollout after its January 2026 US introduction.
-- FDA approval of the 25 mg oral semaglutide (Ozempic pill) dose from early December remains the most recent major regulatory milestone; US launch of that dose is still expected in January 2027. No confirmation was found this week of the pending CagriSema FDA decision, which remains expected in Q4 2026.
+## Aktuelle Meldungen
+- Novo Nordisk hat die FDA-Zulassung der höheren 25-mg-Dosis seiner oralen Semaglutid-Pille (Ozempic-Pille) für Erwachsene mit Typ-2-Diabetes erhalten (Ankündigung am 3. Dezember); in der PIONEER-PLUS-Studie senkte die 25-mg-Dosis den HbA1c nach 52 Wochen um 1,9 Prozentpunkte gegenüber 1,5 Prozentpunkten bei 14 mg. Der US-Launch wird für Januar 2027 erwartet.
+- Berichten zufolge (7. Dezember) startet das orale Wegovy in Dänemark am 21. Dezember und in Schweden am 24. Dezember 2026; die Einstiegspreise in Dänemark sollen dem bisherigen injizierbaren Wegovy entsprechen.
+- Am 8. Dezember veröffentlichte Novo neue Post-hoc-Analysen der STEP/STEP-UP-Studien im Lancet, die einen signifikanten Gewichtsverlust durch Wegovy vor, während und nach den Wechseljahren zeigen.
+- Bank of America stufte die Aktie am 1. Dezember auf "Underperform" herab und senkte das Kursziel auf DKK 285; zudem wird über weitere Stellenstreichungen in Novos dänischer Strategieeinheit im Zuge der laufenden Restrukturierung berichtet.
+- Keine neuen Pressemitteilungen über den 8. Dezember hinaus wurden in dieser Recherche gefunden; die oben genannten Themen (Oral-Wegovy-Launch, Buyback-Programm) dürften sich im Berichtszeitraum weiterentwickeln.
 
 ## Management
-- CEO remains Mike (Maziar) Doustdar, in office since August 2025; no new interviews or public statements dated specifically within this week's research window were found.
-- Carried over context: Doustdar has argued the obesity market will not be "winner-take-all" against Eli Lilly given rising competition from oral options, has signaled appetite to "go very big" on further acquisitions to strengthen the weight-loss pipeline, and has pushed for a more customer-focused culture following a round of job cuts in Denmark's product and portfolio strategy unit.
+- CEO bleibt weiterhin Mike (Maziar) Doustdar, im Amt seit August 2025; in dieser Woche wurden keine neuen Interviews oder öffentlichen Statements mit explizitem Datum im Rechercheszeitraum gefunden.
+- Aus früheren Recherchen fortgeführter Kontext: Doustdar sieht den Adipositas-Markt nicht als "Winner-take-all"-Rennen gegen Eli Lilly, signalisiert Bereitschaft, bei weiteren Übernahmen "sehr groß" zu agieren, und treibt nach Stellenstreichungen in der dänischen Produkt- und Portfoliostrategie-Einheit eine stärker kundenorientierte Unternehmenskultur voran.
 
-## Financials
-- No new quarterly results were published within this period. Latest confirmed figures remain Q3 2026 (reported 4 Nov 2026): adjusted sales +4% (CER) to DKK 79.2 billion; adjusted operating profit +27% (CER) to DKK 31,720 million; reported operating profit fell due to a DKK 8.7 billion non-cash impairment (mainly ziltivekimab discontinuation and manufacturing right-sizing); net profit DKK 16.7 billion, down ~16% YoY; Wegovy pill contributed DKK 5.4 billion in the quarter; FY2026 guidance raised for the third time this year (adjusted sales/operating profit growth now -2% to +2% CER; free cash flow DKK 60–70 billion).
-- No current P/E, P/B or dividend-yield figures were found in this week's research; these would need to be sourced from a market-data provider for a precise valuation read.
+## Finanzielles
+- Keine neuen Quartalszahlen in diesem Zeitraum veröffentlicht. Letzte bestätigte Zahlen bleiben die Q3-2026-Ergebnisse (veröffentlicht am 4. November 2026): bereinigter Umsatz +4% (CER) auf DKK 79,2 Mrd.; bereinigtes Betriebsergebnis +27% (CER) auf DKK 31.720 Mio.; das ausgewiesene Betriebsergebnis fiel aufgrund einer nicht zahlungswirksamen Wertminderung von DKK 8,7 Mrd. (v.a. Einstellung von Ziltivekimab und Anpassung des Produktionsnetzwerks); Nettogewinn DKK 16,7 Mrd., ca. -16% YoY; die Wegovy-Pille trug im Quartal DKK 5,4 Mrd. bei; die FY2026-Prognose wurde im Jahresverlauf zum dritten Mal angehoben (bereinigtes Umsatz-/Betriebsgewinnwachstum nun -2% bis +2% CER; Free Cashflow DKK 60–70 Mrd.).
+- Aktuelle KGV-, KBV- oder Dividendenrenditezahlen wurden in dieser Woche nicht gefunden; für eine präzise Bewertungseinschätzung wären diese aus einer Marktdatenquelle zu beziehen.
 
-## Strategy & Outlook
-- Continued share buybacks (DKK 13.0bn executed of a DKK 15bn programme) signal management confidence despite the weaker share price, alongside ongoing pipeline breadth initiatives (oral semaglutide 25 mg, oral Wegovy's Nordic rollout, Wegovy women's-health data).
-- Ongoing M&A context unchanged from prior updates: the Vivtex oral-biologics partnership (up to USD 2.1 billion, Feb 2026) and the completed Akero Therapeutics acquisition (up to USD 5.2 billion) remain the key recent deals; CEO Doustdar has repeatedly signaled appetite for further acquisitions to strengthen the weight-loss pipeline ahead of semaglutide patent expiries in the early 2030s.
-- Watch items going forward: the pending FDA decision on the CagriSema 2.4 mg NDA (expected Q4 2026), the January 2027 US launch of the 25 mg oral semaglutide dose, the Nordic rollout of oral Wegovy, and whether continued buybacks help stabilize the share price after the BofA downgrade.
+## Strategie & Ausblick
+- Fortlaufende Aktienrückkäufe sowie die Pipeline-Breiten-Initiativen (orale Semaglutid-25-mg-Dosis, nordischer Rollout von oralem Wegovy, Wegovy-Daten zu Frauengesundheit) signalisieren weiterhin Managementvertrauen trotz schwächerem Aktienkurs.
+- Unverändertes M&A-Umfeld: die Vivtex-Partnerschaft für orale Biologika (bis zu USD 2,1 Mrd., Feb. 2026) und die abgeschlossene Akero-Therapeutics-Übernahme (bis zu USD 5,2 Mrd.) bleiben die jüngsten großen Deals; CEO Doustdar hat wiederholt Bereitschaft für weitere Zukäufe signalisiert, um die Abnehm-Pipeline vor den Semaglutid-Patentabläufen Anfang der 2030er-Jahre zu stärken.
+- Zu beobachtende Punkte: die ausstehende FDA-Entscheidung zum CagriSema-2,4-mg-Zulassungsantrag (weiterhin für Q4 2026 erwartet), der für Januar 2027 geplante US-Launch der 25-mg-oralen-Semaglutid-Dosis, der nordische Rollout von oralem Wegovy (Dänemark 21. Dez., Schweden 24. Dez.) sowie die Frage, ob sich der Aktienkurs nach der BofA-Herabstufung und den jüngsten Kursverlusten stabilisiert.
 
-## Sources
-- [Novo Nordisk share buyback update (novonordisk.com)](https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=921922)
-- [Novo Nordisk A/S press release feed (Ritzau)](https://via.ritzau.dk/pressemeddelelse/15336035/novo-nordisk-as?publisherId=90446)
-- [Wegovy menopause transition weight-loss data (The Lancet / Novo coverage)](https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=921440)
+## Quellen
+- [Novo Nordisk FDA approval of 25 mg oral semaglutide dose (novonordisk.com)](https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=921440)
 - [Novo Nordisk to launch oral Wegovy in Denmark and Sweden in December (Finviz)](https://finviz.com/news/430478/novo-nordisk-to-launch-oral-wegovy-in-denmark-and-sweden-in-december)
-- [Novo Nordisk Q3 2026 financial report coverage (Chemxplore)](https://chemxplore.com/news/novo-nordisk-q3-2026-financial-report)
-- [Novo Nordisk beats Q3 profit forecast with 27% growth, raises 2026 outlook (StockAnalysis)](https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/)
-- [Novo Nordisk considers acquisitions to expand weight loss drug pipeline as competition intensifies (Finviz)](https://finviz.com/news/394071/novo-nordisk-considers-acquisitions-to-expand-weight-loss-drug-pipeline-as-competition-intensifies)
+- [Novo Nordisk A/S press release feed (Ritzau)](https://via.ritzau.dk/pressemeddelelse/15336035/novo-nordisk-as?publisherId=90446)
+- [Novo's Wegovy shows substantial weight loss before, during and after menopause (novonordisk.com)](https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916474)
 - ['I'm a lot more optimistic today': Mike Doustdar tells Fierce about pivotal first year as Novo Nordisk CEO](https://www.fiercebiotech.com/pharma/if-thats-not-acceleration-i-dont-know-what-novo-nordisk-ceo-doustdar-talks-leadership-new)
+- [Novo Nordisk beats Q3 profit forecast with 27% growth, raises 2026 outlook (StockAnalysis)](https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/)
+- [Novo Nordisk Q3 2026 financial report coverage (Chemxplore)](https://chemxplore.com/news/novo-nordisk-q3-2026-financial-report)
+- [Novo Signs Up to $2.1 Billion Deal to Boost Obesity Pipeline (Bloomberg Law)](https://news.bloomberglaw.com/health-law-and-business/novo-signs-up-to-2-1-billion-deal-to-boost-obesity-pipeline-1)
