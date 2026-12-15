@@ -1,53 +1,51 @@
-# IONOS Group (IOS)
-_Aktualisiert: 10.12.2026 | Zeitraum: 03.12.2026 – 10.12.2026_
+# IONOS Group (IOS.DE)
+_Aktualisiert: 15.12.2026 | Zeitraum: 08.12.2026 – 15.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 50 Aktien
 - **Kaufkurs (Ø):** 24,75 EUR
-- **Aktueller Kurs:** 36,62 EUR
-- **Marktwert:** 1.831,00 EUR
-- **Unrealisierter G/V:** +585,51 EUR (+47,01%)
-- **Portfolioanteil:** 1,01%
-- **Dividenden erhalten:** 0,00 EUR
-- **Bewertung:** Der Kurs ist im Berichtszeitraum trotz des am 3.12. bekannt gewordenen Sicherheitsvorfalls (unbefugter Zugriff auf die Public Cloud, Strafanzeige gestellt, BSI eingebunden) nahezu unverändert geblieben (36,38 → 36,62 EUR, +0,7%), was auf eine bislang verhaltene Marktreaktion hindeutet. Auf Basis des zuletzt bekannten annualisierten EPS (ca. 1,85 EUR) ergibt sich weiterhin ein KGV im mittleren bis hohen Zehnerbereich; eine Dividendenrendite entfällt mangels Ausschüttungen. Mit +47,01% liegt die Position deutlich über dem Einstandskurs von 24,75 EUR und nahe den zuletzt bekannten Analysten-Kurszielen. Solange das Ausmaß des Sicherheitsvorfalls (betroffene Kundendaten, Reputationsrisiko) nicht abschließend geklärt ist, erscheint Halten die sinnvollste Option; eine Teilgewinnmitnahme angesichts der hohen Kursgewinne könnte ebenfalls geprüft werden, eine Aufstockung eher erst nach Klärung des Vorfalls bzw. nach einem Rückschlag.
+- **Aktueller Kurs:** 36,50 EUR
+- **Marktwert:** 1.825,00 EUR
+- **Unrealisierter G/V:** +579,51 EUR (+46,53%)
+- **Portfolioanteil:** 1,03%
+- **Dividenden erhalten:** 0 EUR
+- **Bewertung:** Der Kurs hat sich im Berichtszeitraum mit 36,50 EUR gegenüber der Vorwoche (36,62 EUR) nahezu seitwärts bewegt (-0,3%) und liegt weiterhin deutlich über dem Einstandskurs von 24,75 EUR (+46,53%). Auf Basis des zuletzt bekannten 9M-2026-EPS (1,39 EUR aus fortgeführten Geschäftsbereichen) ergibt sich annualisiert weiterhin ein KGV im mittleren bis hohen Zehnerbereich; mangels Dividendenausschüttung entfällt eine Dividendenrendite. Zuletzt bekannte Analysten-Kursziele (DZ Bank 42 EUR, Morgan Stanley 38,75 EUR) liegen weiter über dem aktuellen Kurs, was auf moderates Aufwärtspotenzial hindeutet; angesichts des hohen bereits realisierten Kursgewinns und der ungeklärten Folgen des kürzlichen Sicherheitsvorfalls erscheint Halten weiterhin die sinnvollste Option, eine Aufstockung eher erst nach weiterer Klärung bzw. einem Kursrückschlag.
 
 ## Aktuelle Meldungen
-- **Sicherheitsvorfall (bekannt seit 3.12.2026):** IONOS hat laut eigener Newsroom-Meldung einen unbefugten Zugriff auf Teile der Plattform (u. a. Zugangs- und Konfigurationsdaten) festgestellt, der im zweiten Halbjahr November 2026 erfolgt sein soll. Das Unternehmen hat Strafanzeige gegen Unbekannt erstattet, arbeitet mit Ermittlungsbehörden und dem BSI zusammen und hat die zuständigen Datenschutzaufsichtsbehörden informiert. Zugangsdaten und Schlüssel werden erneuert, zentrale Komponenten auf Basis eines geprüften Systemstands neu aufgebaut; Details zu eingeschränkten Diensten veröffentlicht IONOS auf seinen Statusseiten. Ob konkrete Kundendaten betroffen sind, äußert sich IONOS öffentlich nicht.
-- Der Aktienkurs ist im Berichtszeitraum (03.–10.12.2026) von rund 36,38 EUR auf 36,62 EUR leicht gestiegen (+0,7%); trotz des Sicherheitsvorfalls bislang keine erkennbare negative Kursreaktion.
-- Keine weiteren neuen Ad-hoc-Meldungen oder Pressemitteilungen von IONOS im engeren Berichtszeitraum gefunden; die dominierenden Themen bleiben der Sicherheitsvorfall sowie der weiterhin anstehende CEO-Wechsel (17.11.2026 angekündigt).
-- Der zuvor als unklar vermerkte Medienhinweis ("IONOS stellt die Kasse auf Angriff – kommt bald ein großer Zukauf?", stock3.com) konnte diese Woche eingeordnet werden: Es handelt sich um eine bereits im Mai 2026 veröffentlichte Analyse, die eine Aussage von CFO Patrik Heider aufgreift, wonach eine größere Akquisition statt vieler kleiner Zukäufe angestrebt werde; aktuelle, aus dem Berichtszeitraum neue Informationen zu einer konkreten Übernahme liegen weiterhin nicht vor.
+- **Aktienzuteilung an den Vorstand (bekannt seit 8.12.2026):** Dr. Jens-Christian Reich hat im Rahmen eines Mitarbeiterbeteiligungsprogramms (Stock Appreciation Rights) Aktien im Wert von rund 2,2 Mio. EUR erworben; die Director's-Dealings-Meldung datiert vom 2.12.2026, eine entsprechende Einordnung erfolgte am 8.12.2026 mit dem Hinweis, das Jahresziel bleibe im Blick.
+- Der Aktienkurs bewegte sich im Berichtszeitraum (08.–15.12.2026) leicht rückläufig von rund 36,62 EUR auf 36,50 EUR (-0,3%); keine erkennbare größere Kursreaktion auf Einzelereignisse.
+- Keine neuen Ad-hoc-Meldungen oder Pressemitteilungen von IONOS im aktuellen Berichtszeitraum gefunden; der zuvor gemeldete Sicherheitsvorfall (Cloud-Zugriff, bekannt seit 3.12.2026) sowie der angekündigte CEO-Wechsel bleiben die dominierenden Hintergrundthemen, ohne dass dazu diese Woche neue, verifizierte Informationen vorliegen.
 
 ## Management
-- Keine neuen Management-Meldungen im engeren Berichtszeitraum; der am 17.11. angekündigte CEO-Wechsel (Thomas Saueressig löst Achim Weiß zum 1. April 2027 ab) bleibt das zentrale Thema. Ob und wie sich die Unternehmensführung öffentlich zum Sicherheitsvorfall positioniert, geht aus den verfügbaren Quellen nicht hervor.
-- Bis zum Amtsantritt von Saueressig führen CEO Achim Weiß und CFO Patrik Heider das Unternehmen unverändert weiter. Ein dediziertes, aktuelles Interview mit der Unternehmensführung aus dem Berichtszeitraum wurde weiterhin nicht gefunden.
-- Weiß ist seit 2017 Mitglied des Vorstands der IONOS SE und seit 2018 CEO der IONOS Group SE; Mehrheitsaktionär United Internet AG (63,8% zum 31.12.2025) plant laut zuvor bekanntem Bericht, ihn der Hauptversammlung im Mai 2027 für den Aufsichtsrat vorzuschlagen.
+- Keine neuen Management-Interviews oder öffentlichen Stellungnahmen im Berichtszeitraum gefunden.
+- Der am 17.11.2026 angekündigte CEO-Wechsel bleibt bestehen: Thomas Saueressig löst CEO Achim Weiß zum 1. April 2027 ab; bis dahin führen Weiß und CFO Patrik Heider das Unternehmen unverändert weiter.
+- Vorstandsmitglied Dr. Jens-Christian Reich erhielt im Rahmen eines Mitarbeiterbeteiligungsprogramms Aktien im Wert von rund 2,2 Mio. EUR (Director's Dealing vom 2.12.2026).
 - Patrik Heider ist seit 1. Januar 2026 CFO (Nachfolger von Britta Schmidt) und war zuvor CEO der NFON AG.
 
 ## Finanzielles
-- **9M 2026 (veröffentlicht 12.11.2026, unverändert zuletzt bekannt):** Umsatz 1.054,6 Mio. EUR (+7,6%, währungsbereinigt +8,4%), bereinigtes EBITDA 390,3 Mio. EUR (+5,9%), Kundenbasis 7,00 Mio. (+370.000 in neun Monaten). Bereinigtes EPS aus fortgeführten Geschäftsbereichen stieg von 1,14 EUR auf 1,39 EUR.
-- **Prognose 2026 (bestätigt):** ca. 8% währungsbereinigtes Umsatzwachstum bei ca. 530 Mio. EUR bereinigtem EBITDA (Vorjahr 485,2 Mio. EUR); zusätzlich einmalige Restrukturierungskosten von rund 35 Mio. EUR, überwiegend in Q4 2026, im Zusammenhang mit dem im September angekündigten Transformationsprogramm.
-- **Möglicher Einfluss des Sicherheitsvorfalls:** Noch keine belastbaren Angaben dazu, ob der Vorfall finanzielle Auswirkungen (Kosten für Untersuchung/Wiederaufbau, mögliche Bußgelder, Kundenabwanderung) auf das laufende Geschäftsjahr haben könnte; dies sollte bei der nächsten Aktualisierung beobachtet werden.
-- **Analysten-Kursziele:** Keine neu verifizierten, aktuellen Kursziele im Berichtszeitraum gefunden; zuletzt bekannte Ziele (Stand August 2026, veraltet): DZ Bank 42 EUR, Morgan Stanley 38,75 EUR, Goldman Sachs 38,30 EUR, Bank of America 37 EUR. Der aktuelle Kurs von 36,62 EUR liegt weiterhin knapp unter diesen Zielen.
-- **Verkaufsprozess:** Weiterhin laufende, fortgeschrittene Verkaufsverhandlungen zu einem Geschäftsbereich (vermutlich AdTech/Sedo), Abschluss bis Ende 2026 erwartet; neue Details zu Käufer oder Kaufpreis wurden im aktuellen Berichtszeitraum nicht gefunden.
+- Keine neuen Quartalszahlen im Berichtszeitraum; die nächsten Geschäftszahlen (Jahresergebnis 2026) werden laut Unternehmensangabe für März 2027 erwartet.
+- **Zuletzt bekannte 9M-2026-Zahlen (veröffentlicht 12.11.2026):** Umsatz 1.054,6 Mio. EUR (+7,6%, währungsbereinigt +8,4%), bereinigtes EBITDA 390,3 Mio. EUR (+5,9%), Kundenbasis 7,00 Mio. (+370.000 in neun Monaten); bereinigtes EPS aus fortgeführten Geschäftsbereichen 1,39 EUR (Vorjahr 1,14 EUR).
+- **Prognose 2026 (bestätigt, Stand H1-2026-Bericht):** ca. 8% währungsbereinigtes Umsatzwachstum bei ca. 530 Mio. EUR bereinigtem EBITDA (Vorjahr 485,2 Mio. EUR); zusätzlich einmalige Restrukturierungskosten von rund 35 Mio. EUR, überwiegend in Q4 2026, im Zusammenhang mit dem im September angekündigten Transformationsprogramm.
+- **Analysten-Kursziele:** Keine neu verifizierten, aktuellen Kursziele im Berichtszeitraum gefunden; zuletzt bekannte Ziele (Stand August 2026, veraltet): DZ Bank 42 EUR, Morgan Stanley 38,75 EUR, Goldman Sachs 38,30 EUR, Bank of America 37 EUR. Der aktuelle Kurs von 36,50 EUR liegt weiterhin knapp unter diesen Zielen.
+- **Möglicher Einfluss des Sicherheitsvorfalls:** Weiterhin keine belastbaren Angaben zu finanziellen Auswirkungen (Untersuchungs-/Wiederaufbaukosten, mögliche Bußgelder, Kundenabwanderung) auf das laufende Geschäftsjahr gefunden; weiterhin zu beobachten.
 - Keine neuen Angaben zur Nettoverschuldung im aktuellen Zeitraum gefunden (zuletzt rund 676 Mio. EUR).
 
 ## Strategie & Ausblick
-- Der Sicherheitsvorfall (Cloud-Zugriff, bekannt seit 3.12.2026) ist das neue, zentrale Thema der Woche und könnte je nach weiterem Verlauf (Umfang betroffener Daten, regulatorische Konsequenzen, Kundenreaktionen) kurzfristig Reputations- und ggf. finanzielle Risiken bergen; die Aufarbeitung läuft laut Unternehmensangabe gemeinsam mit BSI und Ermittlungsbehörden.
-- Der angekündigte CEO-Wechsel zum 1. April 2027 bleibt der zentrale strategische Wendepunkt: Mit Thomas Saueressig (zuvor SAP-Vorstand) übernimmt erstmals ein externer Manager mit Konzern- und Software-Hintergrund die Führung; die geplante Berufung von Achim Weiß in den Aufsichtsrat deutet auf einen geordneten, kontinuitätsorientierten Übergang hin.
-- Die im Mai 2026 geäußerte Aussage von CFO Heider zu einer möglicherweise größeren, statt mehrerer kleiner Akquisitionen, bleibt als strategische Option im Raum stehen; konkrete neue Schritte dazu wurden im Berichtszeitraum nicht gefunden.
-- Die strategische Ausrichtung auf KI-gestützte Produkte und europäische Cloud-Souveränität ("IONOS Momentum") bleibt zentraler Wachstumstreiber – vor dem Hintergrund des aktuellen Sicherheitsvorfalls dürfte das Narrativ der "europäischen Cloud-Souveränität" verstärkt auf Vertrauen und Sicherheit geprüft werden.
+- Der angekündigte CEO-Wechsel zum 1. April 2027 bleibt der zentrale strategische Wendepunkt: Mit Thomas Saueressig (zuvor SAP-Vorstand) übernimmt erstmals ein externer Manager mit Konzern- und Software-Hintergrund die Führung.
 - Das im September angekündigte strategische Transformationsprogramm läuft planmäßig weiter; die damit verbundenen Einmalkosten (~35 Mio. EUR) belasten voraussichtlich das Q4-Ergebnis, ohne das EBITDA-Ziel für 2026 insgesamt zu gefährden.
-- Der laufende, fortgeschrittene Verkaufsprozess eines Geschäftsbereichs (vermutlich AdTech/Sedo) soll laut Unternehmensangabe noch 2026 abgeschlossen werden.
+- Der zuvor gemeldete Sicherheitsvorfall (unbefugter Zugriff auf die Public Cloud, bekannt seit 3.12.2026) bleibt ein Risikofaktor für Reputation und ggf. Finanzen; im aktuellen Berichtszeitraum wurden keine neuen Entwicklungen dazu gefunden, sodass Ausmaß und Konsequenzen weiterhin unklar bleiben.
+- Die Aktienzuteilung an den Vorstand im Rahmen des Mitarbeiterbeteiligungsprogramms signalisiert nach außen Zuversicht des Managements in die Jahresziele 2026.
+- Die strategische Ausrichtung auf KI-gestützte Produkte und europäische Cloud-Souveränität ("IONOS Momentum") bleibt zentraler Wachstumstreiber.
+- Keine neuen Informationen zu einer möglichen größeren Akquisition oder zum laufenden Verkaufsprozess eines Geschäftsbereichs (vermutlich AdTech/Sedo) im Berichtszeitraum gefunden; ein Abschluss wird laut vorheriger Unternehmensangabe noch 2026 erwartet.
 
 ## Quellen
-- [IONOS Newsroom: Angriff durch Cyberkriminelle bei IONOS – Schutzmaßnahmen für Kunden eingeleitet (ionos.de)](https://www.ionos.de/newsroom/news/angriff-durch-cyberkriminelle-bei-ionos-schutzmassnahmen-fuer-kunden-eingeleitet/)
-- [IONOS Cloud Security Incident – Zusammenfassung (mecanik.dev)](https://mecanik.dev/de/posts/ionos-cloud-security-incident/)
-- [IONOS Cloud Breach – What to Rotate and Report (ssdnodes.com)](https://www.ssdnodes.com/learn/lang/de/ionos-cloud-breach-what-to-rotate-and-report)
+- [IONOS News aktuell: Vorstand erhält Aktien für 2,2 Millionen Euro, Jahresziel im Blick (aktiencheck.de)](https://aktiencheck.de/artikel/ionos-news-aktuell)
+- [EQS-DD: IONOS Group SE (boerse-online.de)](https://www.boerse-online.de/dpa-afx/eqs-dd-ionos-group-se-deutsch-570170.html)
+- [EQS-Adhoc: Ad hoc announcement – Thomas Saueressig to become CEO of IONOS Group SE (live.deutsche-boerse.com)](https://live.deutsche-boerse.com/news/EQS-Adhoc-Ad-hoc-announcement-acc-to-Art-17-MAR-Thomas-Saueressig-to-become-CEO-of-IONOS-Group-SE-9ec08652-8b9d-4811-bb5c-cc03b4bb0e18)
 - [IONOS Group SE – Investor Relations Newsroom](https://www.ionos-group.com/investor-relations.html)
 - [IONOS Group SE – Press Releases](https://www.ionos-group.com/newsroom/press-releases.html)
-- [Thomas Saueressig To Become CEO Of IONOS Group SE (menafn.com)](https://menafn.com/1111973949/Thomas-Saueressig-To-Become-CEO-Of-IONOS-Group-SE)
-- [IONOS stellt die Kasse auf Angriff – kommt bald ein großer Zukauf? (stock3.com)](https://stock3.com/news/ionos-stellt-die-kasse-auf-angriff-kommt-bald-ein-grosser-zukauf-17073801)
-- [EQS-Adhoc: IONOS Group SE launches strategic transformation program and strengthens growth foundation (live.deutsche-boerse.com)](https://live.deutsche-boerse.com/news/EQS-Adhoc-IONOS-Group-SE-launches-strategic-transformation-program-and-strengthens-growth-foundation-9b875f84-4d20-4dc2-b425-afbe52a2b52e)
+- [IONOS Interim Statement Q1 2026 (PDF, ionos-group.com)](https://www.ionos-group.com/fileadmin/Publications/Finanzergebnisse/Q1_2026/IONOS_Interim_Statement_Q1_2026.pdf)
+- [20260806 IONOS Q2 2026 Results EN (PDF, ionos-group.com)](https://www.ionos-group.com/fileadmin/Publications/Finanzergebnisse/Q2_2026/20260806_IONOS_Q2_2026_Results_EN.pdf)
 - [IONOS Group SE (Parqet)](https://app.parqet.com/aktien/ionos-group-se-DE000A3E00M1)
 
-Hinweis zur Datenqualität: Der mit fortlaufender Nummer geführte Medienhinweis zur möglichen Großakquisition (stock3.com) konnte diese Woche eingeordnet werden (Analyse vom Mai 2026, keine neue Akquisition). Zentrale neue Entwicklung ist der am 3.12.2026 bekannt gewordene Sicherheitsvorfall bei IONOS (unbefugter Zugriff, Strafanzeige, BSI-Einbindung); die direkten Quellseiten (ionos.de, ionos-group.com) waren technisch nicht per WebFetch abrufbar, Angaben stammen daher aus WebSearch-Zusammenfassungen von Drittquellen. Keine aktuellen Informationen gefunden zu: einem neuen Management-Interview oder öffentlichen Stellungnahmen des Managements zum Sicherheitsvorfall, verifizierten aktuellen Analysten-Kurszielen, der Nettoverschuldung, möglichen finanziellen Auswirkungen des Sicherheitsvorfalls sowie Details (Käufer, Kaufpreis) zum laufenden Verkaufsprozess eines Geschäftsbereichs. Diese Punkte sollten bei der nächsten Aktualisierung erneut geprüft werden.
+Hinweis zur Datenqualität: Zentrale neue Entwicklung im Berichtszeitraum ist die Director's-Dealings-Meldung zur Aktienzuteilung an Dr. Jens-Christian Reich (bekannt seit 8.12.2026). Zum zuvor gemeldeten Sicherheitsvorfall (bekannt seit 3.12.2026) sowie zu Details des laufenden Verkaufsprozesses eines Geschäftsbereichs wurden im aktuellen Berichtszeitraum keine neuen, verifizierten Informationen gefunden. Keine aktuellen Informationen gefunden zu: neuen verifizierten Analysten-Kurszielen, der aktuellen Nettoverschuldung, möglichen finanziellen Auswirkungen des Sicherheitsvorfalls sowie neuen Quartalszahlen (nächster Termin voraussichtlich März 2027). Diese Punkte sollten bei der nächsten Aktualisierung erneut geprüft werden.
