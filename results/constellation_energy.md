@@ -1,46 +1,43 @@
 # Constellation Energy (CEG)
-_Updated: 11.12.2026 | Period: 04.12.2026 – 11.12.2026_
+_Aktualisiert: 17.12.2026 | Zeitraum: 10.12.2026 – 17.12.2026_
 
-## Portfolio Analysis
-- **Position:** 10 shares
-- **Average purchase price:** 220.98 EUR
-- **Current price:** 216.00 EUR
-- **Market value:** 2160.00 EUR
-- **Unrealized gain/loss:** -55.30 EUR (-2.50%)
-- **Portfolio allocation:** 1.21%
-- **Dividends received:** 3.11 EUR
-- **Assessment:** The stock has slipped further this week, from 223.25 EUR to 216.00 EUR, pushing the position back into negative territory versus the average purchase price (-2.50%) after a brief dip into the green last week. No new company-specific negative catalyst emerged in the 04–11 December window; the continued pullback looks like an extension of broader post-rally profit-taking rather than a reaction to fundamentals. Based on the FY2026 adjusted operating EPS guidance midpoint ($12.65), the stock still trades at a mid-to-high-teens forward P/E in USD terms, which looks reasonable given the ongoing EPS upgrades and the nuclear/data-center growth story, while the dividend yield remains modest. With fundamentals unchanged and guidance still intact, **Hold** remains the appropriate stance; the renewed weakness could offer a marginally better entry point for a small add rather than a reason to reduce.
+## Portfolio-Analyse
+- **Position:** 10 Aktien
+- **Kaufkurs (Ø):** 220,98 EUR
+- **Aktueller Kurs:** 236,35 EUR
+- **Marktwert:** 2.363,50 EUR
+- **Unrealisierter G/V:** +148,20 EUR (+6,69%)
+- **Portfolioanteil:** 1,34%
+- **Dividenden erhalten:** 3,11 EUR
+- **Bewertung:** Der Kurs hat sich in der laufenden Woche deutlich erholt und notiert nun klar über dem durchschnittlichen Kaufkurs (+6,69%), nachdem die Position vor wenigen Wochen noch leicht im Minus lag. Gemessen an der für 2026 angehobenen und eingeengten Prognose für das bereinigte operative Ergebnis je Aktie (12,50–12,80 USD, Mittelwert 12,65 USD) notiert die Aktie weiterhin zu einem moderaten KGV im mittleren bis oberen Zehnerbereich (USD-Basis), was angesichts der laufenden Ergebnisanhebungen und der Wachstumsstory rund um Kernkraft und Rechenzentren vertretbar erscheint; die Dividendenrendite bleibt dabei gering. Da die operative Entwicklung intakt ist (Calpine-Integration abgeschlossen, Nuklear-Uprates mit DOE-Unterstützung, Führungswechsel ohne Strategieänderung), erscheint **Halten** weiterhin sinnvoll; ein Nachkauf wäre eher bei einem erneuten Rücksetzer als auf dem aktuellen, bereits gestiegenen Niveau angebracht.
 
-## Recent News
-- No new standalone company press releases specific to the 04–11 December 2026 window were found; the most recent substantive company news remains from November 2026.
-- Constellation completed the sale of roughly 4.4 GW of mostly gas-fired PJM generation assets (former Calpine plants) to LS Power on November 25, 2026, satisfying the final divestiture commitment tied to the DOJ's approval of the Calpine acquisition.
-- The pending acquisition of the Rhode Island State Energy Center from Shell (~$715 million, 609 MW gas-fired plant) remains in the regulatory approval process, with closing still expected around Q1 2027; the company says the plant will be immediately accretive to its business plan.
-- The stock's continued decline over the past two weeks appears to be a continuation of broader profit-taking after the strong November run rather than tied to any identifiable company-specific news in this period.
+## Aktuelle Meldungen
+- On December 9, 2026, Constellation announced the appointment of Daniel L. Eggers as President and Chief Operating Officer, effective January 1, 2027. Eggers, previously Senior Executive Vice President of Finance and Data Economy, will lead day-to-day business operations and reports to Chairman and CEO Joe Dominguez, who remains in his role.
+- On November 25, 2026, Constellation completed the sale of approximately 4.4 GW of mostly gas-fired PJM generation assets (former Calpine plants) to LS Power, satisfying the final divestiture commitment required by the DOJ in connection with the Calpine acquisition.
+- The stock dropped roughly 3.1% on December 11, 2026; no specific company catalyst was identified for the move in available sources, so it appears to reflect broader market/sector trading rather than company-specific news.
+- The pending acquisition of the Rhode Island State Energy Center from Shell (~$715 million, 609 MW combined-cycle plant, announced September 10, 2026) remains in process; no confirmation of closing was found in this period.
 
 ## Management
-- No new CEO statements or interviews specific to this reporting window (04–11 December 2026) were found.
-- CEO Joe Dominguez's most recent substantive public comments remain from the Q3 2026 earnings call (November 9, 2026), where he cited "growing demand for reliable energy" behind the raised guidance, and noted the restart of the former Three Mile Island Unit 1 (Crane) remains on track for H2 2027, potentially ahead of schedule.
-- Earlier 2026 appearances already on record: Davos/Barron's interview (January), CERAWeek/Bloomberg interview (March 23), Axios DC+AI Summit with Barron's (March 24), and the Semafor interview (April) where he said the US is "very behind" China on AI-related energy buildout; he was also named to the TIME100 AI 2026 list (August).
+- No new CEO interviews or public statements specific to the 10–17 December 2026 window were found beyond the Eggers appointment announcement.
+- The leadership change elevates Daniel L. Eggers, credited with leading the Crane restart and the Calpine integration, to President and COO starting January 1, 2027, while Joe Dominguez continues as Chairman and CEO, suggesting continuity of strategy with added operational bandwidth at the top.
+- Earlier 2026 public appearances remain on record: Davos/Barron's interview (January), CERAWeek/Bloomberg interview (March 23), Axios DC+AI Summit with Barron's (March 24), and a Semafor interview (April) where Dominguez said the US is "very behind" China on AI-related energy buildout; he was also named to the TIME100 AI 2026 list (August).
 
-## Financials
-- Q3 2026 (reported November 9, 2026): adjusted operating EPS of $5.06 (vs. $3.04 a year earlier), above consensus; GAAP EPS of $5.19; revenue of $9.55 billion (+45% year-over-year); net income of approximately $1.835 billion vs. $930 million a year earlier.
-- Q2 2026 (reported August 6, 2026): adjusted operating EPS of $2.55; GAAP EPS of $1.42. Q1 2026: adjusted operating EPS of $2.74 (vs. $2.14 a year earlier); GAAP EPS of $4.49.
-- FY2026 adjusted operating EPS guidance raised and narrowed to $12.50–$12.80 (from $11.50–$12.50 after Q2), the second upward revision this year; midpoint $12.65.
+## Finanzielles
+- Q3 2026 (reported November 9, 2026): adjusted operating EPS of $5.06 (vs. $3.04 a year earlier); GAAP EPS of $5.19; full-year adjusted operating EPS guidance raised and narrowed to $12.50–$12.80 (midpoint $12.65), the second upward revision of the year.
+- In Q3 2026, Constellation also agreed to acquire the Rhode Island State Energy Center for $715 million and signed a conditional DOE loan commitment of up to $5 billion to support nuclear uprates.
+- Q2 2026: adjusted operating EPS of $2.55, GAAP EPS of $1.42. Q1 2026: adjusted operating EPS of $2.74 (vs. $2.14 a year earlier), GAAP EPS of $4.49.
 - No new quarterly results were published in the current window; Q4/full-year 2026 results are expected around February 2027.
-- A conditional DOE loan commitment of up to $5 billion (secured October 2026) to help finance nuclear uprates remains subject to final loan documentation.
 
-## Strategy & Outlook
-- With the PJM divestiture now complete, Constellation has fully satisfied the regulatory conditions from its Calpine acquisition (closed January 7, 2026, ~$26.6 billion enterprise value), cementing its position as the largest independent power producer in the US with roughly 55 GW of nuclear, gas and renewable capacity.
-- The nuclear uprate program tied to hyperscaler partnerships (Google, Amazon, Meta, Microsoft) and the DOE financing commitment continues to underpin the data-center demand growth story.
-- Key items to watch: closing of the Rhode Island State Energy Center acquisition (targeted Q1 2027); progress on DOE-backed nuclear uprates; the Crane (former TMI Unit 1) restart timeline (H2 2027); and whether the FY2026 guidance is reaffirmed when Q4/full-year results are released (expected February 2027).
-- The continued pullback over the past two weeks, absent any clear negative catalyst, suggests the market is still digesting the strong November run-up; no change to the underlying long-term growth thesis is apparent from available news.
+## Strategie & Ausblick
+- With the PJM divestiture now complete, Constellation has fully satisfied the regulatory conditions from its Calpine acquisition (closed January 7, 2026, ~$26.6 billion enterprise value), cementing its position as the largest independent power producer in the US.
+- The incoming President/COO structure (Eggers reporting to Dominguez) is framed as supporting execution across the business, including the nuclear uprate program tied to hyperscaler partnerships (Google, Amazon, Meta, Microsoft) and the DOE-backed financing commitment.
+- Key items to watch: closing of the Rhode Island State Energy Center acquisition; progress on DOE-backed nuclear uprates; the Crane (former Three Mile Island Unit 1) restart timeline (H2 2027); the transition of operational leadership to Eggers effective January 1, 2027; and confirmation of FY2026 guidance when Q4/full-year results are released (expected February 2027).
 
-## Sources
-- [Constellation completes divestiture of legacy Calpine PJM generation assets to LS Power](https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html)
+## Quellen
+- [Constellation Appoints Daniel L. Eggers as President and Chief Operating Officer](https://www.constellationenergy.com/news/2026/12/constellation-appoints-daniel-l-eggers-as-president-and-chief-operating-officer.html)
+- [Constellation Completes Divestiture of Legacy Calpine PJM Generation Assets to LS Power](https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html)
 - [Constellation Reports Third Quarter 2026 Results](https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html)
 - [Constellation Reports Second Quarter 2026 Results](https://www.constellationenergy.com/news/2026/08/constellation-reports-second-quarter-2026-results.html)
-- [Constellation Q3 updates: New Peak+, uprates, restart, midterm elections](https://www.ans.org/news/article-8576/constellation-q3-updates-new-peak-uprates-restart-midterm-elections/)
-- [Constellation to acquire Rhode Island State Energy Center from Shell](https://www.constellationenergy.com/news/2026/09/constellation-to-acquire-rhode-island-state-energy-center-from-shell.html)
-- [Constellation secures conditional DOE loan commitment of up to $5 billion to expand nuclear output](https://www.constellationenergy.com/news/2026/10/constellation-secures-conditional-doe-loan-commitment-of-up-to-5-billion-to-expand-nuclear-output.html)
+- [Constellation to Acquire Rhode Island State Energy Center from Shell](https://www.constellationenergy.com/news/2026/09/constellation-to-acquire-rhode-island-state-energy-center-from-shell.html)
 - [Constellation CEO says US not 'going to win' race with China on building out energy for AI – Semafor](https://www.semafor.com/article/04/14/2026/constellation-energy-ceo-joe-dominguez-says-us-not-going-to-win-the-race-with-china-ai-energy-buildout)
-- [Constellation Energy – In the News](https://www.constellationenergy.com/news/in-the-news.html)
+- [Why Did Constellation Energy Corp Stock Fall on Dec 11? – Macroaxis](https://www.macroaxis.com/in-the-news/CEG)
