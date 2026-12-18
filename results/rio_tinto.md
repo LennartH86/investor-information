@@ -1,46 +1,45 @@
 # Rio Tinto (RIO.L)
-_Updated: 14.12.2026 | Period: 07.12.2026 – 14.12.2026_
+_Updated: 18.12.2026 | Period: 11.12.2026 – 18.12.2026_
 
 ## Portfolio Analysis
 - **Position:** 80 shares
 - **Average purchase price:** 57.28 EUR
-- **Current price:** 73.86 EUR
-- **Market value:** 5908.80 EUR
-- **Unrealized gain/loss:** +1295.14 EUR (+28.07%)
-- **Portfolio allocation:** 3.32%
+- **Current price:** 71.70 EUR
+- **Market value:** 5736.00 EUR
+- **Unrealized gain/loss:** +1122.34 EUR (+24.33%)
+- **Portfolio allocation:** 3.22%
 - **Dividends received:** 1128.54 EUR
-- **Assessment:** No fresh P/E or P/B figures surfaced this week, but the stock continues to trade near recent highs, supported by the $2.75bn Franco-Nevada streaming deal and the $2.9bn Kennecott life-extension investment announced just before this window, plus confirmation of the 14 December year-end investor update. The position is up roughly 28% on a capital basis and has already returned over 1,100 EUR in dividends, a sum equal to about 19% of the current market value — underscoring Rio Tinto's role as a reliable income holding on top of solid capital appreciation. With no new red flags and continued portfolio optimisation (capital returns, copper/aluminium growth), **Hold** remains sensible; the current level is not a compelling entry point for adding.
+- **Assessment:** No fresh P/E or P/B data surfaced this week, but the stock has pulled back slightly from last week's highs (73.86 → 71.70 EUR) even as the 14 December year-end investor update confirmed roughly $12bn of 2026 capital-release initiatives — well above the original $5-10bn target — plus maintained full-year guidance and copper output trending to the top of the 800-870kt range. The position remains up about 24% on a capital basis, with dividends received equal to roughly 20% of current market value, reinforcing its role as a reliable income and copper-growth holding. With guidance maintained, capital discipline exceeding targets, and the copper growth story (McEwen Copper stake increase, Kennecott, Oyu Tolgoi) intact, **Hold** remains sensible; the modest pullback does not yet constitute a clear buying opportunity given the strong run-up already booked.
 
 ## Recent News
-- **Franco-Nevada streaming agreement (9 December 2026):** Rio Tinto announced a $2.75 billion streaming deal with Franco-Nevada, under which Rio Tinto receives a $2.75bn upfront cash payment at completion in exchange for silver deliveries referenced to production from its Kennecott copper operation in Utah. Completion was expected before year-end, with no third-party or regulatory approvals required beyond customary closing conditions.
-- **Kennecott life extension (around 9–10 December 2026):** Rio Tinto approved a $2.9 billion investment to extend the life of the Kennecott copper mine in Utah, reinforcing its copper growth strategy alongside the Franco-Nevada deal.
-- **Year-end investor update (14 December 2026):** CEO Simon Trott and CFO Peter Cunningham hosted Rio Tinto's 2026 year-end investor update webcast on this date, the key scheduled event within this reporting window.
-- **Shareholding notice (3 December 2026):** Rio Tinto filed a routine ASX/LSE notice of director/PDMR share dealings, including vested bonus-deferral shares for Trott and Cunningham.
-- Rio Tinto reiterated it is no longer pursuing a possible merger or business combination with Glencore plc, as no deal delivering shareholder value could be reached.
+- **Year-end investor update (14 December 2026):** CEO Simon Trott and CFO Peter Cunningham presented Rio Tinto's 2026 year-end update, headlined "Rio Tinto strengthens performance, exceeds commitments and accelerates growth." The company confirmed about $12bn of capital-release initiatives in 2026 (above the $5-10bn target), including the sale of 60% of its Borates business and two infrastructure monetisation agreements. All 2026 guidance was maintained, with copper production now expected at the upper end of the 800-870kt range.
+- **McEwen Copper stake increase (14 December 2026):** Alongside the investor update, Rio Tinto agreed to roughly double its existing 17% stake in McEwen Copper, which owns the Los Azules copper project in Argentina, further building out its copper growth pipeline.
+- **Kennecott silver stream completion (9 December 2026, carried into this window):** The $2.75bn Franco-Nevada silver-streaming deal tied to Kennecott/Bingham Canyon output was expected to complete in December 2026, with the upfront cash payment due on completion.
+- **Kennecott life extension (9-10 December 2026, carried into this window):** The $2.9bn, nine-year investment to extend the life of the Kennecott copper mine in Utah continues to underpin the copper growth narrative referenced in the year-end update.
+- No major new M&A or regulatory items were identified strictly within 11-18 December beyond the year-end update and its associated McEwen Copper announcement.
 
 ## Management
-- CEO **Simon Trott** (successor to Jakob Stausholm) remains in post; no new leadership changes identified this week.
-- Trott personally hosted the 14 December year-end investor update alongside CFO Peter Cunningham, continuing to emphasise capital discipline, portfolio optimisation and the "stronger, sharper and simpler" strategic direction.
-- Trott's public messaging frames his goal as moving Rio Tinto into "a new era of delivery and growth" and becoming "the most valued metals and mining business."
+- CEO **Simon Trott** (in post since 25 August 2025, successor to Jakob Stausholm) personally hosted the 14 December year-end investor update together with CFO **Peter Cunningham**.
+- Management reiterated a focus on capital discipline, strategic portfolio optimisation and sector-leading operational performance, framing 2026 capital releases as "exceeding commitments."
+- No leadership changes were identified this week.
 
 ## Financials
-- The $2.75bn Franco-Nevada streaming payment and the $2.9bn Kennecott investment are the most significant financial items this week, both centred on strengthening the copper business.
-- Latest operational disclosure remains the Q3 2026 production results (14 October 2026): copper production roughly flat year-on-year at 205kt for the quarter (646kt year-to-date, +1%), Oyu Tolgoi copper output up 29% YTD, and Simandou reaching a run-rate of about 10 Mtpa. Full-year 2026 copper guidance of 800-870kt was reaffirmed.
-- The company remains on track for a $1.8 billion annualised productivity benefit run-rate by the end of 2026.
-- No new quarterly or annual financial statements were released this week; the next scheduled major financial disclosure is the Q4/full-year 2026 production and results update expected in January/February 2027.
+- The year-end update confirmed roughly $12bn of 2026 capital-release initiatives, exceeding the original $5-10bn guidance, driven by the Borates business sale (60% stake) and two infrastructure monetisation agreements.
+- Full-year 2026 guidance was maintained across the board, with copper production now expected at the top end of the 800-870kt range (previously reaffirmed at Q3 reporting).
+- Most recent detailed operational disclosure remains Q3 2026 production results (14 October 2026): copper output roughly flat year-on-year at 205kt for the quarter (646kt YTD, +1%), Oyu Tolgoi copper up 29% YTD, Simandou reaching an annualised run-rate of about 10 Mtpa, and the company on track for a $1.8bn annualised productivity benefit by end-2026.
+- No new quarterly or annual financial statements were released this week; the next scheduled major disclosure is the Q4/full-year 2026 production and results update expected in January/February 2027.
 
 ## Strategy & Outlook
-- Copper remains the central long-term growth driver: the Kennecott life extension ($2.9bn) and Franco-Nevada streaming deal ($2.75bn upfront) both reinforce this, alongside Oyu Tolgoi's ramp-up and the Resolution Copper project in Arizona.
-- The joint acquisition (with Chalco) of Votorantim's stake in CBA (Brazilian low-carbon aluminium business; Rio Tinto's share valued at roughly $297.8 million) remains pending regulatory approval.
-- Simandou's ramp toward full capacity and the ongoing integration of Arcadium Lithium continue as medium-term growth drivers, alongside the now-closed chapter on a potential Glencore combination.
-- The 14 December 2026 year-end investor update is expected to have provided fresh guidance and strategic commentary for 2027, with further detail likely to surface in coming weeks.
+- Copper remains the central long-term growth driver: the increased McEwen Copper stake (Los Azules), the Kennecott life extension and silver stream, and Oyu Tolgoi's ramp-up all reinforce this at the 14 December update.
+- Capital discipline and portfolio simplification continue via asset monetisation (Borates sale, infrastructure deals), consistent with the "stronger, sharper and simpler" strategic direction communicated throughout 2026.
+- The pending joint acquisition (with Chalco) of Votorantim's stake in Brazil's CBA low-carbon aluminium business remains a medium-term item, subject to regulatory approval.
+- Simandou's ramp toward full capacity and continued integration of Arcadium Lithium remain ongoing medium-term growth and integration themes heading into 2027.
 
 ## Sources
-- [Rio Tinto announces $2.75 billion streaming agreement with Franco-Nevada – riotinto.com](https://www.riotinto.com/en/news/releases/2026/rio-tinto-announces-2-75-billion-streaming-agreement-with-franco-nevada)
-- [Rio Tinto $2.75bn streaming agreement – London Stock Exchange](https://www.londonstockexchange.com/en/news/article/RIO/rio-tinto-announces-2-75bn-streaming-agreement/a965-af-e1-b3-61-4eec91)
+- [Rio Tinto strengthens performance, exceeds commitments and accelerates growth – riotinto.com](https://riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth)
+- [Stronger, sharper and simpler: Rio Tinto – London Stock Exchange](https://www.londonstockexchange.com/news-article/RIO/stronger-sharper-and-simpler-rio-tinto/17357575)
+- [Year-end investor update 2026 – riotinto.com](https://www.riotinto.com/invest/presentations/2026/year-end-investor-update-2026)
 - [Rio Tinto invests billions to extend Kennecott operations, strengthen copper supply – Utah Business](https://www.utahbusiness.com/press-releases/2026/12/10/rio-tinto-invests-billions-extend-kennecott-operations-strengthen-copper-supply/)
-- [Notice to ASX/LSE – director/PDMR shareholding, 3 Dec 2026 – investegate.co.uk](https://www.investegate.co.uk/announcement/rns/rio-tinto--rio/director-pdmr-shareholding/9908294)
 - [Rio Tinto releases third quarter 2026 production results – riotinto.com](https://www.riotinto.com/en/news/releases/2026/rio-tinto-releases-third-quarter-2026-production-results)
-- [ASX announcement, Q3 2026 production – announcements.asx.com.au](https://announcements.asx.com.au/asxpdf/20261014/pdf/07591gbn3g6c6g.pdf)
 - [Rio Tinto strengthens its global low carbon aluminium footprint through joint acquisition with Chalco of Votorantim's interest in CBA – riotinto.com](https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-its-global-low-carbon-aluminium-footprint-through-joint-acquisition-with-chalco-of-votorantims-interest-in-cba)
 - [Rio Tinto Newsroom – riotinto.com](https://riotinto.com/en/news)
