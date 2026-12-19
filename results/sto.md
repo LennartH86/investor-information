@@ -1,47 +1,45 @@
 # Sto SE & Co. KGaA (Vz) (STO3.DE)
-_Aktualisiert: 15.12.2026 | Zeitraum: 08.12.2026 – 15.12.2026_
+_Aktualisiert: 19.12.2026 | Zeitraum: 12.12.2026 – 19.12.2026_
 
 ## Portfolio-Analyse
-- **Position:** 7 Aktien (Vorzugsaktien)
+- **Position:** 7 Aktien
 - **Kaufkurs (Ø):** 174,40 EUR
-- **Aktueller Kurs:** 92,00 EUR
-- **Marktwert:** 644,00 EUR
-- **Unrealisierter G/V:** -584,75 EUR (-47,59%)
+- **Aktueller Kurs:** 92,50 EUR
+- **Marktwert:** 647,50 EUR
+- **Unrealisierter G/V:** -581,25 EUR (-47,30%)
 - **Portfolioanteil:** 0,36%
-- **Dividenden erhalten:** 59,91 EUR
-- **Bewertung:** Die Aktie notiert mit 92,00 EUR deutlich unter dem Analysten-Kursziel von Montega AG (125 EUR, Einstufung „Kaufen", zuvor 150 EUR), was auf theoretisches Aufholpotenzial hindeutet, jedoch wurde das Kursziel wegen der anhaltenden Baukrise bereits deutlich gekappt. Der Kaufkurs von 174,40 EUR liegt weit über dem aktuellen Niveau (-47,59% unrealisiert), während die erhaltenen Dividenden von 59,91 EUR den Verlust nur geringfügig abfedern. Da der Konzern trotz schwieriger Rahmenbedingungen operativ stabil bleibt und seine Jahresprognose bislang bestätigt, erscheint angesichts der geringen Portfoliogewichtung (0,36%) eher Halten als ein Verkauf zu aktuellen Kursen sinnvoll; eine Aufstockung sollte von einer nachhaltigen Erholung des Baugeschäfts abhängig gemacht werden.
+- **Dividenden erhalten:** 0 EUR
+- **Bewertung:** Operativ entwickelt sich Sto 2026 moderat positiv (Umsatz nach neun Monaten +4,2% auf 1.269,1 Mio. EUR), jedoch bleibt die Ergebnisprognose trotz der Umsatzerholung unverändert – das für 2026 avisierte EBIT von 56–76 Mio. EUR liegt in der Breite um bzw. unter dem Vorjahreswert (64,4 Mio. EUR 2025), was auf anhaltenden Margendruck durch schwierige Baukonjunktur und Kostenseite hindeutet. Der Kursverfall von 174,40 EUR auf 92,50 EUR (-47,3%) wirkt damit eher fundamental nachvollziehbar als übertrieben, da die Gewinnexpansion mit dem Umsatzwachstum nicht Schritt hält. Da bislang keine Dividenden aus dieser Position vereinnahmt wurden, fehlt ein laufender Ertrag, der den Buchverlust abfedert. Angesichts der unsicheren Baukonjunktur und der zurückhaltenden Prognose erscheint eher Halten als Nachkauf sinnvoll; ein Nachkauf wäre nur angezeigt, wenn sich eine nachhaltige Erholung der Baunachfrage und der EBIT-Margen bestätigt.
 
 ## Aktuelle Meldungen
-- Keine Sto-spezifische Pressemitteilung mit Datum im Dezember 2026 gefunden; die jüngste Unternehmensmeldung stammt vom 19.11.2026 (Neunmonatszahlen 2026).
-- Ein Nachrichtenaggregator (aktiencheck.de) listet einen Eintrag vom 09.12.2026, jedoch ohne inhaltlich neue Informationen zum Datum des nächsten Zahlentermins (Frühjahr 2027: Zahlen für 2026).
-- Montega AG hat in einer Original-Research-Studie die Einstufung „Kaufen" bestätigt, das Kursziel aber von 150 EUR auf 125 EUR gesenkt.
+- Keine eigenständige Sto-Pressemitteilung aus Dezember 2026 auffindbar; aktuellste Primärquelle bleibt die Neunmonatsmitteilung vom 19.11.2026.
+- Konzernumsatz stieg in den ersten neun Monaten 2026 um 4,2% auf 1.269,1 Mio. EUR; eine Erholung in Deutschland gegenüber dem schwachen Vorjahr wird genannt, die Rahmenbedingungen bleiben aber laut Unternehmen weiterhin schwierig.
+- Die Umsatzentwicklung führt laut Mitteilung nicht zu einer Anhebung der Ergebnisprognose für 2026.
+- Ein Nachrichtenportal (aktiencheck.de, Stand 09.12.2026) führt die Neunmonatszahlen weiterhin als Topmeldung, ohne neue Dezember-Inhalte.
 
 ## Management
-- Der Aufsichtsrat der STO Management SE (persönlich haftende Gesellschafterin) hat im April 2026 den Vertrag von Vorstandsvorsitzendem Rainer Hüttenberger bis zum 30.06.2029 verlängert.
-- Désirée Konrad wurde zum 01.05.2026 als Finanzvorständin wiederbestellt.
-- Der Vorstand setzt sich laut Lobbyregister-Eintrag zusammen aus: Rainer Hüttenberger (Vorsitz), Michael Keller (Marke & Vertrieb), Désirée Konrad (Finanzen) und Jost Joseph Bendel (Technologie).
-- Die Hauptversammlung fand am 18.06.2026 in Donaueschingen statt; in der Rede des Vorstands wurden die schwachen Q1-Zahlen sowie ein vorsichtiger Ausblick thematisiert.
+- CEO Rainer Hüttenberger: Vertrag durch den Aufsichtsrat bis zum 30.06.2029 verlängert, Wiederbestellung zum 01.05.2026 wirksam.
+- Désirée Konrad wurde ebenfalls ab Mai 2026 erneut in den Vorstand berufen.
+- Hüttenberger bezeichnete in seiner Rede zur Hauptversammlung (18.06.2026) den Ausblick 2026 angesichts der globalen Lage als „sehr schwierig und unsicher".
 
 ## Finanzielles
-- **Q1 2026:** Konzernumsatz sank um 1,9% auf 318,5 Mio. EUR, belastet durch Witterung und anhaltende Bauflaute.
-- **H1 2026 (Stand 30.06.2026):** Konzernumsatz stieg um 3,7% auf 805,5 Mio. EUR; EBIT legte um 20,6% auf 30,5 Mio. EUR zu – der Rückstand aus Q1 wurde damit aufgeholt.
-- **9M 2026 (Stand 30.09.2026, veröffentlicht 19.11.2026):** Konzernumsatz stieg um 4,2% auf 1.269,1 Mio. EUR; die leicht höhere Umsatzerwartung führte jedoch nicht zu einer Anhebung der Ergebnisprognose, da die Rahmenbedingungen schwierig bleiben.
-- **Prognose Gesamtjahr 2026:** Konzernumsatz von rund 1,62 Mrd. EUR erwartet; EBIT-Spanne von 56 bis 76 Mio. EUR (Vorjahr: 64,4 Mio. EUR).
-- **Mitarbeiter:** Zum 30.09.2026 beschäftigte die Sto-Gruppe weltweit 5.539 Mitarbeitende.
-- **Dividende:** Für das Geschäftsjahr 2025 wurde auf der HV 2026 eine unveränderte Dividendensumme von 21.036.780,00 EUR beschlossen.
+- Q1 2026: Konzernumsatz sank um 1,9% auf 318,5 Mio. EUR, belastet durch ungünstige Witterung und eine Bauflaute zu Jahresbeginn.
+- H1 2026: Konzernumsatz stieg um 3,7% auf 805,5 Mio. EUR, EBIT legte um 20,6% auf 30,5 Mio. EUR zu – der Rückstand aus Q1 wurde teilweise aufgeholt.
+- 9M 2026: Konzernumsatz +4,2% auf 1.269,1 Mio. EUR.
+- Prognose 2026 (unverändert): Konzernumsatz von rund 1,62 Mrd. EUR, EBIT zwischen 56 und 76 Mio. EUR (Vergleich: EBIT 2025 lag bei 64,4 Mio. EUR).
+- Geschäftsjahr 2025: Sto-Konzern erreichte trotz anhaltend schwieriger Rahmenbedingungen alle eigenen Prognosewerte.
 
 ## Strategie & Ausblick
-- Das Management bestätigt die Umsatzprognose für 2026, hebt die Ergebnisprognose aber trotz höherer Umsatzerwartung nicht an – die Baukonjunktur bleibt der zentrale Belastungsfaktor.
-- Laut Analysteneinschätzung (Montega AG) bleibt die Aktie fundamental ein „Kaufen", allerdings mit reduziertem Kursziel (125 EUR statt zuvor 150 EUR), was eine vorsichtigere Wachstumserwartung widerspiegelt.
-- Keine Hinweise auf Übernahmeangebote, Investoreneinstieg oder M&A-Aktivitäten rund um Sto SE & Co. KGaA im Jahr 2026 gefunden.
-- Nächster größerer Zahlentermin ist laut Marktdaten erst im Frühjahr 2027 (Jahreszahlen 2026) zu erwarten.
+- Für 2026 erwartet das Unternehmen weiterhin nur leichtes Umsatzwachstum bei einer breiten EBIT-Spanne, was anhaltende Unsicherheit über die Baukonjunktur widerspiegelt.
+- Keine Hinweise auf eine Übernahme von oder durch Sto SE & Co. KGaA im Jahr 2026; auch keine M&A-Aktivitäten in den Suchergebnissen erkennbar.
+- Nächster angekündigter Termin laut Marktquellen: Veröffentlichung der Jahreszahlen 2026 im Frühjahr 2027.
+- Zusätzlicher Preisdruck auf der Beschaffungsseite (u.a. im Zusammenhang mit geopolitischen Spannungen im Nahen Osten) wird in Quellen erwähnt, schlägt sich aber laut Berichten bislang nur teilweise im Ergebnis nieder.
 
 ## Quellen
-- [EQS News: Sto SE & Co. KGaA's consolidated turnover increases by 4,2% to EUR 1.269,1 million in the first nine months of 2026](https://live.deutsche-boerse.com/news/EQS-News-Sto-SE---Co-KGaAs-consolidated-turnover-increases-by-42--to-EUR-12691-million-in-the-first-nine-months-of-2026-difficult-general-conditions-persist-5d4300bb-7972-49fb-9779-f7841e8553cf)
-- [EQS News: Sto SE & Co. KGaA erhöht Konzernumsatz bis Ende Juni 2026 um 3,7% auf 805,5 Mio. EUR](https://live.deutsche-boerse.com/nachrichten/EQS-News-Sto-SE---Co-KGaA-erhoeht-Konzernumsatz-bis-Ende-Juni-2026-um-37--auf-8055-Mio-EUR-be282126-1bc2-4bb3-b2f4-220c498ffe09)
-- [Sto PI 2026-05-08 Q1 2026 (PDF, sto.de)](https://www.sto.de/cepcom/de/Dokumente/Sto-PI-2026_05_08-Q1_2026.pdf)
-- [Sto PI 2026-04-30 Jahresabschluss 2025 (PDF, sto.de)](https://www.sto.de/cepcom/de/Dokumente/Investor-Relations/Pressemitteilungen/Sto-PI-2026_04_30-JA-2025.pdf)
-- [Sto HV-Rede 2026 (PDF, sto.de)](https://www.sto.de/cepcom/de/Dokumente/Investor-Relations/Hauptversammlung-2026/Sto-HV-Rede-2026_de.pdf)
-- [EQS HV: Einberufung zur Hauptversammlung am 18.06.2026 in Donaueschingen](https://live.deutsche-boerse.com/nachrichten/EQS-HV-Sto-SE---Co-KGaA-Bekanntmachung-der-Einberufung-zur-Hauptversammlung-am-18062026-in-Donaueschingen-mit-dem-Ziel-der-europaweiten-Verbreitung-gemaess-121-AktG-b5824848-4797-4922-9fd8-50683beb49f0)
-- [Original-Research: STO SE & Co. KGaA – von Montega AG (boerse-online.de)](https://www.boerse-online.de/dpa-afx/original-research-sto-se-co-kgaa-von-montega-ag-kaufen-550374.html)
-- [Lobbyregister Deutscher Bundestag – Registereintrag R001945 (PDF)](https://www.lobbyregister.bundestag.de/media/1d/49/755373/Lobbyregister-Registereintraege-Detailansicht-R001945-2026-06-11_09-08-06.pdf)
+- [EQS-News: Konzernumsatz der Sto SE & Co. KGaA steigt in den ersten neun Monaten 2026 um 4,2% auf 1.269,1 Mio. EUR; schwierige Rahmenbedingungen bestehen fort](https://www.deraktionaer.de/nachricht/eqs-newskonzernumsatzderstosecokgaasteigtindenerstenneunmonaten2026um42auf12691mioeurschwierigerahmenbedingungenbestehenfortdeutsch-567173.html)
+- [EQS-News: Sto SE & Co. KGaA erhöht Konzernumsatz bis Ende Juni 2026 um 3,7% auf 805,5 Mio. EUR](https://www.boerse-online.de/dpa-afx/eqs-news-sto-se-co-kgaa-erhoeht-konzernumsatz-bis-ende-juni-2026-um-37-auf-8055-mio-eur-deutsch-548076.html)
+- [Sto Pressemitteilung Q1 2026 (sto.de)](https://www.sto.de/cepcom/de/Dokumente/Sto-PI-2026_05_08-Q1_2026.pdf)
+- [Sto-Konzern erreicht im Geschäftsjahr 2025 trotz anhaltend schwieriger Rahmenbedingungen alle Prognosewerte](https://www.boerse-online.de/dpa-afx/eqs-news-sto-konzern-erreicht-im-geschaeftsjahr-2025-trotz-anhaltend-schwieriger-rahmenbedingungen-alle-prognosewerte-deutsch-521117.html)
+- [Sto HV-Rede 2026 (sto.de)](https://www.sto.de/cepcom/de/Dokumente/Investor-Relations/Hauptversammlung-2026/Sto-HV-Rede-2026_de.pdf)
+- [sto aktie quartalszahlen q3 – das Herbstgeschäft entscheidet über die Prognose (aktiencheck.de)](https://aktiencheck.de/artikel/sto-aktie-quartalszahlen-q3-das-herbstgeschaeft-entscheidet-ueber-die-prognose)
+- [Sto news aktuell (aktiencheck.de)](https://aktiencheck.de/artikel/sto-news-aktuell)
