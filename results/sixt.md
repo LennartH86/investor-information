@@ -1,47 +1,49 @@
-# Sixt SE (Vz) (SIX2.DE)
-_Aktualisiert: 14.12.2026 | Zeitraum: 07.12.2026 – 14.12.2026_
+# Sixt SE (Vz) (SIX3.DE)
+_Aktualisiert: 19.12.2026 | Zeitraum: 12.12.2026 – 19.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 60 Aktien
 - **Kaufkurs (Ø):** 56,23 EUR
-- **Aktueller Kurs:** 59,55 EUR
-- **Marktwert:** 3573,00 EUR
-- **Unrealisierter G/V:** +175,86 EUR (+5,18%)
-- **Portfolioanteil:** 2,01%
+- **Aktueller Kurs:** 60,00 EUR
+- **Marktwert:** 3.600,00 EUR
+- **Unrealisierter G/V:** +202,86 EUR (+5,97%)
+- **Portfolioanteil:** 2,00%
 - **Dividenden erhalten:** 94,83 EUR
-- **Bewertung:** Die Vorzugsaktie notiert mit 59,55 EUR rund 5,2% über dem Einstiegskurs und hat zusätzlich bereits 94,83 EUR an Dividenden erbracht. Nach dem 21. Rekordquartal in Folge (Q3 2026: Umsatz +11,8%) und der angehobenen Jahresprognose auf rund 4,7 Mrd. EUR Umsatz gilt die Bewertung laut Analysten (z. B. Oddo BHF) aktuell als attraktiv; konkrete KGV-/KBV-Kennzahlen lagen in der Recherche nicht vor. Der jüngste Kauf von 200.000 Vorzugsaktien durch die Familienholding Erich Sixt Vermögensverwaltung unterstreicht das Vertrauen der Großaktionärsfamilie. Einschätzung: Halten, ein moderates Aufstocken erscheint angesichts der soliden operativen Entwicklung vertretbar.
+- **Bewertung:** Die Position notiert mit +5,97% über dem Einstandskurs und profitiert von einer operativ sehr starken Entwicklung: Sixt meldete im Q3 2026 das 21. Rekordquartal in Folge und hob die Jahresprognose an, nachdem bereits FY 2025 ein Rekordjahr war (Umsatz +9% auf 4,3 Mrd. EUR, Gewinn +20%). Die laufenden Insiderkäufe der Eigentümerfamilie (200.000 Vorzugsaktien im November 2026) sind ein positives Signal für das Vertrauen in die eigene Aktie. In Kombination mit den bereits vereinnahmten Dividenden von 94,83 EUR erscheint die Position fundamental gut unterstützt – ein Halten bzw. moderates Aufstocken erscheint angesichts der anhaltenden Wachstumsdynamik sinnvoll.
 
 ## Aktuelle Meldungen
-- 12.11.2026: Sixt meldet 21. Rekordquartal in Folge – Konzernumsatz im Sommerquartal (Q3 2026) steigt um 11,8% auf knapp 1,48 Mrd. EUR (währungsbereinigt +11,6%); Jahresprognose wird angehoben.
-- 24.11.2026: Erich Sixt Vermögensverwaltung GmbH (nahestehend Aufsichtsratschef Erich Sixt sowie den Co-Vorstandschefs Alexander und Konstantin Sixt) kauft laut Pflichtmitteilung 200.000 Sixt-Vorzugsaktien.
-- 08.–29.12.2026: Early-Bird-Aktionsangebot für Neujahrsbuchungen mit bis zu 20% Rabatt weltweit (Marketingkampagne, keine kursrelevante Meldung).
-- Nächster wichtiger Termin: Jahreszahlen 2026 werden für März 2027 erwartet.
+- Für den konkreten Berichtszeitraum (12.12.–19.12.2026) wurde keine spezifische Sixt-Pressemitteilung gefunden; die aktuellsten verfügbaren Meldungen stammen aus November 2026.
+- Q3 2026 (12.11.2026): Sixt meldet das 21. Rekordquartal in Folge – Umsatz im Sommerquartal wächst um 11,8%, Jahresprognose wird angehoben.
+- Directors'-Dealings-Meldung vom 24.11.2026: Die Erich Sixt Vermögensverwaltung GmbH (nahestehend Aufsichtsratschef Erich Sixt sowie den Co-Vorständen Alexander und Konstantin Sixt) kauft 200.000 Vorzugsaktien der Sixt SE.
+- Nächster bekannter Termin: Veröffentlichung der Jahreszahlen 2026 am 4. März 2027.
 
 ## Management
-- Sixt wird weiterhin von den Co-Vorstandsvorsitzenden Alexander Sixt (Konzernstrategie, HR, IT, PR/Kommunikation) und Konstantin Sixt (Marketing, Franchising) geführt, Erich Sixt bleibt Aufsichtsratsvorsitzender.
-- CFO Franz Weinberger äußerte sich 2026 in einem Interview (Oninvest) zu Wachstumstreibern und den Auswirkungen der Lage im Nahen Osten auf das Geschäft.
-- Der Aktienkauf der Familienholding (200.000 Vorzugsaktien, November 2026) wird als Vertrauenssignal des Großaktionärs gewertet.
+- Alexander Sixt und Konstantin Sixt fungieren als Co-Vorstandsvorsitzende; Erich Sixt ist Aufsichtsratsvorsitzender.
+- Insiderkauf der Familie Sixt im November 2026 (200.000 Vorzugsaktien über die Erich Sixt Vermögensverwaltung GmbH) unterstreicht das Vertrauen des Managements/der Eigentümerfamilie in die Aktie.
+- Kein aktuelles 2026er-Interview mit Alexander Sixt in den Suchergebnissen gefunden; zuletzt öffentlich zitiert in der Q1-2026-Pressemitteilung (Mai 2026) zur Umsatzentwicklung.
 
 ## Finanzielles
-- Q1 2026: Umsatz 929 Mio. EUR (+12,6% währungsbereinigt), Ergebnis vor Steuern +19,7 Mio. EUR nach Vorjahresverlust.
-- H1 2026: Umsatz erstmals über 2 Mrd. EUR (rd. 2,12 Mrd. EUR), +11,3% währungsbereinigt – 20. Rekordquartal in Folge.
-- Q3 2026: Konzernumsatz knapp 1,48 Mrd. EUR, +11,8% (währungsbereinigt +11,6%) – höchster Quartalsumsatz der Unternehmensgeschichte; Jahresprognose angehoben.
-- FY2025 (Basis): Umsatz +9% auf 4,3 Mrd. EUR (währungsbereinigt), Gewinn +rund 20%.
-- Guidance 2026: Umsatz ursprünglich 4,45–4,60 Mrd. EUR, nach Q3 auf rund 4,7 Mrd. EUR angehoben; EBT-Marge von rund 10% angestrebt.
+- FY 2025 (Veröffentlichung 04.03.2026): Währungsbereinigter Umsatz +rund 9% auf 4,3 Mrd. EUR, Gewinn +fast 20%. Prognose für 2026: Konzernumsatz 4,45–4,60 Mrd. EUR, EBT-Marge von rund 10%.
+- Q1 2026 (13.05.2026): Umsatz 928,9 Mio. EUR (währungsbereinigt +12,6%), Konzernergebnis 1,5 Mio. EUR (Vorjahresquartal: -12,6 Mio. EUR), Jahresprognose bestätigt.
+- H1 2026 (13.08.2026): 20. Rekordquartal in Folge, Halbjahresumsatz währungsbereinigt +11,3% auf über 2 Mrd. EUR.
+- Q3 2026 (12.11.2026): 21. Rekordquartal in Folge, Umsatzwachstum im Sommerquartal +11,8%, Jahresprognose angehoben (genaue neue Zielwerte in den Quellen nicht beziffert).
+- Durchschnittsflotte Q3 2026: rund 248.300 Fahrzeuge (Q3 2025: 223.000, +11,4%).
 
 ## Strategie & Ausblick
-- Fortgesetzte Flottenexpansion: Für 2026 wird eine Durchschnittsflotte von rund 248.300 Fahrzeugen erwartet, der Anteil höherwertiger Fahrzeuge soll auf 62% steigen.
-- Globales Treueprogramm „SIXT ONE" wurde nach dem US-Start nun auf alle Kernmärkte des Unternehmens ausgeweitet.
-- Management kritisiert politische Rahmenbedingungen (u. a. stark gesunkene Restwerte von E-Autos) als Belastung für die Flottenbilanz.
-- Für das Gesamtjahr 2026 erwartet Sixt einen weiteren Umsatzrekord sowie eine verbesserte EBT-Marge; Jahreszahlen 2026 werden für März 2027 angekündigt.
+- Fortgesetzte Investitionen in Technologie: mehr als 100 Mio. EUR allein 2026, mit weiterer Steigerung für 2027 angekündigt.
+- USA-Expansion: Neue Standorte am Dallas Love Field und am Flughafen Boise (Meldung vom 02.09.2026).
+- Partnerschaft mit Signature Aviation zur Expansion im europäischen Luftfahrtgeschäft (Meldung vom 15.04.2026).
+- Interne Restrukturierung: Gewinnabführungsvertrag mit der Tochtergesellschaft SXT Projects GmbH (Hauptversammlung am 17.06.2026 zugestimmt); laut Unternehmensangaben werden verschiedene Optionen für den Betriebsstart von SXT Projects GmbH geprüft, u.a. mögliche Umstrukturierungen innerhalb der Sixt-Gruppe.
+- Keine Hinweise auf eine Übernahme der Sixt SE durch Dritte oder ein Übernahmeangebot gefunden.
 
 ## Quellen
-- [Sixt steigert Gewinn und will weiter wachsen – Dividende steigt (Deutsche Börse)](https://live.deutsche-boerse.com/news/Sixt-steigert-Gewinn-und-will-weiter-wachsen---Dividende-steigt-b7c72e78-f3df-452b-a1ad-21e8aa093e5e)
-- [EQS-News: 21. Rekordquartal in Folge – SIXT steigert Umsatz im Sommerquartal um 11,8% und hebt Prognose an](https://live.deutsche-boerse.com/nachrichten/EQS-News-21-Rekordquartal-in-Folge-SIXT-steigert-Umsatz-im-wichtigen-Sommerquartal-um-118--und-hebt-die-Prognose-fuer-das-Gesamtjahr-an-02d2d77d-2fa9-41e0-811d-3acbb338ff70)
-- [EQS-News: SIXT mit starkem Jahresauftakt – Umsatz steigt auf 929 Mio. Euro (onvista)](https://www.onvista.de/news/2026/05-13-eqs-news-sixt-mit-starkem-jahresauftakt-umsatz-steigt-auf-929-mio-euro-ergebnis-uebertrifft-vorjahr-deutlich-0-37-26511420)
-- [20th consecutive record quarter: SIXT increases H1 revenue (about.sixt.com)](https://about.sixt.com/en/20th-consecutive-record-quarter-sixt-increases-h1-revenue-by-a-currency-adjusted-11-3-to-over-two-billion-euros-h1-2026-growth-in-all-three-regions-fleet-expanded-inside-the-demand/)
-- [Sixt achieves record year 2025 (about.sixt.com)](https://about.sixt.com/en/sixt-achieves-record-year-2025-currency-adjusted-revenue-increased-by-around-9-to-eur-4-3-billion-profit-rises-by-almost-20-2026-expected-to-see-another-record-in-revenue-with-further-impro/)
-- [Our brand character is fun, bold, premium – Sixt CFO Interview (Oninvest)](https://en.oninvest.com/article/our-brand-character-is-fun-bold-premium-says-sixt-cfo-in-interview-with-oninvest)
-- [Sixt Bewertung laut Oddo BHF aktuell attraktiv (Marketscreener)](https://de.marketscreener.com/boerse-nachrichten/sixt-bewertung-laut-oddo-bhf-aktuell-attraktiv-ce7f5bdfd181f026)
-- [Sixt angry: Poor residual values of electric cars spoil balance sheet (vision-mobility.de)](https://vision-mobility.de/en/news/sixt-angry-poor-residual-values-of-electric-cars-spoil-balance-sheet-seed-of-industrial-policy-inconsistency-320156.html)
-- [Sixt Early-Bird New Year Kampagne (sixt.de)](https://www.sixt.de/campaign/earlybird-newyear/)
+- [EQS News: 21. Rekordquartal in Folge – SIXT steigert Umsatz im wichtigen Sommerquartal um 11,8% und hebt die Prognose für das Gesamtjahr an](https://live.deutsche-boerse.com/nachrichten/EQS-News-21-Rekordquartal-in-Folge-SIXT-steigert-Umsatz-im-wichtigen-Sommerquartal-um-118--und-hebt-die-Prognose-fuer-das-Gesamtjahr-an-02d2d77d-2fa9-41e0-811d-3acbb338ff70)
+- [SIXT Pressemitteilung FY 2025](https://about.sixt.com/wp-content/uploads/2026/03/SIXT_Pressemitteilung-FY-2025.pdf)
+- [Sixt achieves record year 2025 – Finance (04.03.2026)](https://about.sixt.com/en/sixt-achieves-record-year-2025-currency-adjusted-revenue-increased-by-around-9-to-eur-4-3-billion-profit-rises-by-almost-20-2026-expected-to-see-another-record-in-revenue-with-further-impro/)
+- [EQS News: SIXT with a strong start to the year – Revenue rises to EUR 929 million](https://live.deutsche-boerse.com/nachrichten/EQS-News-SIXT-with-a-strong-start-to-the-year-Revenue-rises-to-EUR-929-million--earnings-significantly-exceed-prior-year-1ff55cd9-7487-4302-9bf5-241b43b4cecc)
+- [SIXT Pressemitteilung Q1 2026](https://about.sixt.com/wp-content/uploads/2026/05/SIXT_Pressemitteilung-Q1-2026.pdf)
+- [Finance 2026-08-13 (H1 2026)](https://about.sixt.com/en/?p=10058)
+- [Unternehmen 2026-09-02 (USA-Expansion)](https://about.sixt.com/?p=10115)
+- [EQS-DD Sixt SE – Directors' Dealings (24.11.2026)](https://www.boerse-online.de/dpa-afx/eqs-dd-sixt-se-deutsch-568435.html)
+- [Joint Report regarding the Profit and Loss Transfer Agreement SXT Projects GmbH](https://about.sixt.com/wp-content/uploads/2026/05/Joint-Report-regarding-the-Profit-and-Loss-Transfer-Agreement-SXT-Projects-GmbH.pdf)
+- [de.marketscreener.com – Sixt SE Termine](https://de.marketscreener.com/kurs/aktie/SIXT-SE-436599/termine/)
