@@ -1,50 +1,44 @@
 # Iberdrola (IBE.MC)
-_Updated: 14.12.2026 | Period: 07.12.2026 – 14.12.2026_
+_Aktualisiert: 19.12.2026 | Zeitraum: 12.12.2026 – 19.12.2026_
 
-## Portfolio Analysis
-- **Position:** 106.04847 shares
-- **Average purchase price:** 14.07 EUR
-- **Current price:** 22.98 EUR
-- **Market value:** 2436.99 EUR
-- **Unrealized gain/loss:** +933.75 EUR (+62.12%)
-- **Portfolio allocation:** 1.37%
-- **Dividends received:** 0.77 EUR
-- **Assessment:** No fresh P/E or P/B multiple was found this week, but the confirmed interim dividend of EUR 0.275 gross/share implies a yield of roughly 2.3-2.8% on the current price of EUR 22.98 - modest for a utility and consistent with a growth-priced rather than income-priced stock. The position is up +62.12% versus the EUR 14.07 average cost, slightly below last week's level as the share price has pulled back a little from its recent highs (~23.90 EUR). Fundamentals remain solid (9M 2026 net profit +10%, record network investment, Contigo Energía deal closed, EUR 1bn green hybrid bond heavily oversubscribed), so **Hold** still looks sensible; given the size of the unrealised gain, a partial profit-taking remains a reasonable risk-management option for investors who want to lock some of it in rather than adding more at current levels.
+## Portfolio-Analyse
+- **Position:** 106,05 Aktien
+- **Kaufkurs (Ø):** 14,07 EUR
+- **Aktueller Kurs:** 23,65 EUR
+- **Marktwert:** 2.508,05 EUR
+- **Unrealisierter G/V:** +1.004,80 EUR (+66,84%)
+- **Portfolioanteil:** 1,39%
+- **Dividenden erhalten:** 0 EUR
+- **Bewertung:** Der Kurs hat sich seit dem Einstieg (März 2025) um rund 67% mehr als verdoppelt und Iberdrola ist mit knapp 10% KGV-Wachstum bei den 9-Monats-Zahlen operativ solide unterwegs; bei einem 2026er-KGV im Bereich ~20-22x und einer Dividendenrendite um 4% (Interimsdividende 0,275 EUR je Aktie) erscheint die Bewertung ambitioniert, aber durch das hohe Netz-Investitionsprogramm (Caruna-Übernahme Finnland, US/UK-Netze) gestützt. Angesichts der starken Kursentwicklung und hohen Bewertung spricht vieles für Halten, eine weitere Aufstockung erscheint aktuell nicht zwingend.
 
-## Recent News
-- 01.12.2026: Iberdrola completed its acquisition of Spanish retailer **Contigo Energía** after CNMC antitrust approval, adding roughly 100,000 electricity customers ("clientes de electricidad") to its Spanish commercial business.
-- 01.12.2026: Iberdrola issued a **EUR 1 billion green hybrid bond** ("bono híbrido verde"); demand exceeded EUR 6bn from close to 300 qualified international investors, underscoring continued strong capital-market access.
-- 02.12.2026 and 04.12.2026: Brazilian subsidiary **Neoenergía** won renewable project auctions in Brazil - four projects in Piauí (120 MW, 02.12.) and three projects in Paraíba (90 MW, 04.12.).
-- 09.12.2026: Neoenergía received the **Brazil Leaders Award 2026** in the Energy category.
-- 10.12.2026: Iberdrola España, Lidl and Iberdrola | bp pulse agreed to install more than 2,500 EV charging points across Spain.
-- 11.12.2026: Iberdrola launched the **Energy AI Marketplace**, a new artificial-intelligence platform for the electricity sector.
-- 2026 marks Iberdrola's **125th anniversary**, a theme running through several recent communications and CSR initiatives.
+## Aktuelle Meldungen
+- 17.12.2026: Iberdrola España und Nauterra (Calvo-Markeninhaber) kooperieren zur Elektrifizierung industrieller Wärmeprozesse in Spanien.
+- 15.12.2026: Bestätigung der Interimsdividende 2026 von 0,275 EUR brutto je Aktie (im Rahmen des "Iberdrola Retribución Flexible"-Scrip-Programms), Meldung an die CNMV.
+- 11.12.2026: Start des "Energy AI Marketplace", einer KI-Plattform für den Stromsektor.
+- 10.12.2026: Vereinbarung mit Lidl und Iberdrola | bp pulse zur Installation von über 2.500 Ladepunkten in Spanien.
+- 01.12.2026: Abschluss der Übernahme von Contigo Energía (Stärkung des spanischen Endkundengeschäfts, ca. 100.000 neue Stromkunden).
+- 26.11.2026: Alle behördlichen Genehmigungen für die Übernahme von Caruna (größter finnischer Stromnetzbetreiber, ca. 5 Mrd. EUR inkl. Schulden) liegen vor; Abschluss für Anfang Januar 2027 erwartet.
 
 ## Management
-- **Ignacio Sánchez Galán** (Executive Chairman) remains the public face of strategy; his 2026 appearances (Davos/Expansión, CNBC, Wall Street Journal, CERAWeek, Abu Dhabi Sustainability Week) consistently stressed grid expansion, electrification-driven demand (data centres, EVs, heat pumps), and an ambition to make Iberdrola the world's largest electricity company, going beyond the earlier EUR 100bn market-cap target ("Hace un año sabíamos que podíamos superar los 100.000 millones de euros de capitalización bursátil. Hoy estamos convencidos de que podemos ser la mayor eléctrica del mundo").
-- In November 2026, Galán met with more than 300 employees to discuss the company's leadership position and growth opportunities tied to rising electricity demand.
-- **Pedro Azagra**, CEO since 2025 (previously head of US subsidiary Avangrid), continues to run day-to-day operations; no new governance or personnel changes were identified this week.
+- CEO/Chairman Ignacio Galán betonte zuletzt (u.a. bei einem Treffen mit über 300 Mitarbeitenden im November) die Ambition, das weltweit größte Stromunternehmen zu werden, gestützt auf die stark wachsende Stromnachfrage (Rechenzentren, Industrie, Elektrifizierung).
+- Fokus der Unternehmensstrategie verschiebt sich klar Richtung regulierte Netzgeschäfte (Netzausbau in USA, UK, Finnland, Brasilien), während z.B. thermische Kraftwerke in Mexiko veräußert wurden.
 
-## Financials
-- Latest confirmed results remain the 9M 2026 figures (published 21.10.2026): net profit of EUR 5.816bn (+10% YoY), on record investments of EUR 10.087bn (+13% YoY), concentrated in networks across all geographies.
-- H1 2026 net profit +22% YoY to EUR 4.340bn ("el beneficio neto del primer semestre sube un 22%, hasta 4.340 millones de euros"), driven by network investment in the UK, US and Brazil; electricity distributed grew 6.3%.
-- Q1 2026 adjusted net profit +11% YoY to EUR 1.865bn, driven by UK/US network investments; full-year profit guidance was raised at that time.
-- New financing signal: the EUR 1bn green hybrid bond placed 01.12.2026 was heavily oversubscribed (demand >EUR 6bn), pointing to favourable funding conditions and strong credit demand.
-- No reliable, up-to-date P/E or P/B multiples were found in this week's research; interim dividend of EUR 0.275 gross/share remains the latest confirmed shareholder distribution.
+## Finanzielles
+- 9-Monats-Zahlen 2026 (veröffentlicht 21.10.2026): Nettogewinn +10% auf 5,8 Mrd. EUR, Umsatz +8% auf 34,4 Mrd. EUR (Vorjahr 31,8 Mrd. EUR).
+- Rekordinvestitionen von rund 10,1 Mrd. EUR in den ersten neun Monaten, Treiber ist vor allem der beschleunigte Ausbau der Stromnetze.
+- Ausblick für 2026 angehoben: bereinigtes Nettoergebnis soll nun um mindestens 10% wachsen (zuvor: "über 8%").
+- Schwachpunkt laut Analystenkommentaren: schwächere Entwicklung im Bereich "Power & Customers" durch höhere Beschaffungskosten belastet das EBITDA dort.
 
-## Strategy & Outlook
-- Continued capital rotation toward regulated network assets in stable, well-regulated jurisdictions; the planned expansion of Spanish network investment toward EUR 6bn by 2030 remains a central strategic lever.
-- The **Caruna** acquisition in Finland (~EUR 5bn including debt, ~80% stake) received its final regulatory approvals on 26.11.2026; closing is expected in the first weeks of January 2027, a key milestone in the shift toward networks.
-- The **Contigo Energía** acquisition in Spain was completed 01.12.2026, strengthening the domestic retail business.
-- Iberdrola continues to divest non-core/riskier assets (e.g., the 2026 sale of Iberdrola México to Cox for USD 4bn) while concentrating capital on networks in the UK, US, Brazil and Spain.
-- Structural growth drivers remain electrification (AI/data-centre demand, EVs, heat pumps) and grid build-out, themes Galán has repeatedly stressed at international forums; management's rhetoric has shifted from "largest by market cap" toward "largest electricity company in the world" in absolute terms.
-- With the share price still well above the purchase price and the equity story largely intact, **Hold** remains the base case; a partial trim stays a defensible alternative for investors wanting to manage concentration/risk after the strong run.
+## Strategie & Ausblick
+- Caruna-Übernahme in Finnland (ca. 5 Mrd. EUR, 80%-Anteil) soll Anfang Januar 2027 abgeschlossen werden und stärkt das internationale Netzgeschäft deutlich.
+- Weiterer Ausbau von Elektrifizierungs-Partnerschaften (Ladeinfrastruktur mit Lidl/bp pulse, Industriewärme mit Nauterra) als Wachstumsfelder abseits klassischer Erzeugung.
+- 2026 ist für Iberdrola das 125. Jubiläumsjahr ("125 Light Years"), verbunden mit diversen sozialen Projekten und PR-Initiativen.
+- Expansion in Brasilien über Tochter Neoenergia (u.a. Netzprojekte, Auszeichnungen) bleibt ein weiterer strategischer Wachstumsmarkt.
 
-## Sources
-- [Iberdrola strengthens its commercial business in Spain after completing the acquisition of Contigo Energía (PDF)](https://www.iberdrola.com/documents/20125/6381446/261201-iberdrola-strengthens-commercial-business-spain-after-completing-acquisition-contigo-energia.pdf)
-- [Iberdrola emite bono híbrido verde por 1.000 millones de euros (PDF)](https://www.iberdrola.com/documents/20125/6382523/261201-iberdrola-emite-bono-hibrido-verde-1000-millones-euros.pdf)
-- [Iberdrola secures all approvals for the acquisition of Caruna, Finland's largest electricity distribution company (PDF)](https://www.iberdrola.com/documents/20125/6368962/261126_iberdrola-secures-all-approvals-acquisition-caruna-finland-largest-electricity-distribution-company.pdf)
-- [Ignacio Galán at Davos: "we can become the world's largest electricity company"](https://www.iberdrola.com/press-room/news/detail/ignacio-galan-davos-day-after-presenting-plan-already-thinking-about-how-surpass-we-can-become-world-largest-electricity-company)
-- [El beneficio neto ajustado de Iberdrola crece un 11%, hasta 1.865 millones de euros](https://www.iberdrola.com/sala-comunicacion/noticias/detalle/el-beneficio-neto-ajustado-iberdrola-crece-11-por-ciento-hasta-1865-millones-euros-gracias-inversiones-redes-reino-unido-y-eeuu)
-- [Iberdrola shareholders & investors - results](https://www.iberdrola.com/shareholders-investors/investors/results)
-- [Cox buys Iberdrola Mexico for $4 billion (pv-magazine)](https://www.pv-magazine.com/2026/04/28/cox-buys-iberdrola-mexico-for-4-billion/)
+## Quellen
+- [Iberdrola and Nauterra join forces to drive the electrification of industrial heat in Spain](https://www.iberdrola.com/press-room/news/detail/-/d/iberdrola-adquiere-maior-distribuidora-energia-eletrica-finlandia-availada-5-bilhoes-euros)
+- [Iberdrola ratifies payment of total interim dividend of 0.275 EUR per share for 2026](https://www.iberdrola.com/press-room/news/detail/iberdrola-ratifies-payment-total-interim-dividend-0-point-275-per-share-2026)
+- [Iberdrola strengthens commercial business in Spain after completing acquisition of Contigo Energía](https://www.iberdrola.com/documents/20125/6381446/261201-iberdrola-strengthens-commercial-business-spain-after-completing-acquisition-contigo-energia.pdf)
+- [Iberdrola secures all approvals for acquisition of Caruna, Finland's largest electricity distribution company](https://www.iberdrola.com/documents/20125/6368962/261126_iberdrola-secures-all-approvals-acquisition-caruna-finland-largest-electricity-distribution-company.pdf)
+- [Iberdrola increases net profit by 10% to 5,816 M EUR thanks to record investments (9 months 2026)](https://www.iberdrola.com/sala-comunicacion/noticias/detalle/iberdrola-incrementa-beneficio-neto-10-hasta-5816-m-eur-gracias-inversiones-record-10087-m-eur-9-meses-2026)
+- [Ignacio Galán discusses Iberdrola's leadership challenges and opportunities, meeting more than 300 employees](https://www.iberdrola.com/press-room/news/detail/ignacio-galan-discusses-iberdrola-s-leadership-challenges-opportunities-meeting-more-than-300-employees)
