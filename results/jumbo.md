@@ -1,50 +1,55 @@
 # Jumbo S.A. (BELA.AT)
-_Updated: 14.12.2026 | Period: 07.12.2026 – 14.12.2026_
+_Updated: 19.12.2026 | Period: 12.12.2026 – 19.12.2026_
 
 ## Portfolio Analysis
 - **Position:** 50 shares
 - **Average purchase price:** 23.74 EUR
-- **Current price:** 27.43 EUR
-- **Market value:** 1371.50 EUR
-- **Unrealized gain/loss:** +176.63 EUR (+14.78%)
-- **Portfolio allocation:** 0.77%
-- **Dividends received:** 25.87 EUR
-- **Assessment:** No current P/E or P/B multiple was found in this week's research, but the underlying business shows a net-cash balance sheet (€546.14m cash, no debt as of H1 2026), a 53.5% gross margin, and full-year 2026 guidance of ~5% sales growth with €310–320m net profit, following a record €320m profit in FY2025. Combined with the position's +14.78% unrealized gain and steady dividend income, the fundamentals support a **hold** stance, with an add only on weakness given the stock's strong run-up from the average purchase price.
+- **Current price:** 27.50 EUR
+- **Market value:** 1,375.00 EUR
+- **Unrealized gain/loss:** +180.13 EUR (+15.08%)
+- **Portfolio allocation:** 0.76%
+- **Dividends received:** 0 EUR
+- **Assessment:** No P/E figure was found in this round of research, but the underlying business momentum is strong: nine-month sales were up 10.7% y/y to EUR 601M and nine-month EBIT rose to EUR 181M (from EUR 164.12M), with full-year 2026 guidance pointing to EUR 310–320M net profit and sales growth now expected near 7% (vs. an original 5% budget). The company has also announced a proposed regular dividend of EUR 0.70/share plus a special dividend of EUR 0.22/share for FY2026, on top of an extraordinary EUR 0.50/share distribution already paid in Q1 2026, signalling a shareholder-friendly policy, though this position (opened 17.04.2026) has not yet received any payout. Given the +15.08% unrealized gain, raised guidance, and double-digit top-line growth, Hold (or selectively Add on weakness) looks more sensible than Reduce at current levels.
 
 ## Recent News
-- Cyprus Mail (05.12.2026): Jumbo reported higher Cyprus sales and welcomed an EU online retail charge; with December (the group's most important trading month) underway, management expects full-year sales growth to approach ~7%.
-- Cyprus Mail (04.12.2026): Investment firm Silchester notified Jumbo that it held 6,726,659 voting rights (5.01% of total voting rights) as of 01.12.2026 — a disclosure under major-holding transparency rules, not an operational development.
-- The group's store network is reported at around 90 stores across Greece, Cyprus, Bulgaria and Romania (incl. ~6 in Cyprus), plus online presence in all four markets; figures vary slightly between sources (89 vs. 90 stores), likely reflecting recent openings.
-- Reuters brief (dated 10.12, year unconfirmed in source snippet): five-month sales up ~8%, driven by Greece, with group guidance of 5–7% sales growth for the year.
+- Full-year 2026 sales growth guidance raised to approach ~7% (from an original 5% budget), with management saying December trading could push net profit above the upper end of the EUR 310–320M range (Cyprus Mail, 05.12.2026).
+- November 2026 group sales rose ~24% y/y, with Bulgaria sales up 84% y/y (Reuters via Stockopedia).
+- Nine-month 2026 results: sales EUR 601M (+10.7% y/y), EBIT EUR 181M (+10% y/y, up from EUR 164.12M) (Reuters via Stockopedia, 13.12.2026).
+- Cyprus operations: first-11-months 2026 Cyprus sales up ~9%, broadly in line with Greece; the group now operates ~90 stores across Greece, Cyprus, Bulgaria and Romania (6 in Cyprus) (Cyprus Mail).
+- Since 1 November 2026, a EUR 2 handling fee applies to direct-to-consumer online sales shipped from non-EU countries into the EU, a regulatory change Jumbo said it welcomed (Cyprus Mail, 05.12.2026).
+- A filing noted an investment firm raised its indirect voting rights in Jumbo above the 5% disclosure threshold (Cyprus Mail, 04.12.2026); the identity of the investor was not confirmed in the search results.
+- First Jumbo store in Canada (Toronto) expected to open in early 2027, pending no complications, per a Greek regulatory filing.
 
 ## Management
-- Research could not confirm a CEO named "Panagiotis Theodoridis" at Jumbo S.A. Current listings (Simply Wall St) name **Konstantina Demiri** as Managing Director, CEO & Executive Director of Jumbo S.A.
-- A "Panagiotis Xiros" appears in company records as Head of the Accounting Department — not a CEO-level role.
-- No December 2026 management interview or statement specifically attributed to the name given could be located; treat the name in the brief as unverified/possibly outdated.
+- No confirmed, dated 2026 CEO interview specific to Jumbo S.A. (Greece) was found. Search results on "Jumbo CEO interview 2026" returned mostly coverage of the unrelated Dutch/Belgian supermarket chain "Jumbo" (new CEO Jesper Højer, ex-Lidl, as of 01.01.2026) — this is a different company and should not be confused with the Athens-listed Jumbo S.A. (toy/household retailer).
+- One secondary source (Simply Wall St) listed a "Konstantina Demiri" as CEO of Jumbo S.A.; this could not be cross-verified in this research round and should be treated as unconfirmed.
+- No current information found on other management changes at the Greek Jumbo S.A. in this period.
 
 ## Financials
-- **FY2025:** Revenue ~€1.23 billion; net profit €320 million (record); dividend of €0.70 per share proposed/paid.
-- **H1 2026 (reported 24.09.2026):** Sales roughly €519–590m depending on source (figures inconsistent across providers), net profit up ~3% y/y; gross margin 53.53% (down ~33 bps y/y, mainly due to Romania VAT increase and currency weakness); cash and cash equivalents of €546.14m as of 30.06.2026, with no debt.
-- **FY2026 guidance (maintained):** ~5% sales growth; net profit of €310–320 million.
-- Trading updates through the year: Q1 2026 group sales +7.3% y/y; five-month sales +8% y/y (Greece-led); November 2026 sales reportedly up ~7% y/y.
-- At the 04.02.2026 shareholder meeting, management outlined the 2026 outlook and proposed an extraordinary cash distribution of €0.50/share, as part of a plan to return ~€161 million to shareholders during 2026.
+- H1 2026 (reported ~late September 2026): sales up 4% y/y to EUR 590M; net profit up 3% y/y to EUR 121M; gross margin slipped ~33bps to 53.5% due to pressure in the Romanian market.
+- Nine-month 2026: sales EUR 601M (+10.7% y/y); EBIT EUR 181M (+10% y/y).
+- Full-year 2026 guidance: net profit guidance of EUR 310–320M maintained/reiterated, with sales growth guidance raised toward ~7% from an original ~5% budget.
+- Shareholder distributions: FY2025 regular dividend proposal of EUR 0.70 gross/share (~EUR 94.06M total); for FY2026 a special dividend of EUR 0.22/share has been proposed in addition to the regular dividend, and an extraordinary cash distribution of EUR 0.50 gross/share (~EUR 63.5M) was already paid in Q1 2026. Total FY2026 distributions are reported as up roughly 20% versus FY2025 (~EUR 157.6M).
+- Next scheduled earnings date is unclear from the sources: one tracker lists 20 November 2026 (already past), another lists 28 April 2027 — this discrepancy could not be resolved in this research round.
 
 ## Strategy & Outlook
-- Geographic focus remains Greece, Cyprus, Bulgaria and Romania, supplemented by online sales in all four markets.
-- The group acquired three additional Greek stores in 2025 and continues to expand its store footprint (new Cyprus store announced after H1 2026 profit of €120.6m in that market).
-- A new growth avenue: plans to launch an online store in **Turkey** by the end of 2026, Jumbo's first move into that market.
-- Management has reiterated FY2026 guidance (≈5% sales growth, €310–320m net profit) multiple times through the year despite some regional headwinds (Romania VAT increase, currency weakness), and December trading commentary points to full-year sales growth trending toward the upper end (~7%).
-- Balance sheet remains debt-free with a large net-cash position, supporting continued shareholder distributions (ordinary + extraordinary dividends) alongside selective store and e-commerce expansion.
+- Management raised its full-year sales growth outlook to ~7% (from an original ~5% budget), citing strength in Greece, Cyprus and Bulgaria.
+- Continued international store network expansion: ~90 stores currently across Greece, Cyprus, Bulgaria and Romania; a first Canadian (Toronto) store is targeted for early 2027.
+- Infrastructure investment: the company has pre-agreed to acquire a ~60,000 sqm "Giga" distribution center in Romania to strengthen supply-chain capacity there, flagged as a key strategic priority in its April 2026 earnings release.
+- Opportunistic real estate: the company continues to buy out leased stores where commercially and financially sensible (three such acquisitions completed in Greece in 2025).
+- A share purchase agreement with Eurobank regarding its subsidiary "Herald 2" was referenced in a headline, but deal terms/date could not be confirmed in this research round and would need a dedicated follow-up search.
+- EU regulatory change (EUR 2 handling fee on non-EU direct-to-consumer online shipments, effective 1 Nov 2026) was described by the company as a positive/welcome development for its competitive position versus non-EU online retailers.
 
 ## Sources
-- [Jumbo reports higher Cyprus sales, welcomes EU online retail charge — Cyprus Mail, 05.12.2026](https://cyprus-mail.com/2026/12/05/jumbo-reports-higher-cyprus-sales-welcomes-eu-online-retail-charge)
-- [Jumbo disclosure comes amid strong Cyprus sales growth (Silchester 5.01% voting rights) — Cyprus Mail, 04.12.2026](https://cyprus-mail.com/2026/12/04/investment-firm-raises-indirect-voting-rights-in-jumbo-above-5-per-cent)
-- [Jumbo lines up new Cyprus store as profit reaches €120.6m — Cyprus Mail, 25.09.2026](https://cyprus-mail.com/2026/09/25/jumbo-lines-up-new-cyprus-store-as-profit-reaches-e120-6m)
-- [Jumbo maintains 2026 outlook as sales recover from conflict — Cyprus Mail, 16.07.2026](https://cyprus-mail.com/2026/07/16/jumbo-to-return-e161-million-to-shareholders-throughout-2026)
-- [Jumbo outlines 2026 outlook ahead of shareholder meeting — Cyprus Mail, 04.02.2026](https://cyprus-mail.com/2026/02/04/jumbo-outlines-2026-outlook-ahead-of-shareholder-meeting)
-- [Jumbo Group outlines strategy and proposes extraordinary €0.50/share cash distribution for 2026 — Kiprinform](https://www.kiprinform.com/en/cyprus_news/jumbo-group-outlines-strategy-and-proposes-extraordinary-e0-50-per-share-cash-distribution-for-2026)
-- [Jumbo (BELA) H1 2026 earnings summary — Quartr](https://quartr.com/events/jumbo-s-a-bela-h1-2026_F90ztWqk)
-- [Jumbo: EUR 320 million profit in 2025, dividend EUR 0.7 — Euro2day](https://www.euro2day.gr/en/article/2348218/jumbo-eur-320-million-profit-in-2025-dividend-eur)
-- [Jumbo Cyprus sales rise 8% as retailer reports solid year of growth — Cyprus Mail, 09.01.2026](https://cyprus-mail.com/2026/01/09/jumbo-cyprus-sales-rise-8-per-cent-as-retailer-reports-solid-year-of-growth)
-- [Grupul grec Jumbo, achiziție majoră în București, deși vânzările au scăzut ușor în primul trimestru — Economedia.ro](https://economedia.ro/grupul-grec-jumbo-achizitie-majora-in-bucuresti-desi-vanzarile-au-scazut-usor-in-primul-trimestru.html)
-- [Jumbo Management — Simply Wall St](https://simplywall.st/stocks/gr/retail/ath-bela/jumbo-shares/management)
+- [Jumbo reports higher Cyprus sales, welcomes EU online retail charge – Cyprus Mail (05.12.2026)](https://cyprus-mail.com/2026/12/05/jumbo-reports-higher-cyprus-sales-welcomes-eu-online-retail-charge)
+- [Brief: Jumbo says 5-month sales up 8 pct thanks to Greece – Stockopedia](https://www.stockopedia.com/share-prices/jumbo-sa-ATH:BELA/news/brief-jumbo-says-5-month-sales-up-8-pct-thanks-to-greece-019e6b84-06a9-7351-8157-c5d0cfed82cf/)
+- [Brokerage firm upgrades Jumbo outlook on stronger growth prospects – Cyprus Mail (14.12.2026)](https://cyprus-mail.com/2026/12/14/jumbo-forecasts-improve-as-cyprus-and-other-markets-perform-strongly)
+- [Jumbo disclosure comes amid strong Cyprus sales growth – Cyprus Mail (04.12.2026)](https://cyprus-mail.com/2026/12/04/investment-firm-raises-indirect-voting-rights-in-jumbo-above-5-per-cent)
+- [Brief: Greek retailer Jumbo sales rise by 24% in November – Stockopedia](https://www.stockopedia.com/share-prices/jumbo-sa-ATH:BELA/news/brief-greek-retailer-jumbo-sales-rise-by-24-in-november-019e6d13-c3a9-700d-95f2-8dbb5a7c0b40/)
+- [Brief: Greek retailer Jumbo 9-month EBIT up 10% – Stockopedia](https://www.stockopedia.com/share-prices/jumbo-sa-ATH:BELA/news/brief-greek-retailer-jumbo-9-month-ebit-up-10-019e6d14-f46c-77a2-b427-d9034325bb3f/)
+- [Jumbo lines up new Cyprus store as profit reaches €120.6m – Cyprus Mail (25.09.2026)](https://cyprus-mail.com/2026/09/25/jumbo-lines-up-new-cyprus-store-as-profit-reaches-e120-6m)
+- [Brief: Jumbo to propose special dividend 0.22 euros a share – Stockopedia](https://www.stockopedia.com/share-prices/jumbo-sa-ATH:BELA/news/brief-jumbo-to-propose-special-dividend-0-22-euros-a-share-019e6be3-5db0-7c70-896f-3fbcd7c86b3d/)
+- [Jumbo: EUR 320 million profit in 2025, dividend EUR 0.7 – Euro2day](https://www.euro2day.gr/en/article/2348218/jumbo-eur-320-million-profit-in-2025-dividend-eur)
+- [Jumbo (BELA) H1 2026 earnings summary – Quartr](https://quartr.com/events/jumbo-s-a-bela-h1-2026_F90ztWqk)
+- [ATHEX filing 495_2518_2026 (English) – Romania distribution center / strategic priorities](https://www.athexgroup.gr/sites/default/files/hermes_3/2026-04/en/351ff569-4028-4567-9ff5-694028e5670a/495_2518_2026_English_2.pdf)
+- [Simply Wall St – Jumbo management page (CEO name unverified)](https://simplywall.st/stocks/us/retail/otc-jums.y/jumbo/management)
