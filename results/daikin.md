@@ -1,48 +1,52 @@
 # Daikin Industries (6367.T)
-_Aktualisiert: 17.12.2026 | Zeitraum: 10.12.2026 – 17.12.2026_
+_Aktualisiert: 20.12.2026 | Zeitraum: 13.12.2026 – 20.12.2026_
 
 ## Portfolio-Analyse
-- **Position:** 16 Aktien
-- **Kaufkurs (Ø):** 141,52 EUR
-- **Aktueller Kurs:** 134,00 EUR
-- **Marktwert:** 2.144,00 EUR
-- **Unrealisierter G/V:** -135,76 EUR (-5,96%)
-- **Portfolioanteil:** 1,22%
-- **Dividenden erhalten:** 43,40 EUR
-- **Bewertung:** Der Kurs ist gegenüber der Vorwoche weiter gefallen und der unrealisierte Verlust hat sich auf -5,96% ausgeweitet, ohne dass die Recherche einen unternehmensspezifischen Auslöser dafür liefert; ein verlässlicher aktueller KGV- oder Dividendenrenditewert aus Primärquellen konnte erneut nicht bestätigt werden. Die operativen Fundamentaldaten bleiben jedoch solide: Rekordumsatz und -gewinn im Geschäftsjahr 2025/26, ein starkes erstes Quartal 2026/27 (+17,5% Umsatz YoY) und eine angehobene Dividendenprognose für das laufende Geschäftsjahr. Angesichts der fortlaufenden "Fusion 30"-Strategie, des Ausbaus im AI-Data-Center-Cooling-Segment und fehlender fundamentaler Warnsignale erscheint Halten weiterhin die naheliegende Option; die zunehmende Kursschwäche ohne erkennbaren fundamentalen Grund sollte aber weiter beobachtet werden, bevor über eine Aufstockung nachgedacht wird.
+- **Position:** 16 shares
+- **Kaufkurs (Ø):** 141.52 EUR
+- **Aktueller Kurs:** 134.27 EUR
+- **Marktwert:** 2,148.32 EUR
+- **Unrealisierter G/V:** -131.44 EUR (-5.77%)
+- **Portfolioanteil:** 1.19%
+- **Dividenden erhalten:** 43.40 EUR
+- **Bewertung:** Der Kurs hat sich gegenüber der Vorwoche leicht erholt (134.27 EUR vs. 134.00 EUR), der unrealisierte Verlust bleibt jedoch mit -5.77% nahezu unverändert signifikant; ein verlässlicher aktueller KGV- oder Dividendenrenditewert aus Primärquellen ließ sich auch diese Woche nicht bestätigen. Die operative Substanz bleibt intakt: Rekordumsatz und -gewinn im Geschäftsjahr 2025/26, starkes Q1 2026/27 (+17.5% Umsatz YoY) und eine Reihe kleinerer, strategisch sinnvoller Zukäufe (u.a. HMS-Networks-Partnerschaft, Ganter in Deutschland, Direct-to-Chip-Cooling-Übernahme) stützen die "Fusion 30"-Strategie und das Wachstum im AI-Data-Center-Cooling-Segment. Ohne neue fundamentale Warnsignale erscheint Halten weiterhin angemessen; die anhaltende Kursschwäche relativ zum Einstandskurs rechtfertigt aus heutiger Sicht noch keine Aufstockung, sollte aber beobachtet werden.
 
 ## Aktuelle Meldungen
-- No Daikin-specific press release dated within the 10-17 December 2026 window was found in this week's searches; the most recently confirmed corporate news remains the FY2025 (year ended March 2026) results, the Integrated/Sustainability Report 2026 releases (30 September 2026), and Daikin's participation in the COP31 Japan Pavilion.
-- Daikin was named to Clarivate's Top 100 Global Innovator list for 2026 and recognized in LexisNexis' global patent portfolio ranking for 2026 (undated corporate news items still surfacing in searches).
-- An unconfirmed, low-quality report (Kessan Insights, 8 March 2026) alleging a USD 3.2 billion acquisition of an unnamed US HVAC manufacturer remains unverified and should not be relied upon without an official Daikin confirmation.
-- No new developments were found this week regarding the pending acquisitions of Anh Nguyen (Vietnam) or Saltire Facilities Management (Scotland).
-- Daikin Malaysia described its local growth strategy (ceiling cassette units, smart-building demand), and a Thai joint venture with NEXTY Electronics to develop air-conditioning embedded software was confirmed earlier in 2026; no update on either this week.
+- Neu: Daikin kooperiert laut Cooling Post (16.12.2026) mit dem schwedischen Industrietechnik-Unternehmen HMS Networks, um die Anbindung seiner HVAC-Systeme an Gebäudeautomationsplattformen zu vereinfachen.
+- Kein originäres Daikin-Pressestatement mit Datum innerhalb des Zeitraums 13.-20.12.2026 gefunden; die zuletzt bestätigten Unternehmensmeldungen bleiben die FY2025-Ergebnisse (Geschäftsjahr bis März 2026), die Integrated-/Sustainability-Report-2026-Veröffentlichungen (30.09.2026) sowie die Teilnahme am COP31 Japan Pavilion.
+- Daikin wurde in Clarivates Top-100-Global-Innovator-Liste 2026 aufgenommen und im globalen Patentportfolio-Ranking von LexisNexis für 2026 gewürdigt (weiterhin undatierte, wiederkehrende Meldungen in den Suchergebnissen).
+- Ein unbestätigter, qualitativ fragwürdiger Bericht (Kessan Insights, 08.03.2026) über eine angebliche Übernahme eines nicht genannten US-HVAC-Herstellers für 3.2 Mrd. USD bleibt weiterhin unverifiziert und sollte ohne offizielle Daikin-Bestätigung nicht als verlässlich gelten.
+- Keine neuen Entwicklungen zu den laufenden Übernahmen von Anh Nguyen (Vietnam) oder Saltire Facilities Management (Schottland) in dieser Woche gefunden.
 
 ## Management
-- Masanori Togawa continues to serve as Representative Director, Chairman of the Board and CEO, per the most recently confirmed disclosure (a May 2026 shareholder filing); Naofumi Takenaka is listed as President and COO.
-- Daikin Applied (US) continues to be led by Yu Nishiwaki as President and CEO, with James Moe and Hirokazu Hirao as Chief Operating Officers (effective 1 July 2026).
-- No 2026 interview with CEO Togawa himself was found this week; a Climate Week NYC interview featured Katsuyuki Sawai, Senior Executive Officer in charge of Sustainability Promotion, discussing Daikin's decarbonization vision (exact date not confirmed).
-- No new statements or developments regarding Elliott Investment Management's activist stake were confirmed this week.
+- Masanori Togawa bleibt laut letzter bestätigter Offenlegung (Aktionärsmitteilung Mai 2026) Representative Director, Chairman of the Board und CEO; Naofumi Takenaka fungiert als President und COO.
+- Daikin Applied (US) wird weiterhin von Yu Nishiwaki als President und CEO geführt, mit James Moe und Hirokazu Hirao als Chief Operating Officers (seit 1. Juli 2026).
+- Kein neues 2026-Interview mit CEO Togawa gefunden; weiterhin das Climate-Week-NYC-Interview mit Katsuyuki Sawai, Senior Executive Officer für Sustainability Promotion, als jüngste verfügbare Management-Stimme zur Dekarbonisierungsstrategie.
+- Keine neuen Aussagen oder Entwicklungen zur Aktivistenbeteiligung von Elliott Investment Management in dieser Woche bestätigt.
 
 ## Finanzielles
-- Q1 FY2027 (April-June 2026, confirmed via Quartr/Seeking Alpha): record first-quarter net sales of approximately JPY 1,426.8 billion (+17.5% YoY); operating profit of approximately JPY 130.6 billion (+7.6% YoY), aided by yen depreciation and US tariff refunds; profit attributable to owners fell roughly 2% to JPY 80.1 billion; operating margin slipped to 9.2% from 10.0%.
-- FY2025 (fiscal year ended March 2026, confirmed reference figures): consolidated net sales of JPY 5,015,036 million (+5.5% YoY); operating profit of JPY 414,991 million (+3.3% YoY); profit attributable to owners of JPY 275,229 million (+4.0% YoY) - record sales and operating profit.
-- FY2026 outlook (company guidance cited in secondary sources): net sales forecast of approximately JPY 5,150,000 million (+2.7% YoY) and operating profit forecast of approximately JPY 436,000 million (+5.1% YoY).
-- Medium-term plan "Fusion 30" targets a 10% operating margin and 12% ROE by FY2028.
-- No reliable, primary-source current P/E ratio or dividend yield figure is available for this period.
+- Q1 FY2027 (April-Juni 2026, bestätigt via Quartr/Seeking Alpha): Rekord-Nettoumsatz von ca. JPY 1,426.8 Mrd. (+17.5% YoY); operativer Gewinn von ca. JPY 130.6 Mrd. (+7.6% YoY), begünstigt durch Yen-Abwertung und US-Zollrückerstattungen; den Aktionären zurechenbarer Gewinn sank um rund 2% auf JPY 80.1 Mrd.; operative Marge sank auf 9.2% von 10.0%.
+- FY2025 (Geschäftsjahr bis März 2026, bestätigte Referenzzahlen): konsolidierter Nettoumsatz von JPY 5,015,036 Mio. (+5.5% YoY); operativer Gewinn von JPY 414,991 Mio. (+3.3% YoY); den Aktionären zurechenbarer Gewinn von JPY 275,229 Mio. (+4.0% YoY) - Rekordumsatz und -gewinn.
+- FY2026-Prognose (Unternehmensangaben aus Sekundärquellen): Nettoumsatzprognose von ca. JPY 5,150,000 Mio. (+2.7% YoY) und operative Gewinnprognose von ca. JPY 436,000 Mio. (+5.1% YoY).
+- Mittelfristplan "Fusion 30" strebt eine operative Marge von 10% und ROE von 12% bis FY2028 an.
+- Weiterhin kein verlässlicher, primärquellenbasierter aktueller KGV- oder Dividendenrenditewert für diesen Zeitraum verfügbar.
 
 ## Strategie & Ausblick
-- Daikin continues to pursue its long-term "Fusion 30" strategic management plan, targeting a 10% operating margin and 12% ROE by FY2028.
-- AI data-center cooling remains a key growth area alongside core HVAC: the DDC Solutions acquisition (San Diego, AI data-center cooling, agreement signed in 2025) continues to strengthen this segment via Daikin Applied Americas.
-- Reports (date unconfirmed) suggest Daikin is weighing further M&A, backed by a reported war chest of roughly JPY 600 billion (approx. USD 5.2 billion), with a focus on European heat-pump distribution/service firms and refrigerated-display-case manufacturers.
-- Regional and service-network expansion continues via previously reported initiatives, including a EUR 300 million investment in a residential heat-pump production site in Poland (recognized with an fDi Intelligence award, March 2026), the Anh Nguyen acquisition in Vietnam, the Saltire acquisition in Scotland, and growth initiatives in Malaysia and Thailand.
-- Elliott Investment Management's activist stake remains a potential catalyst for capital-allocation changes that could support the valuation.
+- Daikin verfolgt weiterhin den langfristigen "Fusion 30"-Strategieplan mit Zielen von 10% operativer Marge und 12% ROE bis FY2028.
+- AI-Data-Center-Cooling bleibt neben dem Kerngeschäft HVAC ein zentrales Wachstumsfeld: Laut Cooling Post hat Daikin zusätzlich ein Unternehmen für Direct-to-Chip-Cooling übernommen, was das Segment neben der bereits bekannten DDC-Solutions-Übernahme (San Diego) weiter stärkt.
+- Neue, bislang nicht gemeldete Zukäufe aus dieser Woche: die Übernahme von Ganter (Deutschland) zum Ausbau der Wärmepumpen-Servicenetzwerke im Rahmen von "Fusion 30" sowie eine (Höhe nicht offengelegte) Investition in das ESG-Unternehmen Asuene.
+- Berichte (Datum unbestätigt) deuten darauf hin, dass Daikin weitere M&A-Aktivitäten prüft, gestützt auf einen gemeldeten Kriegskassenbestand von rund JPY 600 Mrd. (ca. USD 5.2 Mrd.), mit Fokus auf europäische Wärmepumpen-Vertriebs-/Servicefirmen und Hersteller von Kühlvitrinen.
+- Regionale Expansion und Ausbau des Servicenetzwerks setzen sich über bereits bekannte Initiativen fort, u.a. die EUR 300 Mio. Investition in ein Wärmepumpen-Produktionswerk in Polen, die Anh-Nguyen-Übernahme in Vietnam, die Saltire-Übernahme in Schottland sowie Wachstumsinitiativen in Malaysia und Thailand.
+- Elliotts Aktivistenbeteiligung bleibt ein potenzieller Katalysator für Änderungen in der Kapitalallokation, die die Bewertung stützen könnten.
 
 ## Quellen
+- [Daikin partners with HMS Networks (Cooling Post)](https://www.coolingpost.com/world-news/daikin-sales-up-10-2/)
+- [Daikin acquires direct-to-chip cooling company (Cooling Post)](https://www.coolingpost.com/world-news/daikin-acquires-direct-to-chip-cooling-company/)
+- [Daikin buys Ganter to grow German heat pump services (Dealroom)](https://dealroom.co/news/172747-daikin-buys-ganter-to-grow-german-heat-pump-services/)
+- [Daikin invests in ESG company Asuene (Cooling Post)](https://www.coolingpost.com/world-news/daikin-invests-in-esg-company-asuene/)
 - [Daikin releases Integrated Report 2026 and Sustainability Report 2026 (Daikin Europe)](https://www.daikin.eu/en_us/press-releases/daikin-releases-integrated-report-2026-and-sustainability-report-2026.html)
 - [Daikin to exhibit at the COP31 Japan Pavilion (Daikin Europe)](https://www.daikin.eu/en_us/press-releases/daikin-to-exhibit-at-the-cop31-japan-pavilion.html)
 - [Daikin confirms steady performance in EMEA (Daikin Europe)](https://www.daikin.eu/en_us/press-releases/daikin-confirms-steady-performance-in-emea.html)
-- [Daikin outlines US growth strategy at J.P. Morgan Industrials Conference (North America Daikin)](https://www.northamerica-daikin.com/news/daikin-outlines-us-growth-strategy-at-jp-morgan-industrials-conference)
 - [Daikin Industries (6367) Q1 2027 earnings summary (Quartr)](https://quartr.com/events/daikin-industries-ltd-6367-q1-2027_ojd1zf6h)
 - [Daikin Industries,Ltd. (DKILF) Q1 2026 Earnings Call Transcript (Seeking Alpha)](https://seekingalpha.com/article/4810242-daikin-industries-ltd-dkilf-q1-2026-earnings-call-transcript)
 - [Daikin Industries,Ltd. (TYO:6367) Financials (StockAnalysis)](https://stockanalysis.com/quote/tyo/6367/financials/)
