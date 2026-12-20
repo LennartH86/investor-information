@@ -1,44 +1,44 @@
 # SpaceX
-_Aktualisiert: 15.12.2026 | Zeitraum: 08.12.2026 – 15.12.2026_
+_Aktualisiert: 20.12.2026 | Zeitraum: 13.12.2026 – 20.12.2026_
 
 ## Portfolio-Analyse
-- **Position:** 8 Aktien
-- **Kaufkurs (Ø):** 126,17 EUR
-- **Aktueller Kurs:** 136,36 EUR
-- **Marktwert:** 1.090,88 EUR
-- **Unrealisierter G/V:** +81,54 EUR (+8,08%)
-- **Portfolioanteil:** 0,62%
+- **Position:** 8 shares
+- **Kaufkurs (Ø):** 126.17 EUR
+- **Aktueller Kurs:** 145.17 EUR
+- **Marktwert:** 1,161.36 EUR
+- **Unrealisierter G/V:** +152.02 EUR (+15.06%)
+- **Portfolioanteil:** 0.64%
 - **Dividenden erhalten:** 0 EUR
-- **Bewertung:** The position is up +8,08% versus the average purchase price, helped by the resolution of the Tesla-combination speculation (discontinued Dec 7, 2026) and continued strong revenue growth tied to Starlink and AI infrastructure. Given the still-small 0,62% portfolio weight, elevated capex/debt levels, and wide-ranging valuation estimates since the June 2026 IPO, Halten (hold) looks sensible for now; SpaceX pays no dividend.
+- **Bewertung:** The secondary-market/valuation-tracked price climbed further this week (from ~136 EUR to 145.17 EUR), lifting the unrealized gain to +15.06% versus the average purchase price, supported by a highly anticipated Starship test flight and continued strong Starlink/AI-driven revenue momentum. Given the still-small 0.64% portfolio weight, SpaceX's heavy capex/debt load, no dividends, and the inherent illiquidity and valuation uncertainty of a pre-IPO/secondary-market-priced private position, Halten (hold) remains the sensible stance rather than adding or trimming on short-term price moves.
 
 ## Aktuelle Meldungen
-- SpaceX officially discontinued its evaluation of a potential combination with Tesla via an investor-relations press release dated December 7, 2026, closing out weeks of merger speculation between the two Musk companies.
-- A Falcon 9 launched the NROL-53 national security mission from Vandenberg Space Force Base on December 11, 2026, after the previous day's attempt was scrubbed.
-- Launch trackers counted roughly 136 SpaceX orbital launch attempts for 2026 as of early December, maintaining an elevated annual cadence.
-- A Starship test flight was reportedly targeted no earlier than December 16, 2026; the date has not been officially confirmed.
-- Separate reporting notes no dedicated Falcon 9 Starlink missions in November 2026, while a Starship test flight itself deployed a batch of roughly 26 Starlink satellites.
+- A Starship test flight (Flight 16) was reportedly targeted for Sunday, December 20, 2026, per secondary reporting (Stocktwits); no official SpaceX confirmation of the exact date or outcome was found in this research window.
+- A Falcon 9 launched the NROL-53 national security mission from Vandenberg Space Force Base on December 11, 2026, following a scrub the previous day.
+- Launch trackers counted roughly 136 SpaceX orbital launch attempts for 2026 as of mid-December, maintaining an elevated annual cadence.
+- On November 25, 2026, SpaceX announced a commitment to contribute one newly issued share of its Class A common stock to every currently active "Trump Account," an investor-relations release titled "SpaceX to Invest in the Next Generation of Americans."
+- The Tesla-combination evaluation remains officially discontinued (per the December 7, 2026 release), closing out that chapter of merger speculation between the two Musk companies.
 
 ## Management
-- Board member Don Harrison stepped down from SpaceX's board effective November 4, 2026, after more than a decade of service; the company thanked him in a dedicated investor-relations release.
-- Elon Musk appeared alongside investor Ron Baron at the 33rd Annual Baron Investment Conference on November 6, 2026, discussing Starlink, Starship, AI, and Tesla's "Terafab" chip project.
-- Musk also joined a conversation at The New York Times' DealBook Summit in November 2026, touching on SpaceX's public listing and plans for Starlink-based terrestrial cell service.
-- No further board or executive changes have been reported since the Tesla-combination review concluded.
+- No new board or executive changes were reported in this period; the most recent change remains Don Harrison's departure from the board (effective November 4, 2026).
+- At the New York Times DealBook Summit in November 2026, Elon Musk discussed (per secondary transcripts) Jensen Huang/Nvidia, the 2026 US midterms, Starlink's role in Ukraine, the now-discontinued SpaceX–Tesla combination idea, and SpaceX reportedly renting compute capacity to Anthropic.
+- Musk also appeared with investor Ron Baron at the 33rd Annual Baron Investment Conference (November 6, 2026), covering Starlink, Starship, AI, and Tesla's "Terafab" chip project.
 
 ## Finanzielles
-- SpaceX listed on Nasdaq under the ticker SPCX on June 12, 2026, pricing shares at $135 and opening near $150; widely reported as the largest IPO on record, though proceeds estimates vary across sources (roughly $75–86 billion).
-- Post-IPO market-capitalization estimates have ranged widely, from roughly $1.6 trillion to above $2.1 trillion; one tracker cites a November 11, 2026 close of $139.75 per share, implying a market cap near $1.90 trillion.
-- Q3 2026 revenue was reported at approximately $14.6 billion, up roughly 161% year-over-year, driven by growth in the AI/"Super Intelligence" segment and Starlink; cumulative 2026 losses are reported above $4.8 billion amid heavy Starship and AI-related capital spending.
-- Cumulative Starship development spending is estimated at roughly $15 billion, including about $3 billion in 2025 and nearly $1 billion in Q1 2026 alone; one report puts total Q2 2026 capital spending near $18.4 billion, with AI infrastructure accounting for roughly $8.3 billion of that figure.
-- SpaceX completed an inaugural corporate bond issuance in 2026 to help fund its capital-intensive buildout across Starship, Starlink, and AI infrastructure.
+- SpaceX listed on Nasdaq under ticker SPCX on June 12, 2026 at $135/share (opening near $150); reported as the largest IPO on record, though proceeds estimates vary by source (roughly $75–86 billion).
+- Post-IPO market-cap estimates have ranged widely; one tracker (Dealroom) cites a November 11, 2026 close of $139.75/share, implying a market cap near $1.90 trillion, versus an IPO-day valuation of roughly $1.78 trillion.
+- Pre-IPO private rounds had already pushed valuation from roughly $800 billion (December 2025 insider sale) to about $1.25 trillion (a reported February 2026 round) before the June 2026 listing.
+- SpaceX reportedly arranged a roughly $40 billion debt facility with Apollo Global Management (around October 2026) to help fund its capital-intensive build-out.
+- Q3 2026 revenue was approximately $14.6 billion (+~161% YoY), driven by the AI/"Super Intelligence" segment and Starlink; cumulative 2026 losses are reported above $4.8 billion amid heavy Starship and AI capital spending. Cumulative Starship development spending is estimated near $15 billion; one report puts total Q2 2026 capital spending near $18.4 billion, with AI infrastructure accounting for roughly $8.3 billion of that.
 
 ## Strategie & Ausblick
-- With the Tesla-combination question now resolved, SpaceX's strategic focus returns to its AI-and-connectivity roadmap, anchored by the February 2026 acquisition of xAI and the subsequent all-stock acquisition of Cursor/Anysphere.
-- Next-generation Starlink V3 satellites, which reportedly only Starship can launch at full size, were planned to begin deploying in the second half of 2026, supporting a longer-term goal of roughly 100,000 Gen3 Starlink satellites.
-- Musk has floated the idea of space-based AI data centers ("orbital hyperscaler" ambitions) within roughly two years, suggesting AI could eventually overtake rockets and Starlink as the company's largest revenue driver.
-- Analysts continue to flag the scale of capital needed — potentially hundreds of billions of dollars — to simultaneously fund Starship development, Starlink expansion, and AI infrastructure, alongside a large block of shares reported to unlock following Q3 results, a potential technical overhang on the stock.
+- Next-generation Starlink V3 satellites, which reportedly only Starship can launch at full size, remain targeted to begin deploying in the second half of 2026, supporting a longer-term goal of roughly 100,000 Gen3 Starlink satellites; the Flight 16 test is a key near-term milestone for that roadmap.
+- With the Tesla-combination question resolved, strategic focus stays on the AI-and-connectivity roadmap anchored by the February 2026 xAI acquisition and the subsequent Cursor/Anysphere acquisition, plus reported compute-rental business (e.g., to Anthropic).
+- Musk has floated "orbital hyperscaler" space-based AI data center ambitions within roughly two years, suggesting AI could eventually overtake rockets and Starlink as the company's largest revenue driver.
+- Analysts continue to flag the scale of capital needed — potentially hundreds of billions of dollars — to simultaneously fund Starship, Starlink expansion, and AI infrastructure, alongside large share-unlock events that remain a technical overhang on the stock/secondary price.
 
 ## Quellen
 - [SpaceX Discontinues Evaluation of Potential Tesla Combination (IR release, PDF)](https://s21.q4cdn.com/184289198/files/doc_news/2026/Dec/07/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination.pdf)
+- [SpaceX's Starship Flight 16 Targets Sunday Launch As 2M Trump Accounts Prepare To Receive Shares (Stocktwits)](https://stocktwits.com/news-articles/markets/equity/space-x-s-starship-flight-16-targets-sunday-launch-as-2-m-trump-accounts-prepare-to-receive-shares/cN5UoHaRaG9)
 - [SpaceX to Invest in the Next Generation of Americans (IR release)](https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94)
 - [SpaceX Thanks Don Harrison for His Service on the Board (IR release)](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Thanks-Don-Harrison-for-His-Service-on-the-Board--2026-Si4CNaX_y_/default.aspx)
 - [Elon Musk's Full Ron Baron Interview 2026: Tesla, SpaceX, Starship, AI and More](https://teslanorth.com/2026/11/07/elon-musks-full-ron-baron-interview-2026-tesla-spacex-starship-ai-and-more)
