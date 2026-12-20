@@ -1,44 +1,46 @@
 # LVMH - Louis Vuitton Moët Hennessy (MC.PA)
-_Aktualisiert: 15.12.2026 | Zeitraum: 08.12.2026 – 15.12.2026_
+_Aktualisiert: 20.12.2026 | Zeitraum: 13.12.2026 – 20.12.2026_
 
 ## Portfolio-Analyse
-- **Position:** 9 Aktien
-- **Kaufkurs (Ø):** 594,89 EUR
-- **Aktueller Kurs:** 379,55 EUR
-- **Marktwert:** 3.415,95 EUR
-- **Unrealisierter G/V:** -1.989,53 EUR (-36,81%)
-- **Portfolioanteil:** 1,93%
-- **Dividenden erhalten:** 109,86 EUR
-- **Bewertung:** The share price slipped further this week (from 396,65 EUR to 379,55 EUR, -4,3%), moving the position back toward the 376 EUR six-year low touched in early October 2026 and widening the unrealized loss to -36,81%. No reliable current P/E or P/B ratio could be sourced; on the FY2025 dividend of 13,00 EUR/share the trailing yield would be roughly 3,4% at the current price, but the FY2026 acompte of 5,50 EUR (paid 03.12.2026) is the only confirmed 2026 cash return so far. Given continued weakness in Fashion & Leather Goods against a steadier Wines & Spirits/Watches & Jewelry base, and the ongoing Louis Vuitton leadership transition, Halten (hold) remains appropriate pending the FY2026 release (provisionally 28.01.2027); the lower entry price makes a modest Aufstocken defensible for a long-term, valuation-driven investor, but is not the base case this week.
+- **Position:** 9 shares
+- **Kaufkurs (Ø):** 594.89 EUR
+- **Aktueller Kurs:** 366.70 EUR
+- **Marktwert:** 3,300.30 EUR
+- **Unrealisierter G/V:** -2,105.18 EUR (-38.95%)
+- **Portfolioanteil:** 1.83%
+- **Dividenden erhalten:** 109.86 EUR
+- **Bewertung:** The share price kept falling this week (from ~379.55 EUR to 366.70 EUR, roughly -3.4%), pushing further below the ~376 EUR six-year low touched in early October 2026 and widening the unrealized loss to -38.95%. No reliable current P/E or P/B ratio could be sourced this week either; on the FY2025 dividend of 13.00 EUR/share the trailing yield at the current price would be roughly 3.5%, while the only confirmed 2026 cash return so far is the 5.50 EUR/share interim dividend (acompte) paid on 03.12.2026. With continued softness in Fashion & Leather Goods against a steadier Wines & Spirits/Watches & Jewelry base, the Louis Vuitton leadership transition still bedding in, and no new price-moving release found this week, Halten (hold) remains the reasonable stance pending the FY2026 report (provisionally 28.01.2027); the now even lower entry price makes a small, valuation-driven Aufstocken defensible for a patient long-term investor, but is not the base case.
 
 ## Aktuelle Meldungen
-- No major new LVMH-specific press release was identified for this reporting window (08.12.2026 – 15.12.2026); the LVMH news page's most recent dated items (a Dior x Rimowa collaboration, the Louis Vuitton "Series 3" campaign) are marketing/design news, not market-moving events.
-- The share price continued to drift lower over the week, from 396,65 EUR to 379,55 EUR (-4,3%), consistent with the broader 2026 pattern of weakness since the shares touched a six-year low of ~376 EUR on 02.10.2026.
+- No new LVMH-specific press release or market-moving announcement was identified for this reporting window (13.12.2026 – 20.12.2026); the LVMH news page's most recent dated items remain design/marketing news (Dior x Rimowa collaboration, Louis Vuitton "Series 3" campaign, Kenzo Spring-Summer 2027 collection, Louis Vuitton Men Spring-Summer 2027 show).
+- The share price continued its multi-week decline, moving from roughly 379.55 EUR to 366.70 EUR (-3.4%) over the period, extending the pattern of weakness seen since the shares first touched a six-year low of ~376 EUR on 02.10.2026 — a level now clearly breached to the downside.
 - The Louis Vuitton leadership change announced 30.11.2026 remains the dominant recent corporate story: Damien Bertrand becomes CEO of Louis Vuitton effective 01.01.2027, with Pietro Beccari retaining the Président/Chairman role at Louis Vuitton while focusing on leading the broader LVMH Fashion Group.
-- Unconfirmed via secondary sources (LinkedIn only): Gonzague de Pirey is reported to become Chief Digital & Innovation Officer effective 01.01.2027; not yet verified on LVMH's own channels.
+- Still unconfirmed via secondary sources only (LinkedIn): Gonzague de Pirey reportedly becomes Chief Digital & Innovation Officer effective 01.01.2027; not verified on LVMH's own channels this week either.
 - No new quarterly update in this period; the last confirmed operating release remains the nine-month (9M 2026) publication of 12.10.2026. The next scheduled release is the FY2026 report, provisionally set for 28.01.2027 (not yet officially confirmed by LVMH).
 
 ## Management
 - Bernard Arnault remains Chairman & CEO (PDG) of LVMH. At the AGM on 23.04.2026 he downplayed retirement speculation, saying he envisages leading the group for another 7-8 years; in late July 2026 he publicly denied reports of a "Succession"-style family rift over control of the empire.
+- Separately in 2026 coverage, Arnault revealed he once held close to 20% of Netflix and sold too early, estimating that stake could be worth up to 60 billion USD today — illustrative of his broader investment commentary this year.
 - The Arnault family, via its holding structure, controls just over 50% of LVMH's share capital and roughly 66% of voting rights (mid-2026 figures); Bernard Arnault personally bought approximately 407 million EUR of LVMH shares following a post-earnings share-price dip earlier in 2026.
 - Damien Bertrand (HEC Paris, started his career at Guerlain, member of the LVMH Comité Exécutif, previously deputy CEO of Louis Vuitton) takes over as CEO of Louis Vuitton on 01.01.2027.
 - Pietro Beccari, who led Louis Vuitton since 2023, keeps the Président (Chairman) title at the maison but shifts operational focus to the LVMH Fashion Group, which he has headed since January 2026.
 - Unconfirmed secondary report (LinkedIn) of a Chief Digital & Innovation Officer appointment (Gonzague de Pirey, effective 01.01.2027) could not be verified via LVMH's own channels this week.
 
 ## Finanzielles
-- Latest confirmed figures remain the 9M 2026 results (published 12.10.2026, "continued growth in the third quarter of 2026"): group revenue of 57,1 Mrd. EUR for the first nine months, organic growth of around +2%; Q3 alone came in at 18,504 Mrd. EUR revenue, +1% organic.
-- Divisional split (9M 2026): Wines & Spirits revenue of 4,03 Mrd. EUR (+3% reported / +5% organic) and Watches & Jewelry held up comparatively well, while Fashion & Leather Goods (the core Louis Vuitton/Dior division) declined organically, with estimates for the Q3 quarter alone ranging from roughly -3% to -5% depending on the source.
-- H1 2026 results (published 27.07.2026): résultat opérationnel courant (profit from recurring operations) of 8,7 Mrd. EUR, down 4% year-on-year.
-- FY2025 baseline (published 27.01.2026, for comparison): full-year revenue of 80,8 Mrd. EUR, profit from recurring operations of 17,8 Mrd. EUR, proposed FY2025 dividend of 13,00 EUR/share.
-- Confirmed 2026 cash return to date: interim dividend (acompte sur dividende) of 5,50 EUR/share, paid 03.12.2026.
-- No reliable current P/E or P/B figures were available in this week's research; at the current price of 379,55 EUR the shares trade about 36,81% below the average purchase price of 594,89 EUR, and roughly in line with the 02.10.2026 six-year low of ~376 EUR.
+- Latest confirmed figures remain the 9M 2026 results (published 12.10.2026, "continued growth in the third quarter of 2026"): group revenue of 57.1 Mrd. EUR for the first nine months, down ~2% as reported but up ~2% organically.
+- Divisional split (9M 2026): Wines & Spirits organic growth of around +5-6%, Watches & Jewelry organic growth of around +8% (helped by strong jewelry performance), while Fashion & Leather Goods (the core Louis Vuitton/Dior division) declined organically by roughly -5% over the nine months.
+- H1 2026 results (published 27.07.2026): revenue of 38.6 Mrd. EUR (down ~3% reported / up ~2% organic), with profit from recurring operations (résultat opérationnel courant) of 8.7 Mrd. EUR, down 4% year-on-year; EBITDA margin cited around 22.5%.
+- Q1 2026 results (published 13.04.2026): revenue of about 19.1 Mrd. EUR, +1% organic but down ~6% reported year-on-year, missing market expectations amid an environment impacted by the Middle East conflict.
+- FY2025 baseline (published 27.01.2026, for comparison): full-year revenue of 80.8 Mrd. EUR, profit from recurring operations of 17.8 Mrd. EUR, operating margin ~22%, proposed FY2025 dividend of 13.00 EUR/share.
+- Confirmed 2026 cash return to date: interim dividend (acompte sur dividende) of 5.50 EUR/share, paid 03.12.2026.
+- No reliable current P/E or P/B figures were available again this week; at the current price of 366.70 EUR the shares trade about 38.95% below the average purchase price of 594.89 EUR, and now below the 02.10.2026 six-year low of ~376 EUR.
 
 ## Strategie & Ausblick
-- The Louis Vuitton leadership change (Bertrand taking over from Beccari on day-to-day operations as of 01.01.2027) signals LVMH responding to persistent weakness in its core Fashion & Leather Goods segment, with pressure to return the flagship maison to growth, particularly in China.
-- Portfolio streamlining continued through 2026: the sale of Marc Jacobs to WHP Global/G-III closed 01.09.2026, and the divestment of DFS's Hong Kong/Macao travel-retail operations and Japan/Indonesia joint-venture interests was announced in January 2026 — both consistent with LVMH shedding lower-margin, non-core retail assets.
-- Conversely, LVMH increased its stake in cashmere maison Loro Piana from 85% to 94% for roughly 1 Mrd. EUR, underlining continued appetite for bolt-on investment in its highest-margin brands even while overall capital discipline tightens.
-- Outlook commentary continues to cite an "uncertain geopolitical and economic environment" and a slow Chinese luxury recovery; Bernard Arnault has separately warned that escalation in the Middle East could pose a risk ("catastrophe") to the global economy this year.
-- No confirmed major new acquisition pipeline was identified for Q4 2026; capital allocation remains focused on selective bolt-ons (Loro Piana), shareholder returns (dividends, share buybacks) and continued divestment of non-core retail assets. The next hard data point is the FY2026/Q4 report, provisionally scheduled for 28.01.2027 (not yet officially confirmed by LVMH).
+- The Louis Vuitton leadership change (Bertrand taking over day-to-day operations from Beccari as of 01.01.2027) signals LVMH responding to persistent weakness in its core Fashion & Leather Goods segment, with pressure to return the flagship maison to growth, particularly in China.
+- Portfolio streamlining continued through 2026: the sale of Marc Jacobs to WHP Global/G-III closed 01.09.2026 (with WHP Global/G-III reportedly raising up to 850 million USD to fund it), and the divestment of DFS's Hong Kong/Macao travel-retail operations and Japan/Indonesia joint-venture interests was announced in January 2026, alongside a 47 million EUR investment in China Tourism Group Duty Free — all consistent with LVMH shedding lower-margin, non-core retail assets.
+- Conversely, LVMH increased its stake in cashmere maison Loro Piana from 85% to 94% for roughly 1 Mrd. EUR (completed around January 2026), underlining continued appetite for bolt-on investment in its highest-margin brands even while overall capital discipline tightens; LVMH/UFIPAR also took full ownership of French media group Les Editions Croque Futur (Challenges, Sciences & Avenir, La Recherche) around year-end 2025.
+- Outlook commentary continues to cite an "uncertain geopolitical and economic environment" and a slow Chinese luxury recovery; Bernard Arnault has separately warned that escalation in the Middle East could pose a risk ("catastrophe") to the global economy.
+- No confirmed major new acquisition pipeline was identified for this reporting window; capital allocation remains focused on selective bolt-ons (Loro Piana), shareholder returns (dividends, share buybacks, including a previously reported ~440 million USD buyback), and continued divestment of non-core retail assets. The next hard data point is the FY2026/Q4 report, provisionally scheduled for 28.01.2027 (not yet officially confirmed by LVMH).
 
 ## Quellen
 - [LVMH news documents (lvmh.com)](https://www.lvmh.com/news-documents/)
@@ -46,13 +48,13 @@ _Aktualisiert: 15.12.2026 | Zeitraum: 08.12.2026 – 15.12.2026_
 - [Publié le 30.11.2026 – Annonce concernant Louis Vuitton (lvmh.com, FR)](https://www.lvmh.com/fr/publications/annonce-concernant-louis-vuitton)
 - [LVMH: Continued growth in the third quarter of 2026 (lvmh.com, 12.10.2026)](https://www.lvmh.com/en/publications/continued-growth-in-the-third-quarter-of-2026)
 - [LVMH organic revenue growth slows in Q3 amid "uncertain geopolitical and economic environment" (Moodie Davitt Report)](https://moodiedavittreport.com/lvmh-organic-revenue-growth-slows-in-q3-amid-uncertain-geopolitical-and-economic-environment/)
-- [LVMH Q3 organic revenue growth slows amid China downturn (FashionUnited)](https://fashionunited.com/news/business/lvmh-q3-organic-revenue-growth-slows-amid-china-downturn/2026101375147)
-- [LVMH Reports €57.1 Billion In Revenue For First Nine Months Of 2026 (Pulse2)](https://pulse2.com/lvmh-reports-e57-1-billion-in-revenue-for-first-nine-months-of-2026-as-organic-growth-reaches-2/)
+- [LVMH posts modest organic growth amid Middle East disruption (Yahoo Finance)](https://finance.yahoo.com/markets/stocks/articles/lvmh-posts-modest-organic-growth-090441214.html)
+- [LVMH: Accelerating growth in the second quarter - solid first half results (lvmh.com, 27.07.2026)](https://www.lvmh.com/en/publications/accelerating-growth-in-the-second-quarter---solid-first-half-results)
+- [LVMH continues to achieve organic growth in the first quarter... (lvmh.com, 13.04.2026)](https://www.lvmh.com/en/publications/lvmh-continues-to-achieve-organic-growth-in-the-first-quarter-in-a-global-environment-impacted-by-the-conflict-in-the-middle-east)
 - [LVMH: Solid performance in a disrupted global economic and geopolitical environment (Nasdaq / FY2025 results, 27.01.2026)](https://www.nasdaq.com/press-release/lvmh-solid-performance-disrupted-global-economic-and-geopolitical-environment-2026-01)
-- [Letter to shareholders, July 2026 (lvmh.com, H1 2026 results)](https://www.lvmh.com/static/letter-to-shareholders-july-2026/)
 - [Bernard Arnault Sees Himself Leading LVMH for Another 10 Years (MarketScreener)](https://uk.marketscreener.com/news/bernard-arnault-sees-himself-leading-lvmh-for-another-10-years-ce7d50dcd889f226)
 - [LVMH's Arnault says talk of retirement is premature, "in 7-8 years" (The Peninsula Qatar)](https://thepeninsulaqatar.com/article/23/04/2026/lvmhs-arnault-says-to-talk-of-retirement-in-7-8-years)
 - [Bernard Arnault children succession control LV (Fortune)](https://fortune.com/2026/07/28/bernard-arnault-children-succession-control-lv/)
 - [LVMH and WHP Global announce definitive agreement for the acquisition of Marc Jacobs (lvmh.com)](https://www.lvmh.com/en/publications/lvmh-and-whp-global-announce-definitive-agreement-for-the-acquisition-of-marc-jacobs)
 - [Bernard Arnault Tightens Grip on LVMH With $440 million USD Share Buyback (Hypebeast)](https://hypebeast.com/2026/2/bernard-arnault-tightens-grip-on-lvmh-440-million-usd-share-buyback-news)
-- [Idéal Investisseur: LVMH sales up 1% in third quarter, Fashion and Leather Goods down 5%](https://www.ideal-investisseur.fr/en/actions-b/lvmh-sales-up-1-in-third-quarter-fashion-and-leather-goods-down-5/26954.html)
+- [LVMH Acquires Full Ownership of Editions Croque Futur (MarketScreener)](https://uk.marketscreener.com/news/lvmh-acquires-full-ownership-of-editions-croque-futur-ce7e59d8d980f22c)
