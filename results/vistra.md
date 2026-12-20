@@ -1,40 +1,42 @@
-# Vistra Corp (VST)
-_Aktualisiert: 17.12.2026 | Zeitraum: 10.12.2026 – 17.12.2026_
+# Vistra (VST)
+_Aktualisiert: 20.12.2026 | Zeitraum: 13.12.2026 – 20.12.2026_
 
 ## Portfolio-Analyse
-- **Position:** 25 Aktien
-- **Kaufkurs (Ø):** 120,46 EUR
-- **Aktueller Kurs:** 121,88 EUR
-- **Marktwert:** 3.047,00 EUR
-- **Unrealisierter G/V:** +33,08 EUR (+1,10%)
-- **Portfolioanteil:** 1,73%
-- **Dividenden erhalten:** 5,52 EUR
-- **Bewertung:** Vistra notiert nahe am Einstandskurs (+1,1%), hat operativ aber stark zugelegt: Q3-2026-EBITDA +50% YoY, angehobene Guidance und laufende Aktienrückkäufe sprechen für eine attraktive Bewertung relativ zum Wachstum. Angesichts der starken AI-/Datacenter-getriebenen Nachfrage und der jüngst abgeschlossenen Cogentrix-Übernahme erscheint ein Halten bzw. moderates Aufstocken sinnvoll.
+- **Position:** 25 shares
+- **Kaufkurs (Ø):** 120.46 EUR
+- **Aktueller Kurs:** 134.99 EUR
+- **Marktwert:** 3,374.75 EUR
+- **Unrealisierter G/V:** +360.83 EUR (+11.97%)
+- **Portfolioanteil:** 1.87%
+- **Dividenden erhalten:** 5.52 EUR
+- **Bewertung:** Der Kurs legte in der Berichtswoche deutlich zu (+10,8% ggü. Vorwoche) und die Position liegt nun knapp 12% im Plus, trotz eines laut Marktberichten volatilen Gesamtjahres 2026 (YTD zeitweise -23%) und zuletzt aufgekommener Sorgen wegen gestrichener Rechenzentrums-Projekte im ERCOT-Netz. Operativ bleibt das Bild stark (Q3-EBITDA +50% YoY, angehobene Guidance, neue Data-Center-Partnerschaft), weshalb ein Halten bei grundsätzlich positiver langfristiger These weiterhin vertretbar erscheint; die ERCOT-Entwicklungen sollten aber als Risikofaktor beobachtet werden.
 
 ## Aktuelle Meldungen
-- Q3 2026: GAAP-Nettogewinn von 1.140 Mio. USD (inkl. 559 Mio. USD unrealisiertem Hedge-Gewinn), bereinigtes EBITDA aus dem Ongoing-Operations-Geschäft stieg um über 50% auf 2.378 Mio. USD gegenüber Q3 2025.
-- Bereinigter Gewinn je Aktie von 3,23 USD, deutlich über dem Analystenkonsens von 2,94 USD.
-- Umsatz von 6,35 Mrd. USD, +27,7% gegenüber Vorjahr.
-- Rekord-Spitzenlast im Sommer in ERCOT und PJM als wichtiger Nachfragetreiber laut CEO Jim Burke.
+- Vistra, Diamondback Energy und Helix Digital Infrastructure kündigten am 02.12.2026 eine Partnerschaft sowie eine Multi-Technology-Power-Vereinbarung für einen neuen Rechenzentrums-Campus in West-Texas an (Investitionsvolumen laut Sekundärquellen rund 2,3 Mrd. USD); Inbetriebnahme erst Ende 2027 erwartet.
+- Berichten zufolge (TIKR, Stand ca. 15.12.2026) strich der Netzbetreiber ERCOT am 10.12.2026 insgesamt 18 geplante Großverbraucher-Projekte (überwiegend Rechenzentren) mit zusammen rund 11,2 GW aus seiner ersten Interconnection-Studie – ein möglicher Dämpfer für die AI-/Data-Center-Nachfragethese.
+- Texas-Regulierer sollten laut denselben Berichten am 17.12.2026 ein ERCOT-Audit zu dieser Entscheidung prüfen; Ergebnis bislang nicht öffentlich bestätigt.
+- Die Aktie wird in Sekundärquellen als 2026 YTD zeitweise rund 23% im Minus beschrieben, bevor sie sich in der aktuellen Berichtswoche deutlich erholte.
 
 ## Management
-- CEO Jim Burke erhielt im November 2026 den "Legacy Award" der D CEO Energy Awards für seine langfristigen Wetten auf Nuklear- und Gaskapazitäten.
-- Burke betont, Vistra reagiere auf die Nachfrage von Kunden (u.a. durch AI/Rechenzentren) nach zuverlässiger, bezahlbarer und nachhaltiger Energie statt rein spekulativ auf den AI-Boom zu setzen.
-- Im Januar 2026 vereinbarte Vistra 20-Jahres-PPAs über mehr als 2,6 GW Nuklearstrom mit Meta, zusätzlich zu bestehenden Verträgen mit Amazon Web Services (zusammen 3,8 GW).
+- CEO Jim Burke trat im Oktober/November 2026 mehrfach öffentlich auf (D-CEO-"Legacy Award", CERAWeek-2026-Video, Texas Power Podcast) und betonte dabei Netzzuverlässigkeit, den Ausbau von Nuklear- und Gaskapazitäten sowie Vistras bevorzugten Marktdesign-Ansatz "Performance Credit Mechanism" (PCM) für ERCOT.
+- Burke positioniert Vistra weiterhin als Anbieter, der auf belastbare, langfristige Kundennachfrage (u.a. Hyperscaler-PPAs) statt auf reine AI-Spekulation setzt.
 
 ## Finanzielles
-- Vistra hob die Prognose für das bereinigte Ongoing-Operations-EBITDA 2026 auf eine engere Spanne von 7,1–7,5 Mrd. USD an und gab erstmals eine Prognose für 2027 von 7,7–8,5 Mrd. USD ab.
-- Der Vorstand genehmigte ein zusätzliches Aktienrückkaufprogramm über 1,5 Mrd. USD, das bis Ende 2028 ausgeschöpft werden soll.
-- Die Cogentrix-Übernahme (~5.500 MW Gaskapazität, ca. 4,0 Mrd. USD Kaufpreis) wurde im Oktober 2026 abgeschlossen; für 2027 wird eine leicht positive Ergebnisakkretion je Aktie erwartet.
+- Q3 2026 (bereits bekannt, weiterhin aktuell): bereinigtes Ongoing-Operations-EBITDA +50% YoY auf 2.378 Mio. USD, EPS 3,23 USD vs. Konsens 2,94 USD, Umsatz 6,35 Mrd. USD (+27,7% YoY).
+- Guidance 2026 für bereinigtes Ongoing-Operations-EBITDA auf 7,1–7,5 Mrd. USD angehoben; erste Prognose für 2027 von 7,7–8,5 Mrd. USD ausgegeben.
+- Zusätzliches Aktienrückkaufprogramm über 1,5 Mrd. USD (Laufzeit bis Ende 2028) weiterhin im Gange.
+- Cogentrix-Übernahme (~5.500 MW Gaskapazität, Nettopreis ca. 4,0 Mrd. USD, entspricht ca. 7,25x erwartetem 2027-EBITDA-Beitrag bzw. ca. 730 USD/kW) im Oktober 2026 abgeschlossen; für 2027 wird mid-single-digit AFCFbG-Akkretion je Aktie erwartet.
 
 ## Strategie & Ausblick
-- Fokus auf Ausbau der Gas- und Nuklearkapazitäten, um die stark steigende Stromnachfrage durch Rechenzentren/KI zu bedienen.
-- Neue Solar- und Speicherprojekte (u.a. 405-MW-Pulaski-Solarpark mit Microsoft-PPA, 100-MW-Deer-Creek-Anlage) sowie ein neuer 20-Jahres-PPA über 207 MW am Odessa-Gaskraftwerk erweitern das Portfolio.
-- Vistra positioniert sich als einer der führenden unabhängigen Stromerzeuger in den USA für die "AI-Demand-Boom"-These, unterstützt durch langfristige PPAs mit Hyperscalern.
+- Neue Partnerschaft mit Diamondback Energy/Helix Digital Infrastructure zeigt fortgesetzte Expansion in Richtung dedizierter Stromversorgung für Rechenzentren, auch wenn der Zeithorizont (Online-Gang Ende 2027) und die ERCOT-Queue-Kürzungen auf eine gewisse Verlangsamung/Selektion am Markt hindeuten.
+- Fokus bleibt auf Ausbau von Gas- und Nuklearkapazitäten sowie langfristigen PPAs mit Hyperscalern (Meta, AWS, Microsoft) zur Bedienung der AI-/Data-Center-Nachfrage.
+- Die jüngsten ERCOT-Entwicklungen (gestrichene Großprojekte, anstehendes Audit) sind als Risiko für das Tempo der Nachfrageentwicklung in Texas zu beobachten, ändern aber laut bisheriger Unternehmenskommunikation nichts an der grundsätzlichen Wachstumsstrategie.
 
 ## Quellen
-- [Vistra Reports Third Quarter 2026 Results (SEC 8-K)](https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm)
-- [VST Q3 Earnings Beat on Strong Power Pricing – Zacks](https://zacks.com/stock/news/3027394/vst-q3-earnings-beat-on-strong-power-pricing-revenues-rise-y-y)
+- [Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement](https://investor.vistracorp.com/news-events)
+- [Vistra is down 23% in 2026. Texas just cut 11 GW from its data center line (TIKR)](https://www.tikr.com/blog/vistra-is-down-23-in-2026-texas-just-cut-11-gw-from-its-data-center-line)
+- [Vistra Reports Third Quarter 2026 Results](https://www.finanznachrichten.de/nachrichten-2026-11/70059306-vistra-corp-vistra-reports-third-quarter-2026-results-008.htm)
 - [D CEO: Vistra's Jim Burke, Legacy Award, Energy/AI Boom](https://www.dmagazine.com/business-economy/2026/11/vistra-corp-jim-burke-legacy-award-energy-ai-boom/)
-- [Vistra Adds to its Generation Portfolio with Acquisition of Cogentrix](https://investor.vistracorp.com/2026-01-05-Vistra-Adds-to-its-Industry-Leading-Generation-Portfolio-with-Acquisition-of-Cogentrix)
-- [Vistra Completes Acquisition of Cogentrix Energy](https://finviz.com/news/412710/vistra-completes-acquisition-of-cogentrix-energy-expanding-diverse-generation-fleet)
+- [CERAWeek 2026: Powering What's Next](https://vistracorp.com/ceraweek-2026-powering-whats-next/)
+- [Texas Power Podcast: 1-on-1 with Vistra CEO Jim Burke](https://www.power-eng.com/operations-maintenance/texas-power-podcast-1-on-1-with-vistra-ceo-jim-burke/)
+- [Vistra Adds to its Industry-Leading Generation Portfolio with Acquisition of Cogentrix](https://investor.vistracorp.com/news-events/news-releases/detail/104/vistra-adds-to-its-industry-leading-generation-portfolio-with-acquisition-of-cogentrix)
