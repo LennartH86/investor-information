@@ -1,42 +1,44 @@
 # GE Vernova (GEV)
-_Aktualisiert: 17.12.2026 | Zeitraum: 10.12.2026 – 17.12.2026_
+_Updated: 21.12.2026 | Period: 14.12.2026 – 21.12.2026_
 
-## Portfolio-Analyse
-- **Position:** 3 Aktien
-- **Kaufkurs (Ø):** 793,04 EUR
-- **Aktueller Kurs:** 721,00 EUR
-- **Marktwert:** 2.163,00 EUR
-- **Unrealisierter G/V:** -219,95 EUR (-9,23%)
-- **Portfolioanteil:** 1,23%
-- **Dividenden erhalten:** 0,37 EUR
-- **Bewertung:** Der Kurs hat sich diese Woche deutlich erholt (von 643,00 EUR auf 721,00 EUR, rund +12%), wodurch sich der unrealisierte Verlust von -19,05% auf -9,23% fast halbiert hat; ein einzelner Nachrichtenauslöser für die Erholung war in der Recherche nicht zu finden, was eher auf eine Gegenbewegung nach der vorherigen Übertreibung nach unten hindeutet. Belastbare KGV- oder KBV-Kennzahlen bleiben weiterhin nicht verfügbar, da wiederkehrende M&A-Sondergewinne (Prolec GE, Trench Group) den ausgewiesenen Nettogewinn verzerren, und die geringe Quartalsdividende macht die Dividendenrendite für die Anlageentscheidung nahezu irrelevant. Operativ bleibt das Bild konstruktiv – ein fast 8-GW-Rechenzentrums-Vertrag mit SoftBank an einem einzigen Standort in Ohio, ein Rekord-Auftragsbestand (~197 Mrd. USD nach Q3) und die laufende 9-Mrd.-USD-Übernahme von Trench Group – sodass angesichts der intakten fundamentalen Wachstumsstory weiterhin Halten erscheint, auch wenn die Kursschwankungen der letzten Wochen auf erhöhte Volatilität hindeuten.
+## Portfolio Analysis
+- **Position:** 3 shares
+- **Avg. purchase price:** 793.04 EUR
+- **Current price:** 768.40 EUR
+- **Market value:** 2305.20 EUR
+- **Unrealized gain/loss:** -77.75 EUR (-3.26%)
+- **Portfolio weight:** 1.28%
+- **Dividends received:** 0.37 EUR
+- **Assessment:** The share price continued its recovery this week (721.00 EUR → 768.40 EUR, roughly +6.6%), narrowing the unrealized loss further to -3.26%, helped by the 15.12.2026 announcement that the quarterly dividend will be doubled to $1.00/share and that CEO Scott Strazik will add the board chair role from January 2027. Reliable P/E or P/B multiples remain unavailable since recurring M&A one-off gains continue to distort reported net income, and the dividend yield stays too small to be decision-relevant on its own; given the doubled dividend, a ~$17 Bn cash position entering Q4, a record backlog (~197 Bn USD after Q3) and continued guidance raises, holding the position still looks sensible, though the stock's recent volatility warrants monitoring rather than adding at current levels.
 
-## Aktuelle Meldungen
-- No GE Vernova press release dated within the 10.12.–17.12.2026 window was found; newsroom activity remains quiet following the Goldman Sachs Industrials and Materials Conference appearance (03.12.2026) and the Taubaté, Brazil 70th-anniversary event (17.11.2026).
-- The share price rebounded sharply this week, recovering from 643.00 EUR to 721.00 EUR (roughly +12%) after two consecutive weeks of decline; no specific positive catalyst was identified in the sources reviewed, suggesting a sentiment-driven bounce rather than a company-specific event.
-- Background context continuing to frame sentiment: the ~8 GW SoftBank data-center demand commitment tied to one Ohio site (disclosed at the Goldman Sachs conference, 03.12.2026), the pending $9 Bn Trench Group acquisition (announced 28.10.2026), and the Q3 2026 earnings beat (28.10.2026).
-- No new M&A, guidance updates, or management changes were found for this specific period; Q4 2026 results have not yet been published (typically reported late January/February 2027).
+## Current News
+- 15.12.2026: GE Vernova's board declared a quarterly dividend of $1.00 per share, double the prior $0.50, payable 09.02.2027 to shareholders of record as of 12.01.2027.
+- 15.12.2026: CEO Scott Strazik will also become board chair starting 01.01.2027, succeeding Steve Angel, who moves to lead independent director; Strazik noted the company enters Q4 2026 with an approximately $17 Bn cash balance.
+- 03.12.2026: Strazik presented at the Goldman Sachs Industrials and Materials Conference, again highlighting the ~8 GW SoftBank data-center demand commitment tied to a single Ohio site.
+- No new Q4 2026 operating/financial results have been published yet; full-year/Q4 results are typically reported in late January/February 2027.
 
 ## Management
-- CEO Scott Strazik continues to frame growth around a global "electricity supercycle" driven by AI/data-center demand and electrification; his most recent public remarks were at the Goldman Sachs conference (03.12.2026), where he highlighted the ~8 GW SoftBank Ohio commitment as concrete evidence of this demand.
-- In earlier 2026 remarks (Davos/Barron's, Semafor), Strazik described GE Vernova as a "75,000-person startup," called the 2026 split from GE "the right play," and characterized gas as a "force multiplier" enabling economic and AI expansion.
-- No new management or leadership changes were identified for this specific research window; Strazik remains a frequent presence on the investor-conference circuit (BofA, Bernstein, Morgan Stanley, Goldman Sachs), consistently advocating an "all-of-the-above" energy mix (gas, renewables, nuclear, grid).
+- Effective 01.01.2027, Scott Strazik will hold both CEO and board chair roles; Steve Angel, the outgoing chair, becomes lead independent director.
+- Strazik continues to frame company strategy around a global "electricity supercycle" driven by AI/data-center demand and electrification, most recently reiterated at the Goldman Sachs conference (03.12.2026).
+- Earlier 2026 remarks (Davos/Barron's, Semafor, Axios) described GE Vernova as a "75,000-person startup," called the 2024 split from GE "the right play," and characterized gas as a "force multiplier" for economic and AI-driven expansion.
 
-## Finanzielles
+## Financials
+- 15.12.2026: Quarterly dividend doubled from $0.50 to $1.00 per share; company reports an approximately $17 Bn cash balance entering Q4 2026.
 - Q3 2026 (reported 28.10.2026, most recent reported quarter): orders 29 Bn USD (+96% organic); revenue 12.6 Bn USD (+27%); net income 1.3 Bn USD; adjusted EBITDA 1.9 Bn USD (~15.4% margin); free cash flow 5.4 Bn USD; backlog reached 197 Bn USD. Full-year guidance for revenue, EBITDA margin and free cash flow was raised again.
 - Q2 2026: orders 24.2 Bn USD (+88% organic); revenue 11.1 Bn USD (+22%); net income 0.6 Bn USD; adjusted EBITDA 1.2 Bn USD (11.3% margin); free cash flow 5.1 Bn USD; cash balance 13.1 Bn USD; backlog 176 Bn USD, including $2.7 Bn of Electrification data-center orders.
 - Q1 2026 (reported 22.04.2026): orders 18.3 Bn USD (+71% organic); revenue 9.3 Bn USD (+16%); adjusted EBITDA 0.9 Bn USD (9.6% margin, +390 bps); net income 4.7 Bn USD, heavily inflated by ~4.5 Bn USD pre-tax M&A gains mainly from Prolec GE; free cash flow 4.8 Bn USD.
 - Share buyback authorization stands at 20 Bn USD (raised from 10 Bn USD earlier in 2026); Fitch upgraded the credit rating to investment-grade A- in August 2026 (from BBB+).
-- No reliable P/E or P/B multiples could be found in researched sources; recurring M&A one-off gains in net income continue to make simple P/E comparisons unreliable. No Q4 2026 results have been published yet.
+- No reliable P/E or P/B multiples could be found in researched sources; recurring M&A one-off gains in net income continue to make simple P/E comparisons unreliable. Q4 2026/full-year results have not yet been published.
 
-## Strategie & Ausblick
+## Strategy & Outlook
 - Trench Group: GE Vernova agreed (28.10.2026) to acquire this high-voltage grid equipment maker from Triton Partners for roughly 9.0 Bn USD, funded about equally with cash and debt; expected to add ~5 Bn USD to the backlog, with closing expected in late 2027 subject to regulatory approvals.
 - Prolec GE: acquisition of the remaining 50% stake in the former Xignux joint venture completed 02.02.2026 for 5.275 Bn USD, funded equally through cash and debt (including a first-ever 2.6 Bn USD senior notes issuance); strengthens the Electrification segment.
-- Robotech Automation: acquisition of the Montreal-area robotics integrator announced 21.05.2026; no confirmation of completion found, financial terms undisclosed.
-- AI/data-center demand is increasingly concrete and large-scale, exemplified by the ~8 GW SoftBank commitment tied to a single Ohio site, reinforcing management's "electricity supercycle" narrative.
-- Strategic focus stays on grid modernization, onshore-wind order intake, and electrification, complemented by further bolt-on M&A in gas, grid and electrification capacity; management has repeatedly raised full-year 2026 guidance across the year, signaling confidence despite recent share-price volatility.
+- Robotech Automation: acquisition of the Montreal-area robotics integrator (approx. 35 employees) announced 21.05.2026; expected to close in early Q3 2026, financial terms undisclosed; no explicit completion confirmation found.
+- The doubled dividend and continued share buyback authorization (20 Bn USD) signal management's confidence in free-cash-flow generation and capital-return capacity alongside heavy M&A spending.
+- AI/data-center demand remains increasingly concrete and large-scale, exemplified by the ~8 GW SoftBank commitment tied to a single Ohio site, reinforcing management's "electricity supercycle" narrative; strategic focus stays on grid modernization, onshore-wind order intake, electrification and bolt-on M&A in gas, grid and electrification capacity.
 
-## Quellen
+## Sources
+- [GE Vernova Doubles Dividend, Appoints CEO Scott Strazik Chair of the Board](https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board)
 - [GE Vernova CEO Scott Strazik to Speak at Goldman Sachs Industrials and Materials Conference](https://www.gevernova.com/news/press-releases/ge-vernova-ceo-scott-strazik-speak-goldman-sachs-industrials-materials-conference)
 - [Goldman Sachs Industrials and Materials Conference 2026 - GE Vernova transcript](https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf)
 - [GE Vernova Taubaté factory 70th anniversary](https://www.gevernova.com/news/taxonomy/term/9674?page=0)
