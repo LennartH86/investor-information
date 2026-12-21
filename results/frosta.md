@@ -1,18 +1,18 @@
 # FRoSTA (NLM)
-_Aktualisiert: 17.12.2026 | Zeitraum: 10.12.2026 – 17.12.2026_
+_Aktualisiert: 21.12.2026 | Zeitraum: 14.12.2026 – 21.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 15 Aktien
 - **Kaufkurs (Ø):** 97,40 EUR
-- **Aktueller Kurs:** 104,50 EUR
-- **Marktwert:** 1.567,50 EUR
-- **Unrealisierter G/V:** +97,95 EUR (+6,67%)
-- **Portfolioanteil:** 0,89%
-- **Dividenden erhalten:** 0,00 EUR
-- **Bewertung:** Der Kurs ist gegenüber der Vorwoche von 108,50 EUR auf 104,50 EUR zurückgekommen, liegt aber weiterhin rund 6,7% über dem Einstandskurs von 97,40 EUR. Belastbare aktuelle KGV-/KBV-Kennzahlen und eine Dividendenrendite ließen sich weiterhin nicht zuverlässig ermitteln; in der Position wurden bislang keine Dividenden vereinnahmt. Die Datenlage zur Umsatzprognose 2026 bleibt uneinheitlich (Vorstand: 4–9%, Quartr-Zusammenfassung zum H1-Bericht: 9–17%), und im Berichtszeitraum wurden keine neuen kursrelevanten Meldungen gefunden; angesichts des leichten Kursrücksetzers und der unveränderten fundamentalen Lage erscheint **Halten** weiterhin am sinnvollsten.
+- **Aktueller Kurs:** 104,00 EUR
+- **Marktwert:** 1560,00 EUR
+- **Unrealisierter G/V:** +90,45 EUR (+6,15%)
+- **Portfolioanteil:** 0,86%
+- **Dividenden erhalten:** 0 EUR
+- **Bewertung:** Der Kurs ist gegenüber der Vorwoche leicht von 104,50 EUR auf 104,00 EUR zurückgegangen, liegt aber weiterhin rund 6,2% über dem Einstandskurs von 97,40 EUR. Belastbare aktuelle KGV-/KBV-Kennzahlen und eine Dividendenrendite ließen sich weiterhin nicht zuverlässig ermitteln; in der Position wurden bislang keine Dividenden vereinnahmt. Die Datenlage zur Umsatzprognose 2026 bleibt uneinheitlich (Vorstand: 4–9%, Quartr-Zusammenfassung zum H1-Bericht: 9–17%), und im Berichtszeitraum wurden erneut keine neuen kursrelevanten Meldungen gefunden; angesichts der stabilen Seitwärtsbewegung und der unveränderten fundamentalen Lage erscheint **Halten** weiterhin am sinnvollsten.
 
 ## Aktuelle Meldungen
-- Im Berichtszeitraum (10.–17.12.2026) wurde keine neue eigenständige Pressemitteilung von FRoSTA gefunden; der nächste reguläre Berichtstermin (Jahres-/H2-Bericht 2026) wird laut Quartr-Kalender erst für den 11.02.2027 erwartet.
+- Im Berichtszeitraum (14.–21.12.2026) wurde keine neue eigenständige Pressemitteilung von FRoSTA gefunden; der nächste reguläre Berichtstermin (Jahres-/H2-Bericht 2026) wird laut Quartr-Kalender erst für den 11.02.2027 erwartet.
 - Die "FRoSTA Cornflakes Stäbchen" werden weiterhin als "Produkt des Jahres 2026" beworben (lebensmittelpraxis.de, Anzeige/Sonderveröffentlichung); ein konkretes Datum innerhalb des Berichtszeitraums ließ sich nicht verifizieren.
 - Keine neuen Hinweise auf eine Übernahme oder einen neuen Großinvestor im Berichtszeitraum.
 
@@ -22,10 +22,10 @@ _Aktualisiert: 17.12.2026 | Zeitraum: 10.12.2026 – 17.12.2026_
 - Keine neuen Hinweise auf strukturelle Personalveränderungen im Vorstand im aktuellen Berichtszeitraum.
 
 ## Finanzielles
-- H1 2026 (laut Drittanbieter-Zusammenfassung Quartr, berichtet 13.07.2026 bzw. zusammengefasst 27.08.2026): Umsatz rund 368 Mio. EUR (+11,7% ggü. Vorjahr); Nettogewinn 18,2 Mio. EUR, Nettomarge 4,9%. Gesamtjahresprognose 2026 laut dieser Quelle: Umsatzwachstum 9–17%.
+- H1 2026 (laut Drittanbieter-Zusammenfassung Quartr, berichtet 13.07.2026 bzw. zusammengefasst 27.08.2026): Umsatz rund 368 Mio. EUR (+11,7% ggü. Vorjahr); Nettogewinn 18,2 Mio. EUR, Nettomarge 4,9%. Gesamtjahresprognose 2026 laut dieser Quelle: Umsatzwachstum 9–17%. Eine weitere Drittquelle (Webull) nennt für H1 2026 einen abweichenden Umsatz von 351,7 Mio. EUR; die Diskrepanz ließ sich in dieser Recherche nicht auflösen.
 - Gesamtjahr 2025 (zur Einordnung): Umsatz +6,8% auf 682 Mio. EUR, getragen vor allem von der Marke FRoSTA (+15,7% auf 386 Mio. EUR); höhere Kosten und Investitionen belasteten jedoch Ergebnis und Marge.
 - Ausblick Gesamtjahr 2026: Die Quellen widersprechen sich weiterhin – die ursprüngliche Vorstandsprognose (Februar 2026) nennt ein Umsatzwachstum von 4–9% und einen Konzernjahresüberschuss zwischen 4–8% vom Umsatz, während die Quartr-Zusammenfassung des H1-Berichts ein höheres Umsatzwachstum von 9–17% nennt. Welche Prognose aktuell gültig ist, lässt sich aus den verfügbaren Quellen nicht sicher ableiten.
-- Nächster Berichtstermin laut Quartr-Finanzkalender: H2/Jahresbericht 2026 am 11.02.2027.
+- Nächster Berichtstermin laut Quartr-Finanzkalender: H2/Jahresbericht 2026 am 11.02.2027. Im aktuellen Berichtszeitraum wurden keine neuen Quartals- oder Zwischenzahlen veröffentlicht.
 - Laut Portfolio-Daten wurden für die Position bislang keine Dividenden vereinnahmt; konkrete aktuelle KGV-/KBV-Kennzahlen sowie eine Dividendenrendite für die FRoSTA-Aktie insgesamt wurden in der Recherche nicht gefunden.
 
 ## Strategie & Ausblick
@@ -45,3 +45,4 @@ _Aktualisiert: 17.12.2026 | Zeitraum: 10.12.2026 – 17.12.2026_
 - [FRoSTA – Operating Figures (Investor Relations) – frosta-ag.com](https://www.frosta-ag.com/en/investor-relations/facts-and-figures/)
 - [FRoSTA Aktiengesellschaft (FRA:NLM) – stockanalysis.com](https://stockanalysis.com/quote/fra/NLM/financials/metrics)
 - [FRoSTA AG – Parqet Assetprofil – app.parqet.com](https://app.parqet.com/en/assets/frosta-DE0006069008)
+- [FRoSTA (NLM.F) Stock Price – eulerpool.com](https://eulerpool.com/stock/DE0006069008)
