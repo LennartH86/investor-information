@@ -1,40 +1,44 @@
 # Quanta Services (PWR)
-_Aktualisiert: 18.12.2026 | Zeitraum: 11.12.2026 – 18.12.2026_
+_Updated: 21.12.2026 | Period: 14.12.2026 – 21.12.2026_
 
-## Portfolio-Analyse
-- **Position:** 2 Aktien
-- **Kaufkurs (Ø):** 540.63 EUR
-- **Aktueller Kurs:** 604.60 EUR
-- **Marktwert:** 1,209.20 EUR
-- **Unrealisierter G/V:** +127.94 EUR (+11.83%)
-- **Portfolioanteil:** 0.68%
-- **Dividenden erhalten:** 0.17 EUR
-- **Bewertung:** Quanta notiert nach der starken Q3-Zahlen-Rally bei einem für Infrastrukturdienstleister hohen KGV (2026e non-GAAP EPS 17.90-18.30 USD, entspricht einem KGV von rund 35 beim aktuellen Kurs), getragen von Rekordauftragsbestand und Datacenter/Elektrifizierungs-Boom. Die Dividendenrendite ist mit Blick auf das Wachstumsprofil zu vernachlässigen. Angesichts des Rekord-Backlogs von 63,7 Mrd. USD und der angehobenen Guidance erscheint Halten/leichtes Aufstocken sinnvoll, trotz ambitionierter Bewertung.
+## Portfolio Analysis
+- **Position:** 2 shares
+- **Avg. purchase price:** 540.63 EUR
+- **Current price:** 616.40 EUR
+- **Market value:** 1232.80 EUR
+- **Unrealized gain/loss:** +151.54 EUR (+14.02%)
+- **Portfolio weight:** 0.68%
+- **Dividends received:** 0.17 EUR
+- **Assessment:** Quanta continues to trade at a premium valuation (2026e non-GAAP EPS guidance of 17.90-18.30 USD implies a P/E in the mid-30s at the current price), reflecting the record 63.7 bn USD backlog and the ongoing electrification/data-center buildout. The dividend yield remains negligible and is not a relevant factor for this position. With the position already up more than 14% since purchase and no new negative catalysts this week, holding (or a small add on weakness) still looks reasonable given the structurally growing addressable market, though the rich multiple leaves limited margin for disappointment.
 
-## Aktuelle Meldungen
-- Q3 2026 Ergebnisse (29.10.2026): Umsatz von 12,01 Mrd. USD (Vorjahr 7,63 Mrd. USD), GAAP-Gewinn je Aktie 4,55 USD, bereinigtes EPS 6,06 USD (Konsens deutlich übertroffen).
-- Rekord-Gesamtauftragsbestand (Backlog) von 63,7 Mrd. USD, Remaining Performance Obligations (RPO) von 41,8 Mrd. USD.
-- Elektro-Infrastruktursegment (81,6% des Quartalsumsatzes) wuchs um 58,8% auf 9,80 Mrd. USD; Underground-Utility-Segment wuchs um 51,8% auf 2,22 Mrd. USD.
-- Aktie stieg nach Zahlenvorlage um rund 5,1% auf ca. 639 USD.
-- UBS Global Industrials and Transportation Conference (02.12.2026): adressierbares Utility-Budget wird nun auf 80-90 Mrd. USD (von zuvor ~50 Mrd. USD) innerhalb eines 100-Mrd.-USD-Marktes geschätzt.
+## Current News
+- No new company-specific press release was identified for the 14.12.2026–21.12.2026 window; the most recent hard catalysts remain the Q3 2026 earnings release (29.10.2026) and the UBS Global Industrials and Transportation Conference (02.12.2026) commentary, which continue to be cited in current market coverage.
+- At the UBS conference, management reiterated that the addressable utility budget is now estimated at 80-90 bn USD (up from ~50 bn USD) within a roughly 100 bn USD total market, and noted self-performed work at 85-90% of the business alongside a persistently tight craft-labor market.
+- Stock data trackers (e.g., Fintel) show a market capitalization of roughly 93.5 bn USD and a trailing P/E near 70, though some fields on third-party sites remain incomplete/unverified.
+- Next scheduled ex-dividend date is noted as 04.01.2027; Q4/full-year 2026 results are expected in February 2027.
 
 ## Management
-- CEO Earl C. "Duke" Austin Jr. betonte auf der UBS-Konferenz (Anfang Dezember), dass die Datacenter-Nachfrage so hoch sei, dass selbst eine leichte Verlangsamung keinen nennenswerten Effekt hätte; er rechnet mit vereinzelten Projekt-"Hickups", sieht aber keine strukturelle Abschwächung nach den Midterms.
-- CFO ist Jayshree Desai.
+- CEO Earl C. "Duke" Austin Jr. has continued to emphasize in recent public appearances (UBS conference, NYSE Floor Talk, Bernstein Strategic Decisions conference) that data-center and grid-modernization demand remains structurally strong, with the buildout expected to run "well past 2030" and limited sensitivity to short-term political or macro swings.
+- Austin has repeatedly pointed to tight craft labor as a competitive advantage for Quanta given its scale and self-perform capability.
+- CFO Jayshree Desai remains in place; no management changes were identified in this period.
 
-## Finanzielles
-- 2026-Guidance angehoben: Umsatz nun 41,3-41,6 Mrd. USD (zuvor 39,3-39,7 Mrd. USD), Nettogewinn 1,92-1,98 Mrd. USD, non-GAAP EPS 17,90-18,30 USD (zuvor 16,45-16,95 USD).
-- Bereinigtes EBITDA in Q3 bei 1,4 Mrd. USD, freier Cashflow 1,2 Mrd. USD.
-- Im August 2026 wurden Senior Notes im Volumen von 2,00 Mrd. USD begeben, u.a. zur Finanzierung der Akquisitionsstrategie.
+## Financials
+- 2026 guidance (raised with Q3 results) remains: revenue of 41.3-41.6 bn USD, net income of 1.92-1.98 bn USD, non-GAAP EPS of 17.90-18.30 USD.
+- Q3 2026 adjusted EBITDA was approximately 1.4 bn USD, with free cash flow of about 1.2 bn USD.
+- Capital allocation priorities stated by management: maintaining an investment-grade balance sheet with leverage targeted at 1.5x-2.0x, continued M&A, and selective share repurchases.
+- A previously announced 500-700 mn USD multi-year organic investment in high-voltage transformer manufacturing remains part of the capacity-expansion plan.
 
-## Strategie & Ausblick
-- Fortgesetzte Übernahmestrategie: 2026 bislang fünf Akquisitionen (u.a. Phalcon, Enerfab, Percheron, PSD) für insgesamt rund 1,8 Mrd. USD, die 1,2-1,4 Mrd. USD Zusatzumsatz und 120-140 Mio. USD EBITDA beisteuern sollen.
-- Strategischer Fokus bleibt auf Elektrifizierung, Netzausbau und Datacenter-Infrastruktur als Haupttreiber des Wachstums.
-- Management sieht weiterhin zweistelliges Wachstum bei Umsatz, Nettogewinn und bereinigtem EBITDA für 2026.
+## Strategy & Outlook
+- M&A remains a core growth lever: five acquisitions completed in the first nine months of 2026 (including Phalcon, Enerfab, Percheron and PSD) for roughly 1.8-1.24 bn USD combined upfront consideration (sources vary on the exact figure), expected to contribute 1.2-1.4 bn USD of incremental revenue and 120-140 mn USD of adjusted EBITDA.
+- Strategic focus continues to center on electrification, grid modernization/renewables interconnection, and data-center infrastructure buildout as the primary multi-year growth drivers.
+- Management continues to guide to double-digit growth in revenue, net income and adjusted EBITDA for 2026, with commentary suggesting the current demand cycle extends well beyond the near term.
 
-## Quellen
+## Sources
 - [Quanta Services Reports Third Quarter 2026 Results (Morningstar/PR Newswire)](https://www.morningstar.com/news/pr-newswire/20261029da84216/quanta-services-reports-third-quarter-2026-results)
 - [PWR Q3 Earnings Beat on Electric Strength, 2026 View Raised (Zacks)](https://www.zacks.com/stock/news/3018963/pwr-q3-earnings-beat-on-electric-strength-2026-view-raised-stock-up)
 - [Quanta CEO: Midterms Won't Change Data Center Buildout Trajectory (T&D World)](https://www.tdworld.com/utility-business/news/55424750/quanta-ceo-midterms-wont-change-data-center-buildout-trajectory)
 - [Can Quanta's Acquisition Spree Unlock Another Growth Gear in 2026? (Zacks)](https://www.zacks.com/stock/news/2992057/can-quantas-acquisition-spree-unlock-another-growth-gear-in-2026)
 - [Quanta Services (PWR) UBS Global Industrials and Transportation Conference 2026 Summary (Quartr)](https://quartr.com/events/quanta-services-inc-pwr-ubs-global-industrials-and-transportation-conference-2026_33dJTimG)
+- [Quanta Services CEO Says the Buildout Runs "Well Past 2030." Here's What That Means for PWR in 2026 (TIKR)](https://www.tikr.com/blog/quanta-services-ceo-says-the-buildout-runs-well-past-2030-heres-what-that-means-for-pwr-in-2026)
+- [Quanta Services at Bernstein Conference: Strategic Growth Insights (Investing.com)](https://ng.investing.com/news/transcripts/quanta-services-at-bernstein-conference-strategic-growth-insights-93CH-1941066)
+- [fintel.io - PWR](https://fintel.io/s/us/PWR)
