@@ -1,52 +1,43 @@
 # BASF (BAS.DE)
-_Aktualisiert: 19.12.2026 | Zeitraum: 12.12.2026 – 19.12.2026_
+_Aktualisiert: 23.12.2026 | Zeitraum: 16.12.2026 – 23.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 50 Aktien
 - **Kaufkurs (Ø):** 44,25 EUR
-- **Aktueller Kurs:** 49,15 EUR
-- **Marktwert:** 2.457,50 EUR
-- **Unrealisierter G/V:** +229,66 EUR (+10,31%)
-- **Portfolioanteil:** 1,36%
+- **Aktueller Kurs:** 49,71 EUR
+- **Marktwert:** 2.485,50 EUR
+- **Unrealisierter G/V:** +257,66 EUR (+11,57%)
+- **Portfolioanteil:** 1,37%
 - **Dividenden erhalten:** 165,66 EUR
-- **Bewertung:** Die Position liegt mit +10,31% deutlich im Plus, gestützt durch zwei Prognoseanhebungen im Jahresverlauf 2026 (zuletzt auf 6,9–7,7 Mrd. EUR EBITDA vor Sondereinflüssen) und eine von Analysten unterschiedlich beurteilte Bewertung (Morgan Stanley senkte auf "Equal Weight"/53,50 EUR, RBC startete mit "Outperform"/62 EUR). Bei einer zugesagten Mindestdividende von 2,25 EUR je Aktie ergibt sich zum aktuellen Kurs eine Rendite von rund 4,6%, was die Position für einkommensorientierte Anleger attraktiv hält. Angesichts der gescheiterten Evonik-Übernahme, laufender Portfoliobereinigung (Verkäufe Mining/Silikate, Zukauf AgBiTech) und der soliden operativen Entwicklung erscheint ein Halten der Position derzeit sinnvoll; eine Aufstockung könnte bei Kursschwäche in Betracht gezogen werden, ein aktiver Reduzierungsbedarf besteht nicht.
+- **Bewertung:** Der Kurs ist gegenüber der Vorwoche (49,15 EUR) weiter auf 49,71 EUR gestiegen, die Position liegt damit mit +11,57% klar im Plus. Bei der zugesagten Mindestdividende von 2,25 EUR je Aktie ergibt sich eine Rendite von rund 4,5%; die mehrfach angehobene EBITDA-Prognose 2026 (zuletzt 7,4–7,8 Mrd. EUR, offiziell bestätigt im Q3-Bericht vom 28.10.2026) sowie das wiederholte CDP-"Leadership"-Rating stützen das Bild solider operativer Entwicklung. Da gleichzeitig unbestätigte Presseberichte auf ein Scheitern des Verkaufs des Silikatgeschäfts an PQ hindeuten, erscheint ein Halten der Position weiterhin angemessen; eine Aufstockung könnte bei Kursrücksetzern erwogen werden, aktiver Reduzierungsbedarf besteht nicht.
 
 ## Aktuelle Meldungen
-- BASF erhält im CDP-Reporting (Klima/Umwelt) erneut die höchste "Leadership"-Einstufung und zählt laut CDP zu den weltweit führenden Unternehmen (Meldung vom 9.12.2026).
-- Morgan Stanley stufte die Aktie am 1.12.2026 von "Overweight" auf "Equal Weight" herab und senkte das Kursziel auf 53,50 EUR.
-- RBC nahm die Coverage am 8.12.2026 neu mit "Outperform" und einem Kursziel von 62 EUR auf.
-- BASF und Aether Industries gründen (Meldung vom 4.12.2026) ein Joint Venture in Indien zur Herstellung von Lichtstabilisatoren für Kunststoffe; Aether hält 50,1%, BASF 49,9%.
-- BASF hat die Sondierungsgespräche zu einer möglichen Übernahme von Evonik beendet (19.11.2026) und hält stattdessen am laufenden Aktienrückkaufprogramm sowie an einer Mindestdividende von 2,25 EUR je Aktie fest.
+- Ein Aktien-Newsticker (aktiencheck.de, Datum im Berichtszeitraum unklar) berichtet, der bereits im Mai 2026 vereinbarte Verkauf des Natriumsilikatgeschäfts (inkl. Standort Düsseldorf/Holthausen) an PQ sei geplatzt; eine offizielle Bestätigung von BASF oder PQ liegt dazu nicht vor, die Meldung bleibt daher unverifiziert.
+- Für den konkreten Berichtszeitraum (16.–23.12.2026) wurden keine neuen offiziellen BASF-Pressemitteilungen gefunden; die jüngste offizielle Meldung stammt weiterhin vom 9.12.2026 (CDP-Leadership-Status, bereits in der Vorwoche gemeldet).
+- Die zuletzt gemeldeten Analysten-Einstufungen bleiben unverändert aktuell: Morgan Stanley "Equal Weight" (Kursziel 53,50 EUR, 1.12.2026), RBC "Outperform" (Kursziel 62 EUR, 8.12.2026).
 
 ## Management
-- CEO Dr. Markus Kamieth ist seit 1. Januar 2026 Vorsitzender des europäischen Chemieverbands Cefic.
-- Im Interview mit chinesischen Medien (Anfang März 2026) bezeichnete Kamieth die verstärkte Ausrichtung auf China als "richtige Entscheidung"; der China-Umsatzanteil liegt aktuell bei rund 13% und soll mit dem Hochlauf des Standorts Zhanjiang auf 15–20% steigen.
-- Kamieth betont wiederholt (u. a. in Rheinpfalz-Interviews), dass Ludwigshafen trotz hoher Investitionen in China das Herz des Konzerns bleibt und dort weiterhin am stärksten investiert wird.
-- Er kündigte an, nicht zum Kerngeschäft zählende Bereiche – etwa Teile des Agrargeschäfts – mittelfristig abzutrennen oder zu veräußern.
-- Zu Jahresbeginn beschrieb Kamieth das Marktumfeld als das schwierigste seit 25 Jahren, verbunden mit Restrukturierungen bei gleichzeitig hohen Investitionen in neue Projekte.
+- Keine neuen Management-Meldungen im Berichtszeitraum; CEO Dr. Markus Kamieth bleibt seit 1.1.2026 Vorsitzender des europäischen Chemieverbands Cefic und hält an der im Jahresverlauf kommunizierten China-/Ludwigshafen-Doppelstrategie fest.
 
 ## Finanzielles
-- **Q1 2026:** Umsatz 16,02 Mrd. EUR (Vorjahr: 16,51 Mrd. EUR); EBITDA 2.186 Mio. EUR (Vorjahr: 2.070 Mio. EUR) bei Sondereinflüssen von −170 Mio. EUR; bereinigtes EBITDA 2,356 Mrd. EUR (−140 Mio. EUR ggü. Vorjahr); Ergebnis je Aktie 1,06 EUR (Vorjahr: 0,91 EUR).
-- **Q2 2026 (vorläufig):** Umsatz +16% auf 17,2 Mrd. EUR (Vorjahr: 14,8 Mrd. EUR); EBITDA vor Sondereinflüssen voraussichtlich 2,4 Mrd. EUR, deutlich über dem Analystenkonsens von rund 2,1 Mrd. EUR.
-- Nach dem starken Q2 hob BASF die Jahresprognose 2026 an: erwartetes EBITDA vor Sondereinflüssen nun 6,9–7,7 Mrd. EUR (Gesamtjahr).
-- Unbestätigter Medienbericht (Datum unklar) zu einem besser als erwarteten dritten Quartal mit einer weiteren Prognoseanhebung auf 7,4–7,8 Mrd. EUR EBITDA vor Sondereinflüssen; diese Angabe konnte nicht mit einer offiziellen BASF-Quelle verifiziert werden.
-- Zugesagte Mindestdividende für das Geschäftsjahr: 2,25 EUR je Aktie, ergänzt durch ein laufendes Aktienrückkaufprogramm.
+- Bestätigung aus der offiziellen Q3-2026-Berichterstattung (28.10.2026): Umsatz rund 16,4 Mrd. EUR (ca. +2 Mrd. EUR ggü. Vorjahresquartal, u. a. getrieben durch +12% Preise und +2% Mengen); EBITDA vor Sondereinflüssen rund 1,6 Mrd. EUR (+15% ggü. Q3 2025).
+- Damit bestätigt sich die zuvor nur über einen unbestätigten Medienbericht bekannte Anhebung der Jahresprognose 2026 auf ein EBITDA vor Sondereinflüssen von 7,4–7,8 Mrd. EUR (zuvor 6,9–7,7 Mrd. EUR).
+- Zugesagte Mindestdividende unverändert bei 2,25 EUR je Aktie; ergänzendes Aktienrückkaufprogramm läuft weiter.
+- Keine neuen Finanzkennzahlen speziell für den Zeitraum 16.–23.12.2026 gefunden.
 
 ## Strategie & Ausblick
-- Fortsetzung der "Winning Ways"-Strategie mit Fokus auf Kostensenkungen, Portfoliobereinigung und Kapitaldisziplin.
-- Verkauf des Mining-Solutions-Geschäfts an SNF (Vereinbarung vom 12.11.2026) sowie des Silikatgeschäfts inkl. Standort Düsseldorf/Holthausen an PQ (Mai 2026) als Teil der Portfolio-Straffung.
-- Abschluss der Übernahme von AgBiTech (Biocontrol/biologischer Pflanzenschutz) zum 31.3.2026, mit Fokus auf den Ausbau des Angebots für Landwirte in Brasilien.
-- Nach dem Ende der Evonik-Gespräche konzentriert sich BASF auf organisches Wachstum, Kapitalrückführung an Aktionäre (Dividende, Rückkäufe) statt auf eine Großfusion in der deutschen Chemieindustrie.
-- Ausbau des Engagements in China über den Standort Zhanjiang bei gleichzeitig weiterhin hohem Investitionsniveau in Ludwigshafen.
+- Fortführung der "Winning Ways"-Strategie (Kostensenkung, Portfoliobereinigung, Kapitaldisziplin); laut Strategie-Update vom 24.11.2026 wurde der Verkauf des Coatings-Geschäfts an Carlyle Ende Juni 2026 abgeschlossen, das frühere Geschäft (vormals ECMS) firmiert seit September 2026 unter der neuen Marke "Metivo".
+- Unklarer Status des Silikat-Deals mit PQ (laut unbestätigtem Bericht geplatzt) wäre – sollte er sich bestätigen – ein Rückschlag für die laufende Portfoliobereinigung; dies sollte in der kommenden Woche weiterverfolgt werden.
+- Nach dem Ende der Evonik-Sondierungsgespräche (19.11.2026) bleibt der Fokus auf organischem Wachstum und Kapitalrückführung an Aktionäre statt auf einer Großfusion.
+- Weiterer Ausbau des China-Geschäfts über den Standort Zhanjiang bei unverändert hohem Investitionsniveau in Ludwigshafen.
 
 ## Quellen
 - [Business & Financial News | 9. Dezember 2026 (CDP-Leadership)](https://www.basf.com/global/de/media/news-releases/2026/12/p210-26)
-- [Wirtschaftspresse | 24. November 2026 (Winning Ways)](https://www.basf.com/global/de/media/news-releases/2026/11/p-26-200)
+- [Wirtschaftspresse | 24. November 2026 (Winning Ways, Carlyle-Abschluss, Metivo)](https://www.basf.com/global/de/media/news-releases/2026/11/p-26-200)
+- [Trade News | October 28, 2026 (Q3-Ergebnisse, Prognoseanhebung 7,4–7,8 Mrd. EUR)](https://www.basf.com/jp/en/media/news-releases/asia-pacific/2026/10/apac-26-120)
+- [BASF News aktuell (aktiencheck.de) – Hinweis auf geplatzten PQ-Silikat-Deal](https://aktiencheck.de/artikel/basf-news-aktuell)
+- [White & Case advises PQ on acquisition of BASF's silicates business (Mai 2026, ursprüngliche Vereinbarung)](https://www.whitecase.com/news/press-release/white-case-advises-pq-acquisition-basfs-silicates-business)
 - [Interview: BASF CEO says doubling down on China "right decision"](https://www.thestar.com.my/news/world/2026/03/04/interview-basf-ceo-says-doubling-down-on-china-right-decision)
 - [RHEINPFALZ Interview: BASF-Chef Kamieth – "Wir lassen uns nicht unter Zeitdruck setzen"](https://www.rheinpfalz.de/wirtschaft_artikel,-basf-chef-kamieth-wir-lassen-uns-nicht-unter-zeitdruck-setzen-_arid,5786317.html)
-- [BASF übertrifft Analystenschätzungen und hebt Jahresprognose an (chemie.de)](https://www.chemie.de/news/1189278/basf-uebertrifft-analystenschaetzungen-und-hebt-jahresprognose-an.html)
-- [BASF Aktie: Nettoergebnis steigt auf 927 Millionen (Q1 2026, boerse-express.com)](https://www.boerse-express.com/news/articles/basf-aktie-nettoergebnis-steigt-auf-927-millionen-909829)
-- [BASF completes acquisition of AgBiTech (chemanager-online.com)](https://chemanager-online.com/en/news/basf-completes-acquisition-of-agbitech)
-- [White & Case advises PQ on acquisition of BASF's silicates business](https://www.whitecase.com/news/press-release/white-case-advises-pq-acquisition-basfs-silicates-business)
 - [BASF and Evonik merger talks (chemanager-online.com, 27.09.2026)](https://chemanager-online.com/en/news/basf-and-evonik-in-merger-talks)
 - [Latest information on a possible combination of BASF and Evonik (basf.com)](https://www.basf.com/global/en/evonik)
