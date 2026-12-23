@@ -1,15 +1,15 @@
 # Merck KGaA (MRK.DE)
-_Aktualisiert: 19.12.2026 | Zeitraum: 12.12.2026 – 19.12.2026_
+_Aktualisiert: 23.12.2026 | Zeitraum: 16.12.2026 – 23.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 27 Aktien
 - **Kaufkurs (Ø):** 102,97 EUR
-- **Aktueller Kurs:** 154,10 EUR
-- **Marktwert:** 4.160,70 EUR
-- **Unrealisierter G/V:** +1.362,65 EUR (+48,70%)
-- **Portfolioanteil:** 2,31%
+- **Aktueller Kurs:** 152,80 EUR
+- **Marktwert:** 4.125,60 EUR
+- **Unrealisierter G/V:** +1.327,55 EUR (+47,45%)
+- **Portfolioanteil:** 2,28%
 - **Dividenden erhalten:** 154,74 EUR
-- **Bewertung:** Die Position bleibt sehr stark: Der Kurs liegt rund 49% über dem Einstandskurs, getrieben von drei Prognoseanhebungen im Jahresverlauf 2026 und dem erfolgreichen Abschluss der milliardenschweren Bio-Techne- und Rapid-Micro-Biosystems-Übernahmen Anfang Dezember. Risiken bleiben der hohe Integrationsaufwand mehrerer gleichzeitiger Großzukäufe sowie die laufende CEO-Nachfolge; angesichts des intakten Wachstumsmomentums und der soliden operativen Entwicklung erscheint ein Halten der Position weiterhin sinnvoll, eine weitere Aufstockung sollte wegen der bereits deutlich gestiegenen Bewertung eher selektiv erfolgen. EN summary: The position continues to perform strongly (+48.70%), supported by three upward guidance revisions in 2026 and the closed Bio-Techne/Rapid Micro Biosystems deals; integration risk from multiple simultaneous large acquisitions remains the key watch item, favoring "hold" over aggressive adding at current levels.
+- **Bewertung:** Die Position bleibt sehr stark (+47,45% zum Einstandskurs), der Kurs hat sich gegenüber der Vorwoche leicht abgekühlt (154,10 → 152,80 EUR), nachdem der Bio-Techne-Deal Anfang Dezember vollzogen wurde. Getrieben von drei Prognoseanhebungen im Jahresverlauf 2026 und den abgeschlossenen Großübernahmen (Bio-Techne, Rapid Micro Biosystems, SpringWorks) bleibt das operative Momentum intakt; Risiken liegen im hohen Integrationsaufwand mehrerer gleichzeitiger Zukäufe sowie der laufenden CEO-Nachfolge unter Kai Beckmann. Ein Halten der Position erscheint weiterhin sinnvoll, eine weitere Aufstockung sollte wegen der bereits deutlich gestiegenen Bewertung eher selektiv erfolgen. EN summary: The position remains strong (+47.45%) though the share price eased slightly over the past week following the completed Bio-Techne close; integration risk from multiple simultaneous large acquisitions remains the key watch item, favoring "hold" over aggressive adding at current levels.
 
 ## Aktuelle Meldungen
 - 09.12.2026: Merck KGaA schließt die Übernahme von Rapid Micro Biosystems ab, einem Anbieter automatisierter mikrobiologischer Qualitätskontrolllösungen für die Life-Science-Sparte.
@@ -18,6 +18,7 @@ _Aktualisiert: 19.12.2026 | Zeitraum: 12.12.2026 – 19.12.2026_
 - 01.12.2026: Vorstandsmitglied Khadija Ben Hammada verlässt den Executive Board des Konzerns, um sich außerhalb des Unternehmens neuen Aufgaben zu widmen.
 - 08.12.2026: Investor-Präsentation zu Strategie und Portfolioentwicklung (Quartr-Zusammenfassung).
 - Weiterhin anhängig: Verkauf des CDMO-Geschäfts (Life Science) an Lonza; die Übernahme von Silence Therapeutics soll im 1. Quartal 2027 abgeschlossen werden.
+- Keine wesentlichen neuen Meldungen in der aktuellen Berichtswoche (16.–23.12.2026) über die bereits erfassten Dezember-Ereignisse hinaus.
 
 ## Management
 - Seit 01.05.2026 ist Kai Beckmann (zuvor CEO der Sparte Electronics) neuer Vorsitzender des Executive Boards (CEO) von Merck KGaA; die Ablösung erfolgte planmäßig zur Hauptversammlung im April 2026.
