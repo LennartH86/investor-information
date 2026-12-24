@@ -1,19 +1,19 @@
 # LVMH - Louis Vuitton Moët Hennessy (MC.PA)
-_Aktualisiert: 20.12.2026 | Zeitraum: 13.12.2026 – 20.12.2026_
+_Aktualisiert: 24.12.2026 | Zeitraum: 17.12.2026 – 24.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 9 shares
 - **Kaufkurs (Ø):** 594.89 EUR
-- **Aktueller Kurs:** 366.70 EUR
-- **Marktwert:** 3,300.30 EUR
-- **Unrealisierter G/V:** -2,105.18 EUR (-38.95%)
+- **Aktueller Kurs:** 371.30 EUR
+- **Marktwert:** 3,341.70 EUR
+- **Unrealisierter G/V:** -2,063.78 EUR (-38.18%)
 - **Portfolioanteil:** 1.83%
 - **Dividenden erhalten:** 109.86 EUR
-- **Bewertung:** The share price kept falling this week (from ~379.55 EUR to 366.70 EUR, roughly -3.4%), pushing further below the ~376 EUR six-year low touched in early October 2026 and widening the unrealized loss to -38.95%. No reliable current P/E or P/B ratio could be sourced this week either; on the FY2025 dividend of 13.00 EUR/share the trailing yield at the current price would be roughly 3.5%, while the only confirmed 2026 cash return so far is the 5.50 EUR/share interim dividend (acompte) paid on 03.12.2026. With continued softness in Fashion & Leather Goods against a steadier Wines & Spirits/Watches & Jewelry base, the Louis Vuitton leadership transition still bedding in, and no new price-moving release found this week, Halten (hold) remains the reasonable stance pending the FY2026 report (provisionally 28.01.2027); the now even lower entry price makes a small, valuation-driven Aufstocken defensible for a patient long-term investor, but is not the base case.
+- **Bewertung:** The share price bounced slightly this week (from ~366.70 EUR to 371.30 EUR, roughly +1.3%), trimming the unrealized loss a touch to -38.18% but still deep in the red versus the 594.89 EUR average entry. No reliable current P/E or P/B ratio could be sourced this week either; on the FY2025 dividend of 13.00 EUR/share the trailing yield at the current price is still roughly 3.5%, while the only confirmed 2026 cash return remains the 5.50 EUR/share interim dividend (acompte) paid on 03.12.2026. With Fashion & Leather Goods still the weak link against a steadier Wines & Spirits/Watches & Jewelry base, the Louis Vuitton leadership handover not yet in effect (01.01.2027), and no new price-moving release found this week, Halten (hold) remains the reasonable stance pending the FY2026 report (provisionally 28.01.2027); the depressed entry level still makes a small, valuation-driven Aufstocken defensible for a patient long-term investor, but is not the base case.
 
 ## Aktuelle Meldungen
-- No new LVMH-specific press release or market-moving announcement was identified for this reporting window (13.12.2026 – 20.12.2026); the LVMH news page's most recent dated items remain design/marketing news (Dior x Rimowa collaboration, Louis Vuitton "Series 3" campaign, Kenzo Spring-Summer 2027 collection, Louis Vuitton Men Spring-Summer 2027 show).
-- The share price continued its multi-week decline, moving from roughly 379.55 EUR to 366.70 EUR (-3.4%) over the period, extending the pattern of weakness seen since the shares first touched a six-year low of ~376 EUR on 02.10.2026 — a level now clearly breached to the downside.
+- No new LVMH-specific press release or market-moving announcement was identified for this reporting window (17.12.2026 – 24.12.2026); the LVMH news page's most recent dated items remain design/marketing news (Dior x Rimowa collaboration, Louis Vuitton "Series 3" campaign).
+- The share price ticked up over the period, from roughly 366.70 EUR to 371.30 EUR (+1.3%), a modest stabilization after the multi-week decline that had pushed shares to a six-year low of ~376 EUR in early October 2026 and below it in subsequent weeks.
 - The Louis Vuitton leadership change announced 30.11.2026 remains the dominant recent corporate story: Damien Bertrand becomes CEO of Louis Vuitton effective 01.01.2027, with Pietro Beccari retaining the Président/Chairman role at Louis Vuitton while focusing on leading the broader LVMH Fashion Group.
 - Still unconfirmed via secondary sources only (LinkedIn): Gonzague de Pirey reportedly becomes Chief Digital & Innovation Officer effective 01.01.2027; not verified on LVMH's own channels this week either.
 - No new quarterly update in this period; the last confirmed operating release remains the nine-month (9M 2026) publication of 12.10.2026. The next scheduled release is the FY2026 report, provisionally set for 28.01.2027 (not yet officially confirmed by LVMH).
@@ -33,7 +33,7 @@ _Aktualisiert: 20.12.2026 | Zeitraum: 13.12.2026 – 20.12.2026_
 - Q1 2026 results (published 13.04.2026): revenue of about 19.1 Mrd. EUR, +1% organic but down ~6% reported year-on-year, missing market expectations amid an environment impacted by the Middle East conflict.
 - FY2025 baseline (published 27.01.2026, for comparison): full-year revenue of 80.8 Mrd. EUR, profit from recurring operations of 17.8 Mrd. EUR, operating margin ~22%, proposed FY2025 dividend of 13.00 EUR/share.
 - Confirmed 2026 cash return to date: interim dividend (acompte sur dividende) of 5.50 EUR/share, paid 03.12.2026.
-- No reliable current P/E or P/B figures were available again this week; at the current price of 366.70 EUR the shares trade about 38.95% below the average purchase price of 594.89 EUR, and now below the 02.10.2026 six-year low of ~376 EUR.
+- No reliable current P/E or P/B figures were available again this week; at the current price of 371.30 EUR the shares trade about 38.18% below the average purchase price of 594.89 EUR, still below the 02.10.2026 six-year low of ~376 EUR.
 
 ## Strategie & Ausblick
 - The Louis Vuitton leadership change (Bertrand taking over day-to-day operations from Beccari as of 01.01.2027) signals LVMH responding to persistent weakness in its core Fashion & Leather Goods segment, with pressure to return the flagship maison to growth, particularly in China.
