@@ -1,51 +1,49 @@
 # Allianz (ALV)
-_Aktualisiert: 21.12.2026 | Zeitraum: 14.12.2026 – 21.12.2026_
+_Aktualisiert: 25.12.2026 | Zeitraum: 18.12.2026 – 25.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 6 Aktien
 - **Kaufkurs (Ø):** 367,45 EUR
-- **Aktueller Kurs:** 462,00 EUR
-- **Marktwert:** 2772,00 EUR
-- **Unrealisierter G/V:** +551,99 EUR (+24,86%)
-- **Portfolioanteil:** 1,54%
-- **Dividenden erhalten:** 75,54 EUR
-- **Bewertung:** Der Kurs ist im Berichtszeitraum weiter gestiegen (462,00 EUR nach zuvor 449,90 EUR, ca. +2,7% in der Woche) und liegt nun rund 25% über dem Kaufkurs von 367,45 EUR. Belastbare aktuelle KGV-/KBV-Werte ließen sich über die Recherche weiterhin nicht ermitteln; das fundamentale Bild bleibt aber unverändert solide: Rekord-Neunmonatsergebnis 2026 (14,1 Mrd. EUR operatives Ergebnis, +7,8%), eine auf rund 18,6 Mrd. EUR angehobene Jahresprognose, eine annualisierte Core-RoE von rund 20% sowie ein bereits vollständig umgesetztes Aktienrückkaufprogramm über 2,5 Mrd. EUR. Spezifische neue Pressemeldungen für die Woche 14.–21.12.2026 wurden in der Recherche nicht gefunden; die bekannten Treiber (Vorstandsumbau, laufende M&A-Aktivität in Asien/Europa, starke Kapitalausstattung) bleiben maßgeblich. Angesichts stabiler Fundamentaldaten, laufender Dividendenzahlungen und einer klar positiven Kursentwicklung erscheint ein Halten der Position weiterhin sinnvoll; für einen aktiven Nachkauf fehlt nach dem jüngsten Kursanstieg ein klarer Anlass, ein Reduzieren ist angesichts des intakten fundamentalen Bilds ebenfalls nicht indiziert.
+- **Aktueller Kurs:** 482,60 EUR
+- **Marktwert:** 2895,60 EUR
+- **Unrealisierter G/V:** +675,59 EUR (+30,43%)
+- **Portfolioanteil:** 1,59%
+- **Dividenden erhalten:** 0 EUR
+- **Bewertung:** Die Position notiert mit +30,43% deutlich im Plus seit dem Erstkauf im Dezember 2025, gestützt durch Rekordquartale (operatives Ergebnis 9M 2026 bei 14,1 Mrd. EUR, Zielband für das Gesamtjahr auf bis zu ca. 18,6 Mrd. EUR angehoben) und einen abgeschlossenen Aktienrückkauf von 2,5 Mrd. EUR. Angesichts der starken operativen Dynamik, laufender Zukäufe (u. a. Caravela, Amprion-Beteiligung, Beteiligung an National Bank of Greece) und eines intakten Wachstumstrends erscheint ein Halten bzw. moderates Aufstocken bei Rücksetzern sinnvoll; für eine Reduzierung gibt es aktuell keine fundamentalen Anzeichen.
 
 ## Aktuelle Meldungen
-- Für den engeren Berichtszeitraum (14.–21.12.2026) wurde in der Recherche keine neue, eigenständig datierte Allianz-Pressemitteilung gefunden; die jüngste bestätigte Unternehmensmeldung bleibt die Vorstandsänderung vom 10.12.2026 (siehe Management).
-- Kurz vor dem Berichtszeitraum (09.12.2026) veröffentlichte Allianz einen Bericht/Artikel zum "Allianz Climate Risk Award" zur Resilienz in einer wärmer werdenden Welt; thematisch ohne unmittelbaren Kurs- oder Geschäftsbezug.
-- Das Rekord-Neunmonatsergebnis vom 11./12.11.2026 bleibt die dominierende Finanzmeldung des laufenden Quartals; eine neue Pressemitteilung mit aktualisierten Finanzzahlen für die aktuelle Woche wurde nicht gefunden.
-- Die zum 31.12.2026 auslaufende Amtszeit von Vorstandsmitglied Günther Thallinger (Mitteilung vom 24.07.2026) fällt in den unmittelbar bevorstehenden Zeitraum; eine gesonderte Vollzugs- oder Nachfolgemeldung dazu wurde weiterhin nicht gefunden.
+- Allianz SE kündigte am 10.12.2026 Veränderungen im Vorstand an: Christopher Townsend (58) scheidet zum 1. Mai 2027 aus dem Vorstand aus, Holger Tewes-Kampelmann (51), derzeit CEO von Allianz Re, wird neuer Finanzvorstand (CFO) der Allianz SE.
+- Am 21.12.2026 gab Allianz Re die Gründung eines neuen Rückversicherungs-Syndikats bei Lloyd's bekannt ("Syndicate 1891").
+- Am 9.12.2026 erschien ein Bericht zur gewerblichen Versicherung ("Commercial Insurance Report").
+- Bereits im Juli 2026 wurde bekannt gegeben, dass das Vorstandsmandat von Günther Thallinger zum 31.12.2026 endet.
 
 ## Management
-- Mit Wirkung zum 10.12.2026 angekündigt: Holger Tewes-Kampelmann (bisher CEO Allianz Re) wird neuer CFO der Allianz SE.
-- Christopher Townsend verlässt laut derselben Mitteilung den Vorstand der Allianz SE zum 01.05.2027.
-- Günther Thallingers Vorstandsmandat endet laut Mitteilung vom 24.07.2026 zum 31.12.2026; der Vorstand durchläuft damit weiterhin einen spürbaren personellen Umbau.
-- CEO Oliver Bäte äußerte sich im bisherigen Jahresverlauf 2026 wiederholt in größeren Interviews (u. a. Semafor im Juli, Monocle, Börsen-Zeitung, Allianz-AGM-Rede im Mai) zu Risikomanagement, KI-Investitionen ("Baseline" statt Zusatz), Rekordergebnissen und europäischer Wettbewerbsfähigkeit; ein neues, auf den aktuellen Berichtszeitraum (14.–21.12.2026) datiertes Interview wurde erneut nicht gefunden.
+- Vorstandsumbau zum Jahreswechsel 2026/2027: Holger Tewes-Kampelmann übernimmt die CFO-Position, Christopher Townsend verlässt den Vorstand (wirksam Mai 2027), Günther Thallingers Mandat endet zum 31.12.2026.
+- CEO Oliver Bäte äußerte sich im Lauf des Jahres 2026 mehrfach öffentlich, u. a. in einem Interview mit Semafor (Juli 2026) zu zunehmenden, nicht mehr "seltenen" Disruptionsrisiken für Versicherer, sowie bei Monocle (Winterspiele Mailand) zu Europas Zukunftsfähigkeit und sozialen Sicherungssystemen.
+- Im Oktober 2026 wurden zudem die CEO-Bestellungen bei Allianz Partners und Allianz Direct bestätigt.
 
 ## Finanzielles
-- **Q3/9M 2026 (zuletzt veröffentlicht, 11./12.11.):** Operatives Ergebnis Q3 bei 4.709 Mio. EUR (+6,2%), für die ersten neun Monate bei 14.099 Mio. EUR (+7,8%); annualisierte Core-RoE von rund 20,1%; Combined Ratio Schaden/Unfall bei 91,9% (Vorjahr 91,3%).
-- Jahresausblick 2026 angehoben: oberes Ende der Zielspanne für das operative Ergebnis nun bei rund 18,6 Mrd. EUR (zuvor 16,4–18,4 Mrd. EUR).
-- Aktienrückkaufprogramm über bis zu 2,5 Mrd. EUR wurde laut Allianz bereits bis 22.09.2026 vollständig umgesetzt.
-- Keine neuen, über die bekannten Q3-Zahlen hinausgehenden Finanzkennzahlen für die laufende Berichtswoche (14.–21.12.2026) gefunden.
+- Q3/9M 2026: operatives Ergebnis von 14,1 Mrd. EUR für die ersten neun Monate; Q3-Ergebnis bei 4,7 Mrd. EUR (+6,2%). Die obere Spanne der Jahresprognose für das operative Ergebnis 2026 wurde auf rund 18,6 Mrd. EUR angehoben.
+- Der Aktienrückkauf von bis zu 2,5 Mrd. EUR wurde bereits am 22.09.2026 vollständig abgeschlossen.
+- Q2/6M 2026: operativer Rekordgewinn von 4,874 Mrd. EUR im zweiten Quartal, bei gleichzeitig rückläufigem Konzerngewinn infolge eines ausgelaufenen Sondereffekts.
+- Q1 2026: operatives Ergebnis von 4,517 Mrd. EUR (+6,6%), bereinigter Quartalsüberschuss der Anteilseigner stieg um 48,4% auf 3,785 Mrd. EUR.
 
 ## Strategie & Ausblick
-- Expansion in Asien: Übernahme von HSBC Life Singapore (Gesamtvolumen rund 2,0–2,1 Mrd. EUR/USD bzw. S$2,9 Mrd.) inkl. langfristiger Vertriebspartnerschaft mit HSBC Singapore; Abschluss der Transaktion wird für die erste Hälfte 2027 erwartet.
-- Allianz Global Investors hat die Übernahme von UOB Asset Management (UOBAM) vereinbart (Juli/August 2026) und erhöht damit das verwaltete Vermögen in Asien-Pazifik auf über 170 Mrd. EUR.
-- Weitere M&A-Aktivität laut aktueller Recherche: eine mögliche Übernahme der portugiesischen Versicherung Caravela für rund 150 Mio. EUR (Datierung unklar, über Börse Express berichtet) sowie eine im Oktober 2026 unterzeichnete Vereinbarung, wonach die National Bank of Greece eine 30%-Minderheitsbeteiligung an Allianz European Reliance erwirbt.
-- Bereits bekannte Zukäufe aus dem laufenden Jahr: AllianzGI/Talanx-Beteiligung am Stromnetzbetreiber Amprion; Beteiligung am europäischen Wachstumsfonds "Scaleup Europe Fund" (September 2026); Abschluss der Viridium-Übernahme (rund 3,5 Mrd. EUR) durch ein Konsortium mit Allianz-Beteiligung.
-- Fortgesetzte Portfoliostraffung: u. a. Verkauf der 51%-Beteiligung an Allianz Saudi Fransi an ADNIC sowie Verkauf der 49%-Beteiligung an CPIC Fund Management an Guotai Junan Securities.
+- Fortsetzung der Zukaufstrategie im Asset Management und Versicherungsgeschäft: u. a. Beteiligung an National Bank of Greece/Allianz European Reliance (Oktober 2026), geplante Übernahme des portugiesischen Versicherers Caravela für rund 150 Mio. EUR (noch vorbehaltlich regulatorischer Zustimmung), Beteiligung von Allianz Global Investors am deutschen Stromnetzbetreiber Amprion zusammen mit Talanx.
+- Engagement in Wachstumsfinanzierung: Beteiligung an einem europäischen Wachstumsfonds (September 2026) zur Stärkung privater Altersvorsorge und europäischer Innovationskraft.
+- Neues Rückversicherungs-Syndikat bei Lloyd's (Syndicate 1891) als Ausbau des Reinsurance-Geschäfts über Allianz Re.
+- Angehobene Gewinnprognose für 2026 signalisiert anhaltende operative Stärke und Zuversicht des Managements in den weiteren Jahresverlauf.
 
 ## Quellen
-- [Allianz SE gibt Veränderungen im Vorstand bekannt (Tewes-Kampelmann/Townsend, 10.12.2026)](https://www.allianz.com/de/mediencenter/news/medienmitteilungen/announcements/261210-allianz-se-gibt-veraenderungen-im-vorstand-bekannt.html)
-- [261210 Medienmitteilung – Allianz SE gibt Veränderungen im Vorstand bekannt (PDF)](https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/261210-medienmitteilung-allianz-se-gibt-veraenderungen-im-vorstand-bekannt.pdf)
-- [Allianz SE kündigt Veränderungen im Vorstand an (Thallinger, 24.07.2026)](https://www.allianz.com/de/mediencenter/news/medienmitteilungen/announcements/260724-allianz-se-veraenderungen-im-vorstand.html)
-- [Quartalsmitteilung: 3Q und 9M 2026 (DE)](https://www.allianz.com/de/mediencenter/news/medienmitteilungen/finanzen/261112-3q-2026-quartalsmitteilung.html)
-- [Allianz to acquire HSBC Life Singapore and enter a new long-term distribution partnership with HSBC Singapore](https://www.allianz.com/en/mediacenter/news/media-releases/financials/260724-allianz-to-acquire-hsbc-life-singapore-and-enter-a-new-long-term-distribution-partnership-with-hsbc-singapore.html)
-- [AllianzGI buys stake in German grid Amprion from Talanx](https://ap.allianzgi.com/en-ap/insights/press-releases/20260326-allianzgi-buys-stake-in-german-grid-amprion)
-- [Für private Vorsorge und Europas Innovationskraft: Allianz beteiligt sich an europäischem Wachstumsfonds](https://www.allianz.com/de/mediencenter/news/medienmitteilungen/260917-allianz-beteiligt-an-eurpaeischem-wachstumsfonds.html)
-- [Allianz Aktie: 150-Millionen-Deal mit Caravela (Börse Express)](https://www.boerse-express.com/news/articles/allianz-aktie-150-millionen-deal-mit-caravela-934932)
+- [Allianz SE gibt Veränderungen im Vorstand bekannt](https://www.allianz.com/de/mediencenter/news/medienmitteilungen/announcements/261210-allianz-se-gibt-veraenderungen-im-vorstand-bekannt.html)
+- [Allianz gründet Syndicate 1891 bei Lloyd's (PDF)](https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/allianzre-medienmitteilung-allianz-gruendet-syndikat-syndicate-1891-bei-lloyds.pdf)
 - [How Allianz's CEO prepares for the risk of 'huge havoc' (Semafor)](https://www.semafor.com/article/07/03/2026/how-allianzs-ceo-prepares-for-the-risk-of-huge-havoc)
 - [Oliver Bäte Allianz CEO Interview (Monocle)](https://monocle.com/business/oliver-bate-allianz-ceo-interview/)
-- ["Wir haben auf allen Zylindern Leistung" (Börsen-Zeitung)](https://www.boersen-zeitung.de/banken-finanzen/wir-haben-auf-allen-zylindern-leistung)
-- [Allianz Climate Risk Award: Resilienz in einer wärmer werdenden Welt (09.12.2026)](https://www.allianz.com/de/mediencenter/news/medienmitteilungen/251209-allianz-climate-risk-award-resilienz-waermer-welt.html)
+- [Allianz confirms CEO appointments at Allianz Partners and Allianz Direct](https://www.allianz.com/en/mediacenter/news/media-releases/announcements/261001-allianz-confirms-ceo-appointments-at-allianz-partners-and-allianz-direct.html)
+- [Quartalsmitteilung: 3Q und 9M 2026](https://www.allianz.com/de/mediencenter/news/medienmitteilungen/finanzen/261112-3q-2026-quartalsmitteilung.html)
+- [Quartalsmitteilung: 2Q und 6M 2026](https://www.allianz.com/de/mediencenter/news/medienmitteilungen/finanzen/260807-2q-2026-quartalsmitteilung.html)
+- [Allianz core net income surges 48.4% in Q1 2026 (Yahoo Finance)](https://finance.yahoo.com/markets/stocks/articles/allianz-core-net-income-surges-094132806.html)
+- [Allianz Aktie: 150-Millionen-Deal mit Caravela](https://www.boerse-express.com/news/articles/allianz-aktie-150-millionen-deal-mit-caravela-934932)
+- [AllianzGI acquires a stake in the German electricity grid Amprion from Talanx](https://ap.allianzgi.com/en-ap/insights/press-releases/20260326-allianzgi-buys-stake-in-german-grid-amprion)
+- [Deutschlands Investitionslücke könnte seine größte Chance sein](https://www.allianz.com/de/mediencenter/news/medienmitteilungen/261016-deutschlands-investitionsluecke-koennte-groesste-chance-sein.html)
+- [Für private Vorsorge und Europas Innovationskraft: Allianz beteiligt sich an europäischem Wachstumsfonds](https://www.allianz.com/content/onemarketing/azcom/Allianz_com/de/mediencenter/news/medienmitteilungen/260917-allianz-beteiligt-an-eurpaeischem-wachstumsfonds.html)
