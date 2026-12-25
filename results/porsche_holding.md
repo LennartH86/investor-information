@@ -1,18 +1,19 @@
 # Porsche Holding SE (PAH3)
-_Aktualisiert: 21.12.2026 | Zeitraum: 14.12.2026 – 21.12.2026_
+_Aktualisiert: 25.12.2026 | Zeitraum: 18.12.2026 – 25.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 125,74 Aktien
 - **Kaufkurs (Ø):** 54,85 EUR
-- **Aktueller Kurs:** 22,97 EUR
-- **Marktwert:** 2888,23 EUR
-- **Unrealisierter G/V:** -4064,55 EUR (-58,46%)
-- **Portfolioanteil:** 1,60%
+- **Aktueller Kurs:** 24,74 EUR
+- **Marktwert:** 3110,79 EUR
+- **Unrealisierter G/V:** -3841,99 EUR (-55,26%)
+- **Portfolioanteil:** 1,71%
 - **Dividenden erhalten:** 645,46 EUR
-- **Bewertung:** Der Kurs hat im Berichtszeitraum leicht nachgegeben (von rund 23,04 EUR auf 22,97 EUR), der Buchverlust bleibt mit knapp -58,5% gegenüber dem Einstandskurs von 54,85 EUR außergewöhnlich hoch. Belastbare aktuelle KGV-/KBV-Kennzahlen liegen weiterhin nicht vor, da Porsche SE als reine Holding primär über ihre rund 31,9%-Beteiligung an Volkswagen AG (sowie an Porsche AG) bewertet wird und die Ergebnisprognose zuletzt (Ad-hoc vom 8.12.2026) wegen einer auf 2027 verschobenen Transaktion um ca. 1,5 Mrd. EUR gesenkt wurde. Die bereits vereinnahmten Dividenden (645,46 EUR) mindern den Verlust nur geringfügig. Angesichts der strukturellen Abhängigkeit vom angeschlagenen VW-Konzern, wiederholter Prognosesenkungen und laut Berichten aufgebauter Short-Positionen (Two Sigma) bleibt **Halten** die naheliegende Einschätzung; von einem Nachkauf ist weiterhin abzuraten, solange keine Klarheit über die verschobene Transaktion und weitere Abschreibungsrisiken auf die VW-Beteiligung besteht.
+- **Bewertung:** Der Kurs hat sich im Berichtszeitraum von rund 22,97 EUR auf 24,74 EUR erholt (+ca. 7,7%), der Buchverlust bleibt mit -55,3% gegenüber dem Einstandskurs von 54,85 EUR aber weiterhin außergewöhnlich hoch. Belastbare aktuelle KGV-/KBV-Kennzahlen liegen weiterhin nicht vor, da Porsche SE als reine Holding primär über ihre Beteiligung an Volkswagen AG (sowie an Porsche AG) bewertet wird; die Ergebnisprognose wurde zuletzt (Ad-hoc vom 8.12.2026) wegen einer auf 2027 verschobenen Transaktion um ca. 1,5 Mrd. EUR gesenkt. Die bereits vereinnahmten Dividenden (645,46 EUR) mindern den Verlust nur geringfügig. Angesichts der strukturellen Abhängigkeit vom angeschlagenen VW-Konzern, wiederholter Prognosesenkungen und laut Berichten aufgebauter Short-Positionen (Two Sigma) bleibt **Halten** die naheliegende Einschätzung; von einem Nachkauf ist weiterhin abzuraten, solange keine Klarheit über die verschobene Transaktion und weitere Abschreibungsrisiken auf die VW-Beteiligung besteht.
 
 ## Aktuelle Meldungen
-- Für den Berichtszeitraum 14.–21.12.2026 wurden keine neuen eigenständigen Ad-hoc-Mitteilungen oder Pressemitteilungen von Porsche SE identifiziert; die Nachrichtenlage bezieht sich weiterhin auf die Ad-hoc-Meldung vom 8. Dezember 2026 (Prognosesenkung für das bereinigte Konzernergebnis 2026 um ca. 1,5 Mrd. EUR wegen einer auf 2027 verschobenen Transaktion im Zusammenhang mit der VW-Beteiligung; Nettofinanzverschuldungsprognose von 4,7–5,2 Mrd. EUR weiterhin bestätigt).
+- Für den Berichtszeitraum 18.–25.12.2026 wurden keine neuen eigenständigen Ad-hoc-Mitteilungen oder Pressemitteilungen von Porsche SE identifiziert; die Nachrichtenlage bezieht sich weiterhin auf die Ad-hoc-Meldung vom 8. Dezember 2026 (Prognosesenkung für das bereinigte Konzernergebnis 2026 um ca. 1,5 Mrd. EUR wegen einer auf 2027 verschobenen Transaktion im Zusammenhang mit der VW-Beteiligung; Nettofinanzverschuldungsprognose von 4,7–5,2 Mrd. EUR weiterhin bestätigt).
+- Der Kurs der PAH3-Aktie hat sich im Berichtszeitraum spürbar erholt (von ca. 22,97 EUR auf 24,74 EUR), ohne dass dafür eine eigenständige Unternehmensmeldung identifiziert werden konnte.
 - Mediale Einordnungen der Ad-hoc-Meldung bleiben uneinheitlich: Teils wird von einer Prognose-"Anhebung" berichtet, falls die VW-Transaktion ("Everllence"-Deal) doch noch bis Jahresende 2026 abgeschlossen wird, teils von der im Ad-hoc-Text genannten Verschiebung auf 2027 ausgegangen.
 - Laut aktiencheck.de hatte der Short-Seller Two Sigma zuletzt eine Position gegen Porsche SE aufgebaut, nachdem die Aktie zeitweise um fast 9% gestiegen war.
 - Zur Kernbeteiligung Volkswagen AG: Keine neuen eigenständigen Nachrichten im Berichtszeitraum identifiziert; der laufende Konzernumbau bei VW (Kostensenkung, Restrukturierung) bleibt unverändert der zentrale Werttreiber und das zentrale Thema für Porsche SE als Großaktionär.
