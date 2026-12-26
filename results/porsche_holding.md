@@ -1,54 +1,41 @@
 # Porsche Holding SE (PAH3)
-_Aktualisiert: 21.12.2026 | Zeitraum: 14.12.2026 – 21.12.2026_
+_Aktualisiert: 26.12.2026 | Zeitraum: 19.12.2026 – 26.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 125,74 Aktien
 - **Kaufkurs (Ø):** 54,85 EUR
-- **Aktueller Kurs:** 22,97 EUR
-- **Marktwert:** 2888,23 EUR
-- **Unrealisierter G/V:** -4064,55 EUR (-58,46%)
-- **Portfolioanteil:** 1,60%
-- **Dividenden erhalten:** 645,46 EUR
-- **Bewertung:** Der Kurs hat im Berichtszeitraum leicht nachgegeben (von rund 23,04 EUR auf 22,97 EUR), der Buchverlust bleibt mit knapp -58,5% gegenüber dem Einstandskurs von 54,85 EUR außergewöhnlich hoch. Belastbare aktuelle KGV-/KBV-Kennzahlen liegen weiterhin nicht vor, da Porsche SE als reine Holding primär über ihre rund 31,9%-Beteiligung an Volkswagen AG (sowie an Porsche AG) bewertet wird und die Ergebnisprognose zuletzt (Ad-hoc vom 8.12.2026) wegen einer auf 2027 verschobenen Transaktion um ca. 1,5 Mrd. EUR gesenkt wurde. Die bereits vereinnahmten Dividenden (645,46 EUR) mindern den Verlust nur geringfügig. Angesichts der strukturellen Abhängigkeit vom angeschlagenen VW-Konzern, wiederholter Prognosesenkungen und laut Berichten aufgebauter Short-Positionen (Two Sigma) bleibt **Halten** die naheliegende Einschätzung; von einem Nachkauf ist weiterhin abzuraten, solange keine Klarheit über die verschobene Transaktion und weitere Abschreibungsrisiken auf die VW-Beteiligung besteht.
+- **Aktueller Kurs:** 24,74 EUR
+- **Marktwert:** 3.110,79 EUR
+- **Unrealisierter G/V:** -3.841,99 EUR (-55,26%)
+- **Portfolioanteil:** 1,71%
+- **Dividenden erhalten:** 0 EUR
+- **Bewertung:** Die Position liegt massiv im Minus, belastet durch mehrfache hohe Wertberichtigungen auf die VW-Beteiligung (u.a. 1,3 Mrd. EUR im Q1 2026) und einen Halbjahresverlust von 2,2 Mrd. EUR. Gleichzeitig wurde die Jahresprognose Anfang Dezember wegen des erwarteten Milliardengewinns aus dem VW-Verkauf der Everllence-Beteiligung angehoben, was kurzfristig für Kurserholung sorgte. Angesichts der strukturellen Abhängigkeit von VW und der hohen Volatilität erscheint Halten mit engem Blick auf den Everllence-Deal-Abschluss (Frist 31.12.2026) sinnvoll; ein Nachkauf ist angesichts der Bewertungsunsicherheit noch verfrüht.
 
 ## Aktuelle Meldungen
-- Für den Berichtszeitraum 14.–21.12.2026 wurden keine neuen eigenständigen Ad-hoc-Mitteilungen oder Pressemitteilungen von Porsche SE identifiziert; die Nachrichtenlage bezieht sich weiterhin auf die Ad-hoc-Meldung vom 8. Dezember 2026 (Prognosesenkung für das bereinigte Konzernergebnis 2026 um ca. 1,5 Mrd. EUR wegen einer auf 2027 verschobenen Transaktion im Zusammenhang mit der VW-Beteiligung; Nettofinanzverschuldungsprognose von 4,7–5,2 Mrd. EUR weiterhin bestätigt).
-- Mediale Einordnungen der Ad-hoc-Meldung bleiben uneinheitlich: Teils wird von einer Prognose-"Anhebung" berichtet, falls die VW-Transaktion ("Everllence"-Deal) doch noch bis Jahresende 2026 abgeschlossen wird, teils von der im Ad-hoc-Text genannten Verschiebung auf 2027 ausgegangen.
-- Laut aktiencheck.de hatte der Short-Seller Two Sigma zuletzt eine Position gegen Porsche SE aufgebaut, nachdem die Aktie zeitweise um fast 9% gestiegen war.
-- Zur Kernbeteiligung Volkswagen AG: Keine neuen eigenständigen Nachrichten im Berichtszeitraum identifiziert; der laufende Konzernumbau bei VW (Kostensenkung, Restrukturierung) bleibt unverändert der zentrale Werttreiber und das zentrale Thema für Porsche SE als Großaktionär.
+- Porsche SE hob am 8. Dezember 2026 die Prognose für das bereinigte Konzernergebnis nach Steuern 2026 auf 0,4 bis 2,4 Mrd. EUR an, gestützt durch den erwarteten Verkauf der Mehrheitsbeteiligung an Everllence durch Volkswagen.
+- Die Anhebung steht unter dem Vorbehalt, dass die Transaktion bis zum 31. Dezember 2026 abgeschlossen wird; verschiebt sich der Abschluss ins Jahr 2027, sinkt die Prognosespanne um rund 1,5 Mrd. EUR.
+- Der erwartete Gewinn aus dem Everllence-Deal wird auf rund 5 Mrd. EUR beziffert.
+- Am 22. Dezember stieg die Porsche-SE-Aktie um rund 2,6% auf 24,48 EUR, getrieben von Kursgewinnen bei Volkswagen und Porsche AG.
 
 ## Management
-- Hans Dieter Pötsch bleibt Vorstandsvorsitzender der Porsche Automobil Holding SE (Amtszeit bis Ende 2031).
-- Dr. Manfred Döss (Recht & Compliance) und Dr. Johannes Lattwein (Finanzen & IT) sind weitere Vorstandsmitglieder von Porsche SE.
-- Bei der Kernbeteiligung Volkswagen AG ist Oliver Blume weiterhin CEO; die operative Führung der Porsche AG liegt seit 1.1.2026 bei Dr. Michael Leiters.
-- Dr. Michael Leiters (CEO Porsche AG) äußerte sich 2026 mehrfach öffentlich, u.a. in einem Newsroom-Interview ("Aus Liebe zu Sportwagen") zur Strategie "Sportwagenschmiede '35" und dazu, dass der 911 nie vollelektrisch werden soll; in einem früheren FAZ-Interview hatte er betont, Porsche könne "allein nicht überleben".
-- Keine neuen personellen Veränderungen auf Ebene der Porsche-SE-Holding im aktuellen Berichtszeitraum identifiziert.
+- Keine spezifischen Personalmeldungen zur Porsche SE im Berichtszeitraum; Lutz Meschke kündigte zuvor seinen Rückzug aus dem Vorstand von Porsche AG an.
+- Porsche-AG-CEO Michael Leiters betonte in Interviews, Porsche könne „in der heutigen Form nicht allein überleben" und setzt auf geringere Stückzahlen bei höherer Marge im Rahmen der Strategie „Sportwagenschmiede '35".
 
 ## Finanzielles
-- Ad-hoc-Mitteilung vom 8.12.2026 (weiterhin aktuell): Senkung der Prognose für das bereinigte Konzernergebnis nach Steuern 2026 um ca. 1,5 Mrd. EUR wegen einer auf 2027 verschobenen Transaktion; Nettofinanzverschuldungsprognose (4,7–5,2 Mrd. EUR) unverändert bestätigt.
-- Zuletzt bekannte Jahresprognose 2026 (Stand nach Ad-hoc-Korrekturen): Bereinigtes Konzernergebnis nach Steuern zwischen 1,5 und 3,5 Mrd. EUR.
-- H1 2026: Bereinigtes Konzernergebnis nach Steuern 0,9 Mrd. EUR (Vorjahr 1,1 Mrd. EUR); zusätzlich Wertberichtigungen von ca. 3,0 Mrd. EUR auf die VW-Beteiligung sowie ca. 0,2 Mrd. EUR auf die Porsche-AG-Beteiligung belasteten das ausgewiesene Konzernergebnis deutlich.
-- Q1 2026: Nettoverlust von 923 Mio. EUR (Vorjahr: -1,08 Mrd. EUR) durch eine Wertberichtigung von ca. 1,3 Mrd. EUR auf die VW-Beteiligung; bereinigtes Ergebnis 0,4 Mrd. EUR.
-- Nächster planmäßiger Bericht: Die Jahresergebnisse 2026 der Porsche SE werden laut Berichten voraussichtlich im März 2027 veröffentlicht.
-- Zur Tochter Porsche AG (nicht die Holding, aber wertbestimmend): 9M 2026 Umsatz 25,28 Mrd. EUR, operatives Ergebnis 1,74 Mrd. EUR, operative Umsatzrendite 6,9%; Automotive-Netto-Liquidität zum 30.09. bei 8,23 Mrd. EUR; FY-Prognose (operative Umsatzrendite 5,5–7,5%) bestätigt.
+- Q1 2026: Konzernverlust nach Steuern von 923 Mio. EUR (Vorjahr: -1,08 Mrd. EUR), verursacht durch eine Wertberichtigung von 1,3 Mrd. EUR auf die VW-Beteiligung; bereinigtes Ergebnis sank auf 0,4 Mrd. EUR.
+- Für das Halbjahr 2026 wird ein Verlust von 2,2 Mrd. EUR berichtet, ebenfalls primär durch Abschreibungen auf VW und Porsche AG.
+- Jahresprognose (Stand Dezember): bereinigtes Konzernergebnis 0,4–2,4 Mrd. EUR; Nettoverschuldung zum Jahresende zwischen 4,7 und 5,2 Mrd. EUR angepeilt.
 
 ## Strategie & Ausblick
-- Porsche SE treibt die Entwicklung zu einer "diversifizierten Investitionsplattform" weiter voran: Beteiligung am US-Raumfahrtunternehmen Stoke Space (September 2026, zweite Weltraum-Investition nach Isar Aerospace) sowie 100 Mio. EUR als Ankerinvestor im Verteidigungsfonds von Partner DTCP (Anfang 2026); im Q1 2026 zudem 60 Mio. EUR Erlös aus dem Verkauf der Beteiligung an Celestial AI.
-- Sechs Portfoliounternehmen der Holding haben laut Unternehmensangaben mittlerweile Unicorn-Status (Unternehmenswert ≥ 1 Mrd. EUR) erreicht.
-- Die auf 2027 verschobene Transaktion im Zusammenhang mit der VW-Beteiligung bleibt die zentrale offene Unsicherheit; eine konkrete Benennung der Transaktion liegt weiterhin nicht vor.
-- Bei der Kernbeteiligung Volkswagen bleibt der umfassende Konzernumbau (Kostensenkung, Restrukturierung) das zentrale Thema, dessen zügige Umsetzung Porsche SE als Großaktionär wiederholt anmahnt – dies bleibt der wichtigste Werttreiber der Holding.
-- Bei der Porsche AG treibt CEO Michael Leiters die Strategie "Sportwagenschmiede '35" und die Strategie 2035 (nachhaltige Profitabilität, strategische Resilienz) voran; für 2026 wird eine operative Umsatzrendite von 5,5–7,5% angestrebt, nach 1,1% in 2025.
-- Der Ausblick bleibt von Unsicherheit geprägt: Short-Seller-Aktivität (Two Sigma), weitere mögliche Abschreibungsrisiken auf die VW- und Porsche-AG-Beteiligungen sowie die Unklarheit über die verschobene Transaktion sollten weiter beobachtet werden.
+- Porsche SE treibt die Diversifizierung zu einer breiteren Investitionsplattform voran: Beteiligungen u.a. an Isar Aerospace und neu an Stoke Space (Raumfahrt, Sept. 2026) sowie als Ankerinvestor mit 100 Mio. EUR im DTCP Defense Fund (März 2026).
+- Sechs Portfoliounternehmen haben mittlerweile Unicorn-Status (Unternehmenswert ≥ 1 Mrd. EUR) erreicht; im Q1 2026 wurden 60 Mio. EUR Erlös aus dem Verkauf der Beteiligung an Celestial AI realisiert (Übernahme durch Marvell).
+- Die vollständigen Jahresergebnisse 2026 werden für März 2027 erwartet; der Abschluss des Everllence-Verkaufs bleibt der entscheidende kurzfristige Kurstreiber.
 
 ## Quellen
-- [EQS-Ad-hoc: Porsche Automobil Holding SE – Adjustment of the forecast for the adjusted Group result after tax 2026 (webdisclosure.com)](https://www.webdisclosure.com/press-release/eqs-adhoc-porsche-automobil-holding-se-adjustment-of-the-forecast-for-the-adjusted-group-result-after-tax-2026-f4s9kA4wgBB)
-- [Porsche SE sees 2026 profit boost from Volkswagen's Everllence deal (Jamaica Gleaner)](https://jamaica-gleaner.com/index%2Ephp/article/business/20261209/porsche-se-sees-2026-profit-boost-volkswagens-everllence-deal)
-- [Porsche SE news aktuell – Two Sigma Short-Position (aktiencheck.de)](https://aktiencheck.de/artikel/porsche-se-news-aktuell)
-- [EQS-Adhoc: Adjustment of the forecast for the adjusted Group result after tax 2026 (Deutsche Börse)](https://live.deutsche-boerse.com/news/EQS-Adhoc-Porsche-Automobil-Holding-SE-Adjustment-of-the-forecast-for-the-adjusted-group-result-after-tax-2026-8bc65ac2-956b-4661-a09a-89b2c1c60fd4)
-- [Porsche SE urges Volkswagen to accelerate overhaul as earnings drop (just-auto.com)](https://www.just-auto.com/newsletters/porsche-se-urges-volkswagen-to-accelerate-overhaul-as-earnings-drop)
-- [Dr Michael Leiters: "For the Love of Sports Cars" (newsroom.porsche.com)](https://newsroom.porsche.com/en/2026/company/porsche-interview-dr-michael-leiters-43971.html)
-- [Porsche financial figures Q3 2026 (newsroom.porsche.com)](https://newsroom.porsche.com/en/2026/company/porsche-financial-figures-q3-2026-43487.html)
-- [Porsche SE Q1 2026 Interim Report (PSE-Q1D_2026_web.pdf, porsche-se.com)](https://www.porsche-se.com/fileadmin/downloads/investorrelations/mandatorypublications/interimreport-26/PSE-Q1D_2026_web_.pdf)
-- [Porsche SE acquires a stake in US space company Stoke Space (porsche-se.com)](https://www.porsche-se.com/en/media/press-releases/detail/porsche-se-acquires-a-stake-in-us-space-company-stoke-space)
-- [Volkswagen's biggest investor increases defence focus after earnings slump (hl.co.uk)](https://www.hl.co.uk/news/volkswagens-biggest-investor-increases-defence-focus-after-earnings-slump)
-- [Porsche SE continues to drive forward its development into a diversified investment platform (porsche-se.com)](https://www.porsche-se.com/en/media/press-releases/detail/porsche-se-continues-to-drive-forward-its-development-into-a-diversified-investment-platform)
+- [Porsche SE sees 2026 profit boost from Volkswagen's Everllence deal](https://jamaica-gleaner.com/index%2Ephp/article/business/20261209/porsche-se-sees-2026-profit-boost-volkswagens-everllence-deal)
+- [EQS-Adhoc: Porsche Automobil Holding SE – Adjustment of the forecast 2026](https://www.webdisclosure.com/press-release/eqs-adhoc-porsche-automobil-holding-se-adjustment-of-the-forecast-for-the-adjusted-group-result-after-tax-2026-f4s9kA4wgBB)
+- [Porsche SE raises profit forecast due to expected Volkswagen capital gain](https://www.ideal-investisseur.fr/en/stocks-cryptocurrencies/porsche-se-raises-profit-forecast-due-to-expected-volkswagen-capital-gain-34201.html)
+- [Porsche SE continues to drive forward its development into a diversified investment platform](https://www.porsche-se.com/en/media/press-releases/detail/porsche-se-continues-to-drive-forward-its-development-into-a-diversified-investment-platform)
+- [Porsche SE acquires a stake in US space company Stoke Space](https://www.porsche-se.com/en/media/press-releases/detail/porsche-se-acquires-a-stake-in-us-space-company-stoke-space)
+- [Dachholding Porsche SE schreibt Milliardenbetrag auf Volkswagen ab – Verlust](https://www.stuttgarter-zeitung.de/wirtschaft/vw-dachgesellschaft-porsche-se-macht-fast-eine-milliarde-euro-verlust-79159724.html)
+- [Milliardenverlust bei Porsche SE wegen VW-Abschreibung](https://orf.at/stories/3438469/)
