@@ -1,44 +1,44 @@
 # Eaton Corporation (ETN)
-_Updated: 21.12.2026 | Period: 14.12.2026 – 21.12.2026_
+_Aktualisiert: 27.12.2026 | Zeitraum: 20.12.2026 – 27.12.2026_
 
-## Portfolio Analysis
-- **Position:** 3 shares
-- **Avg. purchase price:** 321.62 EUR
-- **Current price:** 314.70 EUR
-- **Market value:** 944.10 EUR
-- **Unrealized gain/loss:** -23.17 EUR (-2.40%)
-- **Portfolio weight:** 0.52%
-- **Dividends received:** 2.13 EUR
-- **Assessment:** The price has recovered somewhat this week (from ~308.90 EUR to 314.70 EUR), narrowing the unrealized loss to -2.40%; at roughly 23x full-year 2026 adjusted EPS guidance ($13.70–$13.80), the stock trades at a premium multiple that still looks justified by record organic growth (19% in Q3), record segment margins (25.3%), and an active, earnings-accretive acquisition pipeline in electrification, data centers and aerospace. Given the improving backlog/order trends and no deterioration in fundamentals, Hold (or selective Add on further weakness) remains the more sensible stance over Reduce.
+## Portfolio-Analyse
+- **Position:** 3 Aktien
+- **Kaufkurs (Ø):** 321,62 EUR
+- **Aktueller Kurs:** 313,06 EUR
+- **Marktwert:** 939,19 EUR
+- **Unrealisierter G/V:** -28,08 EUR (-2,90%)
+- **Portfolioanteil:** 0,51%
+- **Dividenden erhalten:** 2,13 EUR
+- **Bewertung:** Der Kurs ist in dieser Woche leicht von 314,70 EUR auf 313,06 EUR zurückgegangen, wodurch sich der unrealisierte Verlust geringfügig auf -2,90% ausgeweitet hat; bei einem geschätzten KGV von rund 23x auf Basis der Gewinnprognose für das Gesamtjahr 2026 (bereinigtes EPS von 13,70-13,80 USD) bleibt die Bewertung ambitioniert, erscheint angesichts des rekordhohen organischen Wachstums (19% im Q3), der Rekordmargen (25,3%) und der laufenden, ergebniswirksamen Übernahmen jedoch weiterhin gerechtfertigt. Da sich die operativen Fundamentaldaten nicht verschlechtert haben und die geplante Mobility-Abspaltung an Dana zusätzliche strategische Klarheit schafft, erscheint Halten weiterhin sinnvoller als ein Abbau der Position; ein selektiver Nachkauf bei weiterer Schwäche wäre ebenfalls vertretbar.
 
-## Current News
-- No dedicated Eaton press release with a confirmed December 2026 dateline was found; the most recent primary-source releases remain the Q3 2026 results (reported late Q4 2026) and the Q4/full-year 2025 results (released February 2026).
-- Q3 2026 results (most recent confirmed quarter): record sales of $8.9 billion (+28% YoY; 19% organic growth, 8% from acquisitions, 1% FX), record segment margins of 25.3%, and record adjusted EPS of $3.68 excluding charges (reported EPS $2.77). Record order dollars across Electrical Americas, Electrical Global, and Aerospace.
-- Full-year 2026 guidance (as of Q3): organic growth outlook raised to 13–15% for Q4; adjusted EPS guidance of $13.70–$13.80 (reported EPS guidance $10.39–$10.49).
-- A planned separation of Eaton's Mobility business via a Reverse Morris Trust combination with Dana (~$10 billion), first flagged around the Q2 2026 results and reiterated in later coverage (including a December 5, 2026 dated item), is still targeted to close in Q1 2027; this should be cross-checked against Eaton's own investor relations materials before being treated as fully confirmed.
+## Aktuelle Meldungen
+- Anfang Dezember 2026 vereinbarte Eaton, sein Mobility-Geschäft im Rahmen einer Reverse-Morris-Trust-Transaktion mit über 10 Mrd. USD Gesamtwert mit Dana Incorporated zusammenzulegen; das Mobility-Geschäft wird dabei mit rund 5,1 Mrd. USD bewertet, Eaton erhält zusätzlich rund 1,1 Mrd. USD in bar. Der Abschluss wird weiterhin für das erste Quartal 2027 erwartet (Angaben stammen von einem Aggregator und sollten mit Eatons offizieller Mitteilung abgeglichen werden).
+- Eine eigenständige Eaton-Pressemitteilung mit Datum im Dezember 2026 konnte nicht gefunden werden; die aktuellsten Primärquellen bleiben die Q3-2026-Ergebnisse (Anfang November 2026) sowie die Jahresergebnisse 2025 (Februar 2026).
+- Die Q3-2026-Ergebnisse (aktuellstes bestätigtes Quartal) zeigten einen Rekordumsatz von 8,9 Mrd. USD (+28% ggü. Vorjahr; 19% organisches Wachstum, 8% durch Akquisitionen, 1% Wechselkurseffekte), Rekord-Segmentmargen von 25,3% sowie ein bereinigtes Rekord-EPS von 3,68 USD (ausgewiesenes EPS 2,77 USD).
+- Für das Gesamtjahr 2026 hat Eaton die Prognose für das organische Wachstum auf 13-15% sowie das bereinigte EPS auf 13,70-13,80 USD angehoben.
 
 ## Management
-- CEO: Paulo Ruiz, in the role since June 1, 2025 (previously President and COO from September 2, 2024; prior career includes CEO of Dresser-Rand at Siemens).
-- At Morgan Stanley's Laguna Conference (September 2026), Ruiz described Eaton's 2026 organic growth outlook being raised progressively through the year — from an initial ~8% forecast to 10%, and most recently to as high as 12% — and outlined the company's positioning for a longer-term shift toward 800-volt DC data-center architecture.
-- CFO: David Foster, named Executive Vice President and CFO effective March 2, 2026, succeeding Olivier Leonetti in a planned transition.
-- Eaton highlighted its 2-MW solid-state transformer as reportedly the first multi-megawatt unit to pass all tests under a new UL Solutions standard, underscoring management's data-center/grid technology push (reported via Utility Dive).
+- CEO ist weiterhin Paulo Ruiz, im Amt seit 1. Juni 2025 (zuvor President und COO ab September 2024; frühere Laufbahn u. a. als CEO von Dresser-Rand bei Siemens).
+- Auf der Morgan-Stanley-Laguna-Konferenz im September 2026 beschrieb Ruiz, wie die Prognose für das organische Wachstum 2026 im Jahresverlauf schrittweise angehoben wurde - von anfänglich rund 8% über 10% bis zuletzt bis zu 12% - und skizzierte die langfristige Positionierung von Eaton im Übergang zu 800-Volt-DC-Rechenzentrumsarchitekturen.
+- CFO ist David Foster, der zum 2. März 2026 zum Executive Vice President und CFO ernannt wurde und Olivier Leonetti in einem geplanten Übergang ablöste.
+- Eaton hebt im Zusammenhang mit der Dana-Transaktion die strategische Neuausrichtung hervor: Nach der geplanten Abspaltung des Mobility-Geschäfts will sich das Management stärker auf die Bereiche Elektrik, Luft- und Raumfahrt sowie Rechenzentren konzentrieren.
 
-## Financials
-- Full-year 2025 (reported Feb 2026): record sales of $27.4 billion (+10% YoY); record full-year EPS of $10.45 (+10% YoY).
-- Q1 2026: sales up 17% YoY (10% organic growth); reported EPS of $2.81, above estimate; ~$11 billion of strategic acquisitions closed during the quarter (Boyd Thermal, Ultra PCS).
-- Q2 2026: record quarterly sales of $8.5 billion (+21% YoY, 14% organic growth); adjusted EPS of $3.15 (Q2 record), reported EPS of $2.11.
-- Q3 2026: record sales of $8.9 billion (+28% YoY, 19% organic growth); record adjusted EPS of $3.68, reported EPS of $2.77; record segment margins of 25.3%.
-- At the current share price (~314.70 EUR / roughly similar in USD terms), the stock trades at an estimated ~23x FY2026 adjusted EPS guidance midpoint — a premium valuation reflecting the record growth and margin trajectory rather than a value opportunity.
-- Source figures vary slightly between aggregators (e.g., Q1 revenue cited as $7.45B vs $7.5B, differing EPS guidance ranges), so exact figures should be cross-checked against Eaton's official filings/press releases.
+## Finanzielles
+- Gesamtjahr 2025 (gemeldet Feb. 2026): Rekordumsatz von 27,4 Mrd. USD (+10% ggü. Vorjahr); Rekord-EPS für das Gesamtjahr von 10,45 USD (+10%).
+- Q1 2026: Umsatz +17% ggü. Vorjahr (10% organisches Wachstum); ausgewiesenes EPS von 2,81 USD, über den Erwartungen; rund 11 Mrd. USD an strategischen Akquisitionen im Quartal abgeschlossen (Boyd Thermal, Ultra PCS).
+- Q2 2026: Rekord-Quartalsumsatz von 8,5 Mrd. USD (+21% ggü. Vorjahr, 14% organisches Wachstum); bereinigtes EPS von 3,15 USD (Q2-Rekord), ausgewiesenes EPS von 2,11 USD.
+- Q3 2026: Rekordumsatz von 8,9 Mrd. USD (+28% ggü. Vorjahr, 19% organisches Wachstum); bereinigtes Rekord-EPS von 3,68 USD, ausgewiesenes EPS von 2,77 USD; Rekord-Segmentmargen von 25,3%.
+- Beim aktuellen Aktienkurs (313,06 EUR) notiert die Aktie bei einem geschätzten KGV von rund 23x auf Basis der Mitte der EPS-Prognose für 2026 - eine Premiumbewertung, die das Wachstums- und Margenprofil widerspiegelt, aber keine klassische Value-Chance darstellt.
+- Die genauen Kennzahlen variieren je nach Quelle leicht (z. B. unterschiedliche EPS-Prognosespannen), sodass eine Überprüfung anhand der offiziellen Eaton-Unterlagen empfehlenswert bleibt.
 
-## Strategy & Outlook
-- Continued build-out of data-center and electrification exposure via acquisitions: Boyd Thermal (thermal/liquid-cooling, ~$9.5B, agreed Nov 2025, closed March 12, 2026, expected to add ~$1.5B to 2026 sales, accretive to adjusted EPS from year two) and Ultra PCS (aerospace, ~$1.55B, closed Jan 2026, expected to add ~$250M to 2026 sales).
-- Pending acquisition of COL Group (European medium-voltage electrical distribution, enterprise value ~€810 million), announced September 25, 2026, expected to close Q1 2027 — expands Eaton's European power distribution and manufacturing footprint.
-- Planned separation of the Mobility business via a Reverse Morris Trust transaction with Dana (~$10 billion), targeted to close Q1 2027 — would mark a strategic portfolio shift away from mobility toward electrical/aerospace/data-center focus; still to be fully verified against primary sources.
-- Management has raised full-year organic growth and margin guidance progressively through 2026 (8% → 10% → up to 12%+ organic growth commentary from the CEO), reflecting confidence in demand from data centers, electrification, and aerospace end markets, including a longer-term bet on 800V DC data-center power architecture.
+## Strategie & Ausblick
+- Weiterer Ausbau der Rechenzentrums- und Elektrifizierungs-Exposure durch Zukäufe: Boyd Thermal (thermisches Management/Flüssigkühlung, rund 9,5 Mrd. USD, vereinbart Nov. 2025, abgeschlossen 12. März 2026, soll 2026 rund 1,5 Mrd. USD zum Umsatz beitragen) und Ultra PCS (Luft- und Raumfahrt, rund 1,55 Mrd. USD, abgeschlossen Jan. 2026, soll rund 250 Mio. USD zum Umsatz 2026 beitragen).
+- Geplante Übernahme von COL Group (europäische Mittelspannungs-Stromverteilung, Unternehmenswert rund 810 Mio. EUR), angekündigt am 25. September 2026, Abschluss für Q1 2027 erwartet - erweitert Eatons europäische Fertigungs- und Vertriebsbasis im Bereich Stromverteilung.
+- Zentrales strategisches Ereignis ist die Anfang Dezember 2026 vereinbarte Abspaltung des Mobility-Geschäfts mittels Reverse-Morris-Trust-Transaktion mit Dana Incorporated (Gesamtwert über 10 Mrd. USD, Mobility-Bewertung rund 5,1 Mrd. USD, zusätzlich rund 1,1 Mrd. USD Barerlös für Eaton); Abschluss weiterhin für Q1 2027 angepeilt. Dies markiert einen klaren strategischen Schwenk weg von Mobility hin zu Elektrik, Luft- und Raumfahrt sowie Rechenzentren.
+- Das Management hat die Prognosen für organisches Wachstum und Margen im Jahresverlauf 2026 mehrfach angehoben (von rund 8% auf 10% bis zuletzt bis zu 12%+ organisches Wachstum laut CEO), was die Zuversicht in die Nachfrage aus den Bereichen Rechenzentren, Elektrifizierung und Luft- und Raumfahrt widerspiegelt, einschließlich der langfristigen Wette auf 800-Volt-DC-Architekturen in Rechenzentren.
 
-## Sources
-- [Eaton reports record third quarter 2026 results (Finviz/Businesswire)](https://finviz.com/news/414001/eaton-reports-record-third-quarter-2026-results-with-strong-organic-growth-accelerating-record-orders-and-backlog-raises-organic-growth-guidance)
+## Quellen
+- [Eaton Reports Record Third Quarter 2026 Results (Finviz/Businesswire)](https://finviz.com/news/414001/eaton-reports-record-third-quarter-2026-results-with-strong-organic-growth-accelerating-record-orders-and-backlog-raises-organic-growth-guidance)
 - [Eaton Reports Record Fourth Quarter 2025 Results (Businesswire)](https://www.businesswire.com/news/home/20260202111800/en/Eaton-Reports-Record-Fourth-Quarter-2025-Results-with-Accelerating-Orders-and-Continued-Backlog-Growth-and-Issues-Guidance-on-2026-Outlook)
 - [Eaton Reports Record Second Quarter 2026 Results (Finviz)](https://finviz.com/news/375472/eaton-reports-record-second-quarter-2026-results-with-strong-organic-growth-accelerating-orders-and-backlog-and-raises-organic-growth-guidance)
 - [Eaton Corporation plc Q1 2026 earnings summary (Yahoo Finance)](https://finance.yahoo.com/markets/stocks/articles/eaton-corporation-plc-q1-2026-205316289.html)
@@ -52,4 +52,5 @@ _Updated: 21.12.2026 | Period: 14.12.2026 – 21.12.2026_
 - [Eaton agrees to acquire Ultra PCS from Cobham Ultra Group (Nasdaq)](https://www.nasdaq.com/articles/eaton-agrees-acquire-ultra-pcs-cobham-ultra-group-155-bln)
 - [Eaton's $9.55B Boyd Thermal buy powers AI data centre push (Dealroom)](https://dealroom.co/news/145424-eaton-s-9-55b-boyd-thermal-buy-powers-ai-data-centre-push/)
 - [Can Eaton's Strategic Acquisitions Boost Further Long-Term Growth (Zacks)](https://www.zacks.com/stock/news/2996962/can-eatons-strategic-acquisitions-boost-further-long-term-growth)
+- [Eaton-Dana Mobility Reverse Morris Trust transaction (Webull)](https://www.webull.com/news/15859639535377408)
 - [Eaton official news releases](https://www.eaton.com/us/en-us/company/news-insights/news-releases.html)
