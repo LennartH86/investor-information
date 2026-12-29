@@ -1,45 +1,48 @@
-# Constellation Energy (CEG)
-_Aktualisiert: 24.12.2026 | Zeitraum: 17.12.2026 – 24.12.2026_
+# Constellation Energy Corporation (CEG)
+_Updated: 29.12.2026 | Period: 22.12.2026 – 29.12.2026_
 
-## Portfolio-Analyse
+## Portfolio Analysis
 - **Position:** 10 shares
-- **Kaufkurs (Ø):** 220.98 EUR
-- **Aktueller Kurs:** 264.30 EUR
-- **Marktwert:** 2,643.00 EUR
-- **Unrealisierter G/V:** +427.70 EUR (19.31%)
-- **Portfolioanteil:** 1.44%
-- **Dividenden erhalten:** 3.11 EUR
-- **Bewertung:** Der Kurs ist in der laufenden Woche erneut gestiegen (von 255,55 EUR auf 264,30 EUR, +3,4%) und liegt nun gut 19% über dem durchschnittlichen Kaufkurs. Gemessen an der zuletzt bestätigten Guidance für das bereinigte operative EPS 2026 von 12,50–12,80 USD (Mittelwert 12,65 USD) notiert die Aktie weiterhin zu einem moderaten bis leicht erhöhten KGV im mittleren Zehnerbereich (USD-Basis) – gestützt durch zwei Guidance-Anhebungen im laufenden Jahr, die Nuklear-/Rechenzentren-Wachstumsstory (u.a. Verträge mit Amazon, Google, Meta, Microsoft) sowie die neue KI-Betriebsinitiative Project Atlas; die Dividendenrendite bleibt gering. Da operative Entwicklung und Nachrichtenlage weiterhin positiv sind, erscheint **Halten** weiterhin sinnvoll; angesichts des nun bereits deutlich über dem Einstand liegenden Kurses erscheint ein Nachkauf aktuell weniger attraktiv als bei einem Rücksetzer.
+- **Average purchase price:** 220.98 EUR
+- **Current price:** 257.60 EUR
+- **Market value:** 2,576.00 EUR
+- **Unrealized gain/loss:** +360.70 EUR (+16.28%)
+- **Portfolio share:** 1.27%
+- **Dividends received:** 3.11 EUR
+- **Assessment:** The share price eased back this week (from 264.30 EUR to 257.60 EUR, -2.5%) but remains more than 16% above the average purchase price. Against the company's confirmed FY2026 guidance for adjusted operating EPS of 12.50-12.80 USD (midpoint 12.65 USD, raised twice during the year), the stock continues to trade at a moderate-to-elevated P/E on a USD basis, supported by the nuclear/data-center demand story (long-term contracts with Amazon, Google, Meta and Microsoft), the newly launched "Project Atlas" AI initiative, and confirmation that all PJM plants cleared the 2029-2030 capacity auction at attractive levels. The dividend yield remains low. Given the continued positive operating and news flow, **Hold** still appears reasonable; with the price well above the entry level, adding to the position looks less attractive than it would after a pullback.
 
-## Aktuelle Meldungen
-- Im Berichtszeitraum (17.12.–24.12.2026) wurden keine neuen eigenständigen Pressemitteilungen von Constellation identifiziert; die zuletzt bekannten Meldungen (Project Atlas, Eggers-Ernennung) bleiben die aktuellsten bestätigten Unternehmensnachrichten.
-- Am 17.12.2026 hatte Constellation "Project Atlas" angekündigt, eine KI-Initiative für sein Kernkraftwerksflottenmanagement, die Wartungsplanung (bis zu vier Jahre im Voraus) und Betriebsabläufe vereinfachen soll. CEO Joe Dominguez betonte, es gehe um ein Freisetzen menschlicher Expertise, nicht um Personalabbau.
-- Die am 09.12.2026 bestätigte Ernennung von Daniel L. Eggers zum President und Chief Operating Officer (ab 01.01.2027) bleibt gültig; Joe Dominguez bleibt Chairman und CEO.
-- Weiterhin unbestätigte Drittquellenangaben (u.a. vom 10.12. und 14.12.2026) nennen im Zusammenhang mit den Nuklear-Lieferverträgen mit Amazon und Google sowie einer separat kursierenden EPS-Guidance von 11,00–12,00 USD und einem Aktienrückkaufprogramm über 5,0 Mrd. USD; diese Angaben weichen von der offiziell bestätigten Guidance (12,50–12,80 USD) ab und konnten nicht anhand einer offiziellen Pressemitteilung verifiziert werden.
-- Die am 10.09.2026 angekündigte Übernahme des Rhode Island State Energy Center von Shell (~715 Mio. USD, 609 MW) bleibt laut verfügbaren Quellen weiterhin in der Abwicklung; ein Vollzug wurde im aktuellen Zeitraum nicht bestätigt.
+## Recent News
+- 22.12.2026: SEC 8-K filing confirms all of Constellation's power plants in the PJM market cleared the 2029-2030 capacity auction, with a total of 18,625 MW of cleared capacity; results take effect 01.06.2029.
+- 17.12.2026: Constellation launched "Project Atlas," an AI initiative for its nuclear fleet aimed at streamlining maintenance planning (up to four years in advance) and operations; planning a single maintenance week at one site currently requires roughly 3,000 hours of work. CEO Joe Dominguez framed it as freeing up human expertise rather than reducing headcount.
+- 09.12.2026: Confirmed appointment of Daniel L. Eggers as President and Chief Operating Officer, effective 01.01.2027, reporting to Chairman/CEO Joe Dominguez; Eggers previously led finance and the Crane restart/Calpine integration work.
+- Unverified third-party sources (around 10.12. and 14.12.2026) link new long-term nuclear supply agreements with Amazon and Google to an alternative EPS guidance range of 11.00-12.00 USD and a 5.0 bn USD share buyback program; these figures conflict with the officially confirmed guidance (12.50-12.80 USD) and could not be verified against an official press release.
+- The 10.09.2026 announced acquisition of the Rhode Island State Energy Center from Shell (~715 million USD, 609 MW) remains in process according to available sources; no completion has been confirmed yet.
 
 ## Management
-- Project Atlas wurde von CEO Joe Dominguez öffentlich kommentiert (17.12.2026): Die Initiative solle u.a. die Planungszeit für eine Arbeitswoche an einem einzelnen Standort (aktuell rund 3.000 Stunden) deutlich reduzieren.
-- Die am 09.12.2026 bestätigte Beförderung von Daniel L. Eggers zum President/COO (wirksam 01.01.2027) steht im Zusammenhang mit seiner bisherigen Rolle bei der Crane-Restart- und Calpine-Integration; Dominguez bleibt Chairman/CEO, was auf Kontinuität der Strategie bei zusätzlicher operativer Führungskapazität hindeutet.
-- Frühere öffentliche Auftritte 2026 bleiben im Hintergrund relevant: Davos/Barron's (Januar, "We Produce Enough Energy to Power Mexico"), CERAWeek/Bloomberg (23.03., Gaspreise, Rechenzentrumsnachfrage), Axios DC+AI Summit (24.03., Calpine-Deal, Meta-Partnerschaft), Semafor (14.04., "USA sind weit hinter China" bei KI-Energieausbau), Aufnahme in die TIME100-AI-2026-Liste (27.08.).
+- CEO Joe Dominguez publicly commented on Project Atlas (17.12.2026), stating the initiative aims to substantially cut the roughly 3,000 hours currently needed to plan a single maintenance week at one nuclear site.
+- The confirmed promotion of Daniel L. Eggers to President/COO (effective 01.01.2027) builds on his prior role in the Crane restart and Calpine integration; Dominguez remains Chairman/CEO, suggesting continuity of strategy alongside added operational leadership capacity.
+- Earlier 2026 public appearances remain relevant background: Davos/Barron's (January, "We Produce Enough Energy to Power Mexico"), Bloomberg at CERAWeek (23.03., gas prices and data-center demand), Axios DC+AI Summit/Barron's (24.03., Calpine deal, Meta partnership), Semafor (14.04., "the U.S. is very behind China" on AI-driven energy buildout), and inclusion in the TIME100 AI 2026 list (27.08.).
 
-## Finanzielles
-- Q3 2026 (veröffentlicht 09.11.2026): bereinigtes operatives EPS von 5,06 USD (Vorjahr 3,04 USD); GAAP-EPS von 5,19 USD; Anhebung und Einengung der Jahres-Guidance für das bereinigte operative EPS auf 12,50–12,80 USD (Mittelwert 12,65 USD) – die zweite Anhebung im laufenden Jahr.
-- Q2 2026: bereinigtes operatives EPS von 2,55 USD, GAAP-EPS von 1,42 USD; damalige Jahres-Guidance 11,50–12,50 USD. Zudem Vereinbarung zum Verkauf des Brazos Valley Energy Center an LS Power für rund 860 Mio. USD – laut Unternehmen die letzte im Rahmen der Calpine-Übernahme regulatorisch geforderte Veräußerung.
-- Q1 2026: bereinigtes operatives EPS von 2,74 USD (Vorjahr 2,14 USD), GAAP-EPS von 4,49 USD (Vorjahr 0,38 USD); Management führte den Anstieg maßgeblich auf die Einbindung von Calpine zurück.
-- Keine neuen Quartalszahlen im aktuellen Berichtszeitraum; Q4-/Gesamtjahreszahlen 2026 werden für Februar 2027 erwartet.
-- Weiterhin unbestätigte Drittquellenangaben nennen für 2026 eine abweichende Guidance von 11,00–12,00 USD sowie ein Aktienrückkaufprogramm über 5,0 Mrd. USD; diese Angaben stehen im Widerspruch zur zuletzt offiziell bestätigten Spanne (12,50–12,80 USD) und konnten nicht verifiziert werden.
+## Financials
+- Q3 2026 (released 09.11.2026): adjusted operating EPS of 5.06 USD (vs. 3.04 USD prior year); GAAP EPS of 5.19 USD; full-year adjusted operating EPS guidance raised and narrowed to 12.50-12.80 USD (midpoint 12.65 USD) - the second raise of the year.
+- Q2 2026: adjusted operating EPS of 2.55 USD, GAAP EPS of 1.42 USD (vs. 2.67 USD prior year); guidance at the time was 11.50-12.50 USD. Agreement to sell the Brazos Valley Energy Center to LS Power for approximately 860 million USD - per the company, the final divestiture required by regulators in connection with the Calpine acquisition.
+- Q1 2026: adjusted operating EPS of 2.74 USD (vs. 2.14 USD prior year), GAAP EPS of 4.49 USD (vs. 0.38 USD prior year); management attributed the increase largely to the Calpine integration.
+- No new quarterly results in the current reporting period; Q4/full-year 2026 results are expected in February 2027.
+- Unverified third-party sources continue to cite an alternative 2026 guidance range of 11.00-12.00 USD and a 5.0 bn USD share buyback program; these figures conflict with the latest officially confirmed range (12.50-12.80 USD) and remain unverified.
 
-## Strategie & Ausblick
-- Mit Project Atlas setzt Constellation verstärkt auf KI zur Optimierung der Wartungs- und Betriebsplanung seiner Kernkraftwerksflotte – ein weiterer Baustein der Strategie, Zuverlässigkeit und Kapazität für die wachsende Nachfrage aus Rechenzentren/KI zu sichern.
-- Die neue Führungsstruktur (Eggers als President/COO ab 01.01.2027, berichtend an Dominguez) soll die Umsetzung über das Geschäft hinweg unterstützen, einschließlich des Nuklear-Uprate-Programms im Zusammenhang mit Hyperscaler-Partnerschaften (Google, Amazon, Meta, Microsoft); im Oktober 2026 wurde zudem eine bedingte DOE-Kreditzusage von bis zu 5 Mrd. USD für Nuklear-Uprates bekannt.
-- Zu beobachtende Punkte: Vollzug der Rhode-Island-State-Energy-Center-Übernahme; Fortschritt der DOE-gestützten Nuklear-Uprates; Zeitplan für den Crane-Restart (frühere Three Mile Island Unit 1, H2 2027); Übergang der operativen Führung auf Eggers zum 01.01.2027; Umsetzung/erste Effekte von Project Atlas; Bestätigung der FY2026-Guidance bei Veröffentlichung der Q4-/Jahreszahlen (voraussichtlich Februar 2027).
+## Strategy & Outlook
+- With Project Atlas, Constellation is increasingly applying AI to optimize maintenance and operational planning across its nuclear fleet - another building block in securing reliability and capacity for growing AI/data-center demand.
+- The confirmed clearing of all PJM plants in the 2029-2030 capacity auction (18,625 MW, effective 01.06.2029) underscores the long-term value of Constellation's generation fleet amid rising electricity demand.
+- The new leadership structure (Eggers as President/COO from 01.01.2027, reporting to Dominguez) is intended to support execution across the business, including the nuclear uprate program tied to hyperscaler partnerships (Google, Amazon, Meta, Microsoft); in October 2026 a conditional DOE loan commitment of up to 5 billion USD for nuclear uprates was also announced.
+- Points to watch: completion of the Rhode Island State Energy Center acquisition; progress on DOE-backed nuclear uprates; timeline for the Crane restart (former Three Mile Island Unit 1, H2 2027); transition of operating leadership to Eggers on 01.01.2027; implementation and early effects of Project Atlas; confirmation of FY2026 guidance at the Q4/full-year results (expected February 2027).
 
-## Quellen
+## Sources
 - [Constellation is Rewriting the Playbook for Nuclear Power Operations with AI](https://www.constellationenergy.com/news/2026/12/constellation-is-rewriting-the-playbook-for-nuclear-power-operations-with-ai.html)
 - [Constellation Appoints Daniel L. Eggers as President and Chief Operating Officer](https://www.constellationenergy.com/news/2026/12/constellation-appoints-daniel-l-eggers-as-president-and-chief-operating-officer.html)
+- [Constellation Q3 updates: New Peak+, uprates, restart, midterm elections – American Nuclear Society](https://www.ans.org/news/2026-11-12/article-8576/constellation-q3-updates-new-peak-uprates-restart-midterm-elections/)
+- [STOCK TITAN – Constellation Energy Corp 8-K Material Event (PJM capacity auction results)](https://www.stocktitan.net/sec-filings/CEG/8-k-constellation-energy-corp-reports-material-event-5f77921da0de.html)
 - [Constellation Reports Third Quarter 2026 Results](https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html)
 - [Constellation Reports Second Quarter 2026 Results](https://www.constellationenergy.com/news/2026/08/constellation-reports-second-quarter-2026-results.html)
 - [Constellation to Acquire Rhode Island State Energy Center from Shell](https://www.constellationenergy.com/news/2026/09/constellation-to-acquire-rhode-island-state-energy-center-from-shell.html)
+- [Constellation Completes Calpine Transaction, Powering America's Clean Energy Future](https://www.constellationenergy.com/newsroom/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html)
 - [Constellation CEO says US not 'going to win' race with China on building out energy for AI – Semafor](https://www.semafor.com/article/04/14/2026/constellation-energy-ceo-joe-dominguez-says-us-not-going-to-win-the-race-with-china-ai-energy-buildout)
-- [Constellation Q3 updates: New Peak+, uprates, restart, midterm elections – American Nuclear Society](https://www.ans.org/news/2026-11-12/article-8576/constellation-q3-updates-new-peak-uprates-restart-midterm-elections/)
