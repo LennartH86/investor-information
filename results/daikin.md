@@ -1,18 +1,20 @@
 # Daikin Industries (6367.T)
-_Aktualisiert: 24.12.2026 | Zeitraum: 17.12.2026 – 24.12.2026_
+_Aktualisiert: 30.12.2026 | Zeitraum: 23.12.2026 – 30.12.2026_
 
 ## Portfolio-Analyse
-- **Position:** 16 shares
+- **Position:** 16 Aktien
 - **Kaufkurs (Ø):** 141.52 EUR
 - **Aktueller Kurs:** 137.00 EUR
 - **Marktwert:** 2,192.00 EUR
 - **Unrealisierter G/V:** -87.76 EUR (-3.85%)
-- **Portfolioanteil:** 1.20%
-- **Dividenden erhalten:** 43.40 EUR
-- **Bewertung:** Der Kurs hat sich gegenüber der Vorwoche weiter erholt (137.00 EUR vs. 134.27 EUR), der unrealisierte Verlust verringerte sich entsprechend auf -3.85% (Vorwoche: -5.77%). Ein verlässlicher aktueller KGV- oder Dividendenrenditewert aus Primärquellen ließ sich weiterhin nicht bestätigen, die zuletzt bekannte Dividendenprognose liegt laut Sekundärquellen bei JPY 360 je Aktie für das laufende Geschäftsjahr. Die operative Substanz bleibt intakt: Rekordumsatz und -gewinn im Geschäftsjahr 2025/26, ein starkes erstes Halbjahr 2026/27 (Umsatz +17.4% YoY, operativer Gewinn +9.8% YoY) sowie eine Reihe kleinerer, strategisch sinnvoller Zukäufe stützen die "Fusion 30"-Strategie und das Wachstum im AI-Data-Center-Cooling-Segment. Ohne neue fundamentale Warnsignale erscheint Halten weiterhin angemessen; die Kurserholung dieser Woche ist positiv zu werten, eine Aufstockung erscheint aus heutiger Sicht aber noch nicht zwingend geboten.
+- **Portfolioanteil:** 1.08%
+- **Dividenden erhalten:** 55.86 EUR
+- **Bewertung:** Der Kurs blieb gegenüber der Vorwoche unverändert bei 137.00 EUR, der unrealisierte Verlust liegt stabil bei -3.85%. Ein verlässlicher aktueller KGV- oder Dividendenrenditewert aus Primärquellen ließ sich weiterhin nicht bestätigen; die zuletzt bekannte Dividendenprognose liegt laut Sekundärquellen bei JPY 360 je Aktie für das laufende Geschäftsjahr. Die operative Substanz bleibt intakt: Rekordumsatz und -gewinn im Geschäftsjahr 2025/26, ein starkes erstes Halbjahr 2026/27 (Umsatz +17.4% YoY, operativer Gewinn +9.8% YoY) sowie eine Reihe kleinerer, strategisch sinnvoller Zukäufe stützen die "Fusion 30"-Strategie und das Wachstum im AI-Data-Center-Cooling-Segment. Operative Verbesserungen wie die mit einem Branchenpreis ausgezeichnete Werksoptimierung (DFMX) unterstreichen zusätzlich die operative Disziplin. Ohne neue fundamentale Warnsignale erscheint Halten weiterhin angemessen; eine Aufstockung erscheint aus heutiger Sicht noch nicht zwingend geboten.
 
 ## Aktuelle Meldungen
-- Keine neuen originären Daikin-Pressemeldungen mit Datum innerhalb des Zeitraums 17.-24.12.2026 gefunden; die HMS-Networks-Kooperation (gemeldet 16.12.2026, kurz vor Beginn des aktuellen Zeitraums) bleibt die jüngste bestätigte Nachricht.
+- Daikin erhielt den "Excellent FM Award" beim 21. Japan Facility Management Award (verliehen von der Japan Facility Management Association) für die werksweite DFMX-Initiative (Daikin Facility Management Transformation) am Yodogawa-Werk in Settsu, Osaka; routinemäßige tägliche Inspektionspunkte wurden um 62% reduziert (von 592 auf 226), die jährlichen Arbeits- und Inspektionsstunden an vier inländischen Werken sanken von rund 23,000 (2020) auf rund 10,000 (2025) (gemeldet 24.12.2026, Dempa Digital). Daikin plant, die Methode auf globale Standorte auszuweiten.
+- Keine weiteren originären Daikin-Pressemeldungen mit Datum innerhalb des Zeitraums 23.-30.12.2026 gefunden; die HMS-Networks-Kooperation (gemeldet 16.12.2026) bleibt die jüngste bestätigte Produktnachricht vor dem DFMX-Award.
+- Branchenkontext: Verschärfte HFC-Quotenkürzungen (GB-F-Gas-Regulierung, gemeldet 15.12.2026) sehen eine 50%ige Kürzung innerhalb von 12 Monaten vor; relevant für Daikins Kältemittel-/HVAC-Geschäft, aber keine direkte unternehmensspezifische Entwicklung in dieser Woche.
 - Die zuletzt bestätigten Unternehmensmeldungen bleiben unverändert: FY2025-Ergebnisse (Geschäftsjahr bis März 2026), Integrated-/Sustainability-Report 2026 (30.09.2026) sowie die Teilnahme am COP31 Japan Pavilion.
 - Daikin bleibt in Clarivates Top-100-Global-Innovator-Liste 2026 sowie im LexisNexis-Patentportfolio-Ranking 2026 gelistet (weiterhin undatierte, wiederkehrende Meldungen).
 - Der unbestätigte, qualitativ fragwürdige Bericht (Kessan Insights, 08.03.2026) über eine angebliche Übernahme eines nicht genannten US-HVAC-Herstellers für 3.2 Mrd. USD bleibt weiterhin unverifiziert und ohne offizielle Daikin-Bestätigung.
@@ -25,7 +27,7 @@ _Aktualisiert: 24.12.2026 | Zeitraum: 17.12.2026 – 24.12.2026_
 - Keine neuen Aussagen oder Entwicklungen zur Aktivistenbeteiligung von Elliott Investment Management in dieser Woche bestätigt.
 
 ## Finanzielles
-- H1 FY2027 (April-September 2026, neu bestätigt via Quartr/Sekundärquellen): Rekord-Nettoumsatz von ca. JPY 2,910.8 Mrd. (+17.4% YoY); operativer Gewinn von ca. JPY 270.8 Mrd. (+9.8% YoY); operative Marge von 9.3% (Vorjahr: 9.9%), aber Verbesserung gegenüber Q1.
+- H1 FY2027 (April-September 2026, bestätigt via Quartr/Sekundärquellen): Rekord-Nettoumsatz von ca. JPY 2,910.8 Mrd. (+17.4% YoY); operativer Gewinn von ca. JPY 270.8 Mrd. (+9.8% YoY); operative Marge von 9.3% (Vorjahr: 9.9%), aber Verbesserung gegenüber Q1.
 - Q1 FY2027 (April-Juni 2026, bestätigt): Nettoumsatz von ca. JPY 1,426.8 Mrd. (+17.5% YoY); operativer Gewinn von ca. JPY 130.6 Mrd. (+7.6% YoY), begünstigt durch Yen-Abwertung und US-Zollrückerstattungen; den Aktionären zurechenbarer Gewinn sank um rund 2% auf JPY 80.1 Mrd.
 - FY2025 (Geschäftsjahr bis März 2026, bestätigte Referenzzahlen): konsolidierter Nettoumsatz von JPY 5,015,036 Mio. (+5.5% YoY); operativer Gewinn von JPY 414,991 Mio. (+3.3% YoY); den Aktionären zurechenbarer Gewinn von JPY 275,229 Mio. (+4.0% YoY) - Rekordumsatz und -gewinn.
 - FY2026-Prognose (Unternehmensangaben aus Sekundärquellen): Nettoumsatzprognose von ca. JPY 5,150,000 Mio. (+2.7% YoY), operative Gewinnprognose von ca. JPY 436,000 Mio. (+5.1% YoY) sowie eine Dividendenprognose von JPY 360 je Aktie.
@@ -35,12 +37,15 @@ _Aktualisiert: 24.12.2026 | Zeitraum: 17.12.2026 – 24.12.2026_
 ## Strategie & Ausblick
 - Daikin verfolgt weiterhin den langfristigen "Fusion 30"-Strategieplan mit Zielen von 10% operativer Marge und 12% ROE bis FY2028.
 - AI-Data-Center-Cooling bleibt neben dem Kerngeschäft HVAC ein zentrales Wachstumsfeld, gestützt durch die DDC-Solutions-Übernahme (San Diego) und die zusätzliche Direct-to-Chip-Cooling-Übernahme.
+- Operative Effizienzsteigerungen (DFMX-Werksoptimierung, ausgezeichnet mit dem Japan Facility Management Award) sollen laut Unternehmensangaben künftig auf globale Produktionsstandorte ausgeweitet werden und stützen die Margenziele der "Fusion 30"-Strategie.
 - Die bereits bekannten Zukäufe (Ganter in Deutschland zum Ausbau der Wärmepumpen-Servicenetzwerke, Investition in das ESG-Unternehmen Asuene) bleiben ohne neue Entwicklungen in dieser Woche.
 - Berichte (Datum unbestätigt) deuten weiterhin darauf hin, dass Daikin weitere M&A-Aktivitäten prüft, gestützt auf einen gemeldeten Kriegskassenbestand von rund JPY 600 Mrd. (ca. USD 5.2 Mrd.), mit Fokus auf europäische Wärmepumpen-Vertriebs-/Servicefirmen und Hersteller von Kühlvitrinen.
+- Verschärfte regulatorische Vorgaben zu Kältemitteln (HFC-Quotenkürzungen in Großbritannien) stellen ein potenzielles Branchenrisiko dar, das Daikins Kältemittel- und HVAC-Geschäft mittelfristig betreffen könnte.
 - Regionale Expansion und Ausbau des Servicenetzwerks setzen sich über bereits bekannte Initiativen fort, u.a. die EUR 300 Mio. Investition in ein Wärmepumpen-Produktionswerk in Polen (das laut Daikin Europe einen fDi-Intelligence-Award erhielt), die Anh-Nguyen-Übernahme in Vietnam, die Saltire-Übernahme in Schottland sowie Wachstumsinitiativen in Malaysia und Thailand.
 - Elliotts Aktivistenbeteiligung bleibt ein potenzieller Katalysator für Änderungen in der Kapitalallokation, die die Bewertung stützen könnten.
 
 ## Quellen
+- [Daikin erhält Excellent FM Award beim 21. Japan Facility Management Award (Dempa Digital, Japanisch)](https://dempa-digital.com/article/734912)
 - [Daikin partners with HMS Networks (Cooling Post)](https://www.coolingpost.com/world-news/daikin-sales-up-10-2/)
 - [Daikin acquires direct-to-chip cooling company (Cooling Post)](https://www.coolingpost.com/world-news/daikin-acquires-direct-to-chip-cooling-company/)
 - [Daikin buys Ganter to grow German heat pump services (Dealroom)](https://dealroom.co/news/172747-daikin-buys-ganter-to-grow-german-heat-pump-services/)
