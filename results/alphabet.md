@@ -1,55 +1,58 @@
 # Alphabet 'A' (GOOGL)
-_Aktualisiert: 27.12.2026 | Zeitraum: 20.12.2026 – 27.12.2026_
+_Aktualisiert: 31.12.2026 | Zeitraum: 24.12.2026 – 31.12.2026_
 
 ## Portfolio-Analyse
-- **Position:** 41,206 Aktien
-- **Kaufkurs (Ø):** 235,73 EUR
-- **Aktueller Kurs:** 273,50 EUR
-- **Marktwert:** 11269,88 EUR
-- **Unrealisierter G/V:** +1554,35 EUR (+16,00%)
-- **Portfolioanteil:** 6,18%
-- **Dividenden erhalten:** 16,46 EUR
-- **Bewertung:** Der Kurs ist im Berichtszeitraum weiter von rund 271,60 EUR auf 273,50 EUR gestiegen, der unrealisierte Gewinn liegt nun bei +16,00% und damit erneut etwas höher als in der Vorwoche. Eine verlässliche aktuelle KGV- oder KBV-Kennzahl ließ sich in dieser Recherche nicht bestätigen; die zuletzt gemeldeten Quartalszahlen (Q3 2026: Umsatz +25% YoY, stark beschleunigtes Cloud-Wachstum, aber ein Nettogewinn von rund 26,2 Mrd. USD gegenüber ca. 35 Mrd. USD im Vorjahr) deuten weiterhin auf eine wachstumsorientierte, eher ambitionierte Bewertung hin. Angesichts des anhaltenden zweistelligen Umsatzwachstums, der beschleunigten Cloud- und KI-Monetarisierung (u. a. mehr als verdoppelte AI-Ultra-Abonnements) sowie der regulatorischen Risiken (FTC-Vergleich, EU-Verfahren) erscheint **Halten** weiterhin sinnvoll; bei einem Portfolioanteil von gut 6% sollte ein Nachkauf gegen das Konzentrationsrisiko abgewogen werden.
+- **Position:** 49,0075 Aktien
+- **Kaufkurs (Ø):** 239,02 EUR
+- **Aktueller Kurs:** 269,40 EUR
+- **Marktwert:** 13202,62 EUR
+- **Unrealisierter G/V:** 1487,09 EUR (12,69%)
+- **Portfolioanteil:** 6,48%
+- **Dividenden erhalten:** 23,25 EUR
+- **Bewertung:** Der Kurs hat sich im Berichtszeitraum leicht abgeschwächt (zuvor rund 273,50 EUR, nun 269,40 EUR), der unrealisierte Gewinn liegt aber weiterhin solide bei +12,69%. Eine verlässliche aktuelle KGV-Kennzahl ließ sich auch in dieser Recherche nicht zweifelsfrei bestätigen; die zuletzt gemeldeten Q3-2026-Zahlen (Umsatz +25% YoY auf 127,6 Mrd. USD, aber ein durch Verluste aus Eigenkapitalbeteiligungen gedrückter Nettogewinn von 26,2 Mrd. USD und ein verfehlter Analystenkonsens) relativieren die sonst sehr positive Wachstumsstory etwas. Angesichts des anhaltend starken Cloud-Wachstums, der beschleunigten KI-Monetarisierung (AI-Ultra-Abonnements mehr als verdoppelt, Gemini-App mit rund 1 Mrd. Nutzern) sowie laufender regulatorischer Risiken (FTC-Vergleich, Klagen mehrerer US-Bundesstaaten, EU-Kartellverfahren) erscheint **Halten** weiterhin die sinnvollste Einschätzung. Da Alphabet mit 6,48% inzwischen die größte Einzelaktienposition im Portfolio darstellt, sollte ein weiterer Nachkauf bewusst gegen das Konzentrationsrisiko abgewogen werden.
 
 ## Aktuelle Meldungen
-- Google soll laut einem Bericht am 16.12.2026 einer Zahlung von rund 1 Mrd. USD zur Beilegung von FTC-Vorwürfen im Zusammenhang mit der Nutzung von Gemini und der KI-Suche durch Kinder zugestimmt haben; eine unabhängige Primärquelle konnte in dieser Recherche nicht bestätigt werden.
-- Google berichtete am 22.12.2026, dass sich die Zahl der zahlenden AI-Ultra-Abonnenten nach neuen Gemini-Modell-Rollouts mehr als verdoppelt habe; auch diese Angabe stammt aus einer Marktdaten-Quelle und bedarf weiterer Bestätigung.
-- Google Cloud hat in seinem Presseportal weitere Veröffentlichungen gelistet, u. a. vom 17.12.2026 und vom 03.12.2026, darunter eine Partnerschaft mit Tech Mahindra zur Einführung von Gemini Enterprise für produktionsreife, agentenbasierte KI-Anwendungen bei Unternehmenskunden.
-- Hintergrundthemen wie das EU-Kartellverfahren (zuvor gemeldete Geldbuße von rund 890 Mio. EUR wegen DMA-Verstößen) sowie unbestätigte Berichte über den Abgang leitender Ingenieure (Jeff Dean, Sanjay Ghemawat) bleiben ohne neue, datierte Entwicklungen in dieser Woche bestehen.
-- Es wurden in diesem engen Zeitfenster (20.–27.12.2026) keine weiteren eigenständig verifizierten, taggenauen Nachrichtenmeldungen zu Alphabet/Google gefunden.
+- Laut einem Reuters-Bericht vom 16.12.2026 hat Google zugestimmt, rund 1 Mrd. USD zur Beilegung von Vorwürfen der US-Handelsaufsicht FTC im Zusammenhang mit dem Children's Online Privacy Protection Act (Gemini, KI-Suche) zu zahlen; Eltern und Schulen sollen demnach Google Search weiterhin ohne AI-Modus nutzen können.
+- Am 16.12.2026 verklagten vier US-Bundesstaaten Alphabet/Google und forderten vor einem Bundesgericht einen vorläufigen Stopp von Training und Veröffentlichung neuer, als hochriskant eingestufter KI-Modelle, bis unabhängige Prüfer deren Sicherheit bestätigen.
+- Google kündigte ein neues Gemini-Modell namens "Gemini Helium" an; internen Tests zufolge soll es bestimmte Programmieraufgaben um 20–30% günstiger machen. Berichte zur genauen Modellbezeichnung (u. a. als Nachfolger von "Gemini 4 Hydrogen") sind in den Quellen uneinheitlich.
+- Am 22.12.2026 berichtete Google, dass sich die Zahl zahlender AI-Ultra-Abonnenten nach dem Rollout mehrerer neuer Gemini-Modelle mehr als verdoppelt habe; zudem wurde ein Update für "Ask Home" zur Erweiterung von Smart-Home-Automatisierung angekündigt.
+- Angaben zum Aktienkurs schwanken in den Quellen für diesen Zeitraum teils deutlich (zwischen rund 269 und 290 USD je nach Datum und Quelle); dies deckt sich mit der für diese Position gemeldeten Kursspanne.
 
 ## Management
-- Für den Zeitraum 20.–27.12.2026 wurde keine neue, konkret datierte öffentliche Stellungnahme von CEO Sundar Pichai oder CFO Anat Ashkenazi identifiziert.
-- Die im Jahresverlauf 2026 geführten Interviews von Pichai (u. a. Fortune beim AI Impact Summit in Neu-Delhi im Februar, der Cheeky-Pint-Podcast mit John Collison und Elad Gil, The Verge's Decoder) bleiben die jüngste inhaltlich relevante Management-Kommunikation: Er verteidigt die hohen KI-Investitionen gegen "Blasen"-Kritik, verweist auf Rechenkapazität/Chip-Versorgung als zentralen Engpass 2026 und erwartet, dass Alphabets interne Geschäftsprognosen bis 2027 vollständig KI-automatisiert ablaufen.
-- Unbestätigte Berichte über den Weggang von Jeff Dean zusammen mit Sanjay Ghemawat halten sich weiterhin, ohne dass ein konkretes, verifiziertes Datum vorliegt.
+- Für den engeren Zeitraum 24.–31.12.2026 wurde keine neue, konkret datierte öffentliche Stellungnahme von CEO Sundar Pichai oder CFO Anat Ashkenazi identifiziert.
+- Die im Jahresverlauf 2026 geführten Interviews von Pichai bleiben die inhaltlich relevanteste Management-Kommunikation: Im Februar verteidigte er beim Fortune-Interview die hohen KI-Investitionen gegen "Blasen"-Kritik; im April bezeichnete er in einem 60-Minutes-Interview KI als "die bislang tiefgreifendste Technologie" und sprach von einem angespannten Angebot an Silizium-Wafern für 2026; ebenfalls im April äußerte er im Gespräch mit John Collison und Elad Gil die Erwartung, dass interne Geschäftsprognosen bei Alphabet bis 2027 vollständig KI-automatisiert ablaufen.
+- Weitere 2026er-Interviews (u. a. mit Matthew Berman im Mai zu Compute-Engpässen und KI-gestützter Cybersicherheit sowie der Verge-"Decoder"-Podcast kurz nach Google I/O) unterstreichen den Fokus auf Recheninfrastruktur und die Zukunft der Suche.
+- Unbestätigte Berichte über einen möglichen Weggang von Jeff Dean zusammen mit Sanjay Ghemawat halten sich weiterhin, ohne dass ein konkretes, verifiziertes Datum vorliegt.
 
 ## Finanzielles
-- Q3 2026 (veröffentlicht am 28.10.2026) bleibt das zuletzt berichtete Quartal: Umsatz von 127,6 Mrd. USD (+25% YoY); Google-Cloud-Umsatz hat sich YoY in etwa verdoppelt bzw. laut einer Quelle um +103% gesteigert, bei einem Nettogewinn von rund 26,2 Mrd. USD gegenüber ca. 35 Mrd. USD im Vorjahreszeitraum (u. a. bedingt durch Verluste aus Eigenkapitalbeteiligungen).
-- Zum Vergleich: Q1 2026 lag bei 109,9 Mrd. USD Umsatz (+22% YoY, EPS 2,81 USD, über dem Konsens von 2,62 USD) und das Board genehmigte eine Dividendenerhöhung um 5%; Q2 2026 wuchs um 24% YoY, Cloud-Wachstum beschleunigte sich auf 82%, und die Gemini-App erreichte rund 950 Mio. monatlich aktive Nutzer.
-- Alphabet hat die Capex-Guidance für 2026 im Jahresverlauf mehrfach angehoben, mit Angaben im Bereich von 175–190 Mrd. USD je nach Quelle, und für 2027 wird ein weiterer deutlicher Anstieg signalisiert.
-- Innerhalb dieser Woche (20.–27.12.2026) wurden keine neuen Quartalszahlen veröffentlicht; die nächste reguläre Veröffentlichung (Q4/FY2026) wird für Anfang 2027 erwartet.
-- Für diese Portfolioposition: Marktwert 11269,88 EUR, unrealisierter Gewinn +1554,35 EUR (+16,00%), bisher erhaltene Dividenden 16,46 EUR. Eine verlässliche aktuelle KGV- oder KBV-Kennzahl konnte in dieser Recherche nicht bestätigt werden.
+- Q3 2026 (veröffentlicht am 28.10.2026, Quartal zum 30.09.2026) bleibt das zuletzt berichtete Quartal: Umsatz von 127,6 Mrd. USD (+25% YoY), womit die Konsensschätzung von rund 127,97 Mrd. USD knapp verfehlt wurde.
+- Der Nettogewinn (den Stammaktionären zurechenbar) lag bei 26,2 Mrd. USD, EPS bei 2,12 USD; ein Verlust aus Eigenkapitalbeteiligungen von 8,7 Mrd. USD drückte das Ergebnis um rund 0,55 USD je Aktie, gegenüber einer Analystenerwartung von rund 3,01 USD.
+- Google Cloud hat sich im Q3 2026 umsatzmäßig mehr als verdoppelt auf 30,7 Mrd. USD, getrieben durch KI-Infrastruktur und eigene TPU-Systeme. Der Bereich Search & Other wuchs mit +12% auf 63,35 Mrd. USD so langsam wie seit Q2 2025 nicht mehr, trotz eines Fünf-Jahres-Hochs beim Suchanfragenwachstum.
+- Other Bets verzeichnete 372 Mio. USD Umsatz bei einem operativen Verlust von 2,04 Mrd. USD. Der Vorstand beschloss eine Quartalsdividende von 0,22 USD je Aktie (Class A, B, C); die Gemini-App erreichte rund 1 Mrd. Nutzer.
+- Für Q4/FY2026 kündigte das Management einen für 2027 deutlich steigenden Capex an; konkretere Angaben werden für den Q4-Earnings-Call Anfang 2027 erwartet.
+- Für diese Portfolioposition: Marktwert 13202,62 EUR, unrealisierter Gewinn 1487,09 EUR (12,69%), bisher erhaltene Dividenden 23,25 EUR. Eine verlässliche aktuelle KGV- oder KBV-Kennzahl konnte in dieser Recherche nicht zweifelsfrei bestätigt werden.
 
 ## Strategie & Ausblick
-- Alphabet treibt KI weiterhin konsequent über die gesamte Produktpalette voran (Gemini-Modellgenerationen, wachsende Nutzerbasis der Gemini-App, Gemini-Enterprise/Agentenplattformen für Firmenkunden wie Tech Mahindra, eigene TPU-Chips), gestützt durch anhaltend hohe Kapitalinvestitionen.
-- Die Übernahme von Wiz (laut einer Quelle für rund 29,5–32 Mrd. USD im März 2026 abgeschlossen, Alphabets größte Akquisition bisher) und die geplante Investition von bis zu 40 Mrd. USD in Anthropic (10 Mrd. USD sofort, 30 Mrd. USD leistungsabhängig) bleiben zusammen mit dem Intersect-Power-Deal (Energieversorgung für Rechenzentren) die zentralen strategischen Eckpfeiler.
-- Die M&A- und Investitionstätigkeit war 2026 insgesamt außergewöhnlich hoch: Eine Analyse beziffert die Akquisitionsausgaben im ersten Halbjahr 2026 auf rund 33,7 Mrd. USD – mehr als in den vorangegangenen elf Jahren zusammen. Ein unbestätigter Bericht nennt zudem eine Investition von Berkshire Hathaway in Alphabet in Höhe von rund 17 Mrd. USD.
-- Regulatorisches und rechtliches Risiko bleibt erhöht durch den gemeldeten FTC-Vergleich (rund 1 Mrd. USD) sowie das laufende EU-Kartell-/DMA-Verfahren; beide Themen sind weiter zu beobachten.
-- Beobachtungspunkte: Entwicklung von Such- und Werbeeinnahmen im Kontext der KI-Monetarisierung (u. a. AI-Ultra-Abonnements), Free-Cashflow-Auswirkungen weiter steigender Capex, Fortschritt bei EU-Kartellverfahren und FTC-Vergleich sowie etwaige Bestätigungen zu Abgängen leitender Führungskräfte.
+- Alphabet treibt KI konsequent über die gesamte Produktpalette voran (neues Gemini-Modell "Gemini Helium", wachsende Gemini-App-Nutzerbasis von rund 1 Mrd., mehr als verdoppelte AI-Ultra-Abonnements, eigene TPU-Chips für Cloud-Infrastruktur), gestützt durch weiterhin hohe und für 2027 nochmals deutlich steigende Kapitalinvestitionen.
+- Die im März 2026 abgeschlossene Übernahme von Wiz (rund 29,5–32 Mrd. USD, Alphabets größte Akquisition bisher) sowie die geplante Investition von bis zu 40 Mrd. USD in Anthropic (10 Mrd. USD sofort, 30 Mrd. USD leistungsabhängig, zur Absicherung von rund 5 GW TPU-Rechenkapazität) bleiben zentrale strategische Eckpfeiler, ergänzt um den im Dezember 2025 abgeschlossenen Intersect-Power-Deal zur Energieversorgung von Rechenzentren.
+- Die M&A-Aktivität 2026 war insgesamt außergewöhnlich hoch: Eine Analyse beziffert die Akquisitionsausgaben im ersten Halbjahr 2026 auf rund 33,7 Mrd. USD – etwa das Hundertfache des Vorjahreszeitraums. Zusätzlich hat Waymo im Februar 2026 eine Series-D-Finanzierung über 16 Mrd. USD erhalten, u. a. mit CapitalG und GV als Co-Investoren.
+- Regulatorisches und rechtliches Risiko bleibt hoch: Neben dem gemeldeten FTC-Vergleich (rund 1 Mrd. USD) verklagten am 16.12.2026 vier US-Bundesstaaten Alphabet/Google mit dem Ziel, Training und Veröffentlichung neuer, als hochriskant eingestufter KI-Modelle vorläufig zu stoppen; das laufende EU-Kartell-/DMA-Verfahren bleibt ebenfalls ungelöst.
+- Beobachtungspunkte für die kommenden Wochen: Entwicklung von Search- und Werbeeinnahmen angesichts des zuletzt verlangsamten Search-Wachstums, Fortschritt bei Capex und Free-Cashflow-Belastung, Ausgang der neuen Bundesstaaten-Klage sowie des FTC-Vergleichs, und der für Anfang 2027 erwartete Q4/FY2026-Zahlenausweis.
 
 ## Quellen
-- [Kalshi – Google Markt zu FTC-Vergleich und AI-Ultra-Abonnements](https://kalshi.com/markets/kxgooglrev)
-- [Fast Company – Alphabet-Nachrichten](https://www.fastcompany.com/section/alphabet)
-- [Bloomberg – Google-Nachrichtenübersicht](https://bloomberg.com/latest/google)
-- [The Register – Google bricht Rekord für größte DMA-Geldbuße Europas](https://www.theregister.com/tag/alphabet)
+- [Reuters via Kalshi – Google FTC-Vergleich und AI-Ultra-Abonnements](https://kalshi.com/markets/kxgooglrev)
+- [Kalkine – Alphabet faces regulatory settlement scrutiny while expanding its Gemini AI offering](https://kalkine.co.uk/news/general-news/alphabet-faces-regulatory-settlement-scrutiny-while-expanding-its-gemini-ai-offering)
+- [Kalkine – Alphabet's Gemini update and AI agent opportunity](https://kalkine.co.uk/news/general-news/alphabets-gemini-update-and-ai-agent-opportunity-put-google-in-the-spotlight)
+- [finanzen.at – Google to launch Gemini Helium, replacing Gemini 4 Hydrogen](https://www.finanzen.at/nachrichten/aktien/google-to-launch-gemini-helium-replacing-gemini-4-hydrogen-1036849700)
 - [Google Cloud Press Corner – Press Releases](https://www.googlecloudpresscorner.com/press-releases?hl=in&l=50)
-- [Alphabet Investor Relations – Announces Agreement to Acquire Intersect (abc.xyz)](https://abc.xyz/investor/news/news-details/2025/Alphabet-Announces-Agreement-to-Acquire-Intersect-to-Advance-U-S--Energy-Innovation-2025-DVIuVDM9wW/)
+- [Alphabet Investor Relations – SEC 8-K Q3 2026 Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm)
 - [9to5Google – Alphabet Q3 2026 earnings](https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/)
-- [9to5Google – Alphabet Q2 2026 earnings](https://9to5google.com/2026/07/22/alphabet-q2-2026-earnings)
-- [9to5Google – Alphabet Q1 2026 earnings](https://9to5google.com/2026/04/29/alphabet-q1-2026-earnings/)
-- [Yahoo Finance – Alphabet Q1 earnings call highlights](https://finance.yahoo.com/markets/stocks/articles/alphabet-q1-earnings-call-highlights-232330137.html)
-- [Fortune – Google CEO Sundar Pichai says AI spending still makes sense despite bubble fears](https://fortune.com/2026/02/19/google-ceo-sundar-pichai-says-ai-spending-still-makes-sense-despite-bubble-fears/)
-- [ppc.land – Sundar Pichai's candid take on AI, search latency, and Google's $180bn bet](https://ppc.land/sundar-pichais-candid-take-on-ai-search-latency-and-googles-180bn-bet/)
-- [FourWeekMBA – Alphabet Spent ~$33.7 Billion on Acquisitions in H1 2026](https://fourweekmba.com/ai-alphabet-h1-2026-acquisition-spend-wiz-enterprise-cloud-moat/)
-- [PrivSource – Alphabet (Google) Plans Up to $40B Investment in Anthropic](https://www.privsource.com/acquisitions/deal/alphabet-google-plans-up-to-40b-investment-in-anthropic-ane_5ZSEkD)
+- [TechPowerUp – Alphabet announces Q3 2026 results, revenue at USD 127.6 billion](https://www.techpowerup.com/354262/alphabet-announces-q3-2026-results-revenue-at-usd-127-6-billion)
+- [NY1/AP – Google misses revenue expectations, Alphabet stock sinks](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/28/google-misses-revenue-expectations-alphabet-stock-sinks-in-early-after-hours-trading)
+- [ppc.land – Google search sales gain just $79M on Q2 as query growth hits five-year high](https://ppc.land/google-search-sales-gain-just-79m-on-q2-as-query-growth-hits-5-year-high/)
+- [Fortune – Google CEO Sundar Pichai says AI spending still makes sense despite bubble fears](https://dc.fortune.com/2026/02/19/google-ceo-sundar-pichai-says-ai-spending-still-makes-sense-despite-bubble-fears/)
+- [Pulse – Sundar Pichai Marks 10-Year Google Tenure with Candid AI Leadership Interview](https://www.pulse.bot/ceo-pulse/news/sundar-pichai-marks-10year-google-tenure-with-candid-ai-leadership-interview-c11a3a3c-fc5e-4e3d-afdd-65e94e958c3e/)
+- [FourWeekMBA – Alphabet spent ~$33.7 billion on acquisitions in H1 2026](https://fourweekmba.com/ai-alphabet-h1-2026-acquisition-spend-wiz-enterprise-cloud-moat/)
+- [PrivSource – Alphabet (Google) plans up to $40B investment in Anthropic](https://www.privsource.com/acquisitions/deal/alphabet-google-plans-up-to-40b-investment-in-anthropic-ane_5ZSEkD)
 - [Dealroom – Alphabet/Google company profile](https://dealroom.co/companies/alphabet-google/)
+- [Alphabet Investor Relations – Announces Agreement to Acquire Intersect (abc.xyz)](https://abc.xyz/investor/news/news-details/2025/Alphabet-Announces-Agreement-to-Acquire-Intersect-to-Advance-U-S--Energy-Innovation-2025-DVIuVDM9wW/)
