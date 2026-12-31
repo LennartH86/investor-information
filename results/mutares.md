@@ -1,57 +1,56 @@
-# Mutares (MUX)
-_Aktualisiert: 27.12.2026 | Zeitraum: 20.12.2026 – 27.12.2026_
+# Mutares (MUX.DE)
+_Aktualisiert: 31.12.2026 | Zeitraum: 24.12.2026 – 31.12.2026_
 
 ## Portfolio-Analyse
 - **Position:** 88 Aktien
 - **Kaufkurs (Ø):** 26,41 EUR
-- **Aktueller Kurs:** 28,35 EUR
-- **Marktwert:** 2494,80 EUR
-- **Unrealisierter G/V:** +150,29 EUR (+6,41%)
-- **Portfolioanteil:** 1,37%
+- **Aktueller Kurs:** 29,35 EUR
+- **Marktwert:** 2582,80 EUR
+- **Unrealisierter G/V:** 238,29 EUR (10,16%)
+- **Portfolioanteil:** 1,27%
 - **Dividenden erhalten:** 129,58 EUR
-- **Bewertung:** Der Kurs hat sich gegenüber der Vorwoche (28,20 EUR) nochmals leicht verbessert auf 28,35 EUR; die Position liegt damit mit +6,41% deutlich über dem Einstandskurs von 26,41 EUR. Die 2026 gezahlte Dividende von 2,00 EUR je Aktie entspricht beim aktuellen Kurs einer rechnerischen Rendite von rund 7,1%, was im Branchenvergleich weiterhin attraktiv ist. Die abgeschlossene Anleihe-Refinanzierung (Aufstockung 2024/2029, vorzeitige Rückzahlung der Anleihe 2023/2027 zum 28.12.2026) sowie mehrere weitere Portfolio-Exits (Nord Gas Solutions, Lapeyre, indische Autoteile-Einheit, Cimos) stärken die Monetarisierungsbilanz und die Bilanzstruktur zum Jahreswechsel. Das schwächere Holding-Nettoergebnis für die ersten neun Monate 2026 (33 Mio. EUR vs. 84 Mio. EUR im Vorjahr) bleibt jedoch ein Unsicherheitsfaktor für die Zielerreichung. Halten bleibt die passende Einschätzung; ein Aufstocken könnte nach Veröffentlichung der Jahreszahlen 2026 (voraussichtlich Frühjahr 2027) erneut geprüft werden.
+- **Bewertung:** Der Kurs ist gegenüber der Vorwoche (28,35 EUR) weiter auf 29,35 EUR gestiegen; die Position liegt damit zum Jahresende mit +10,16% deutlich über dem Einstandskurs von 26,41 EUR. Die 2026 gezahlte Dividende von 2,00 EUR je Aktie entspricht beim aktuellen Kurs einer rechnerischen Rendite von rund 6,8% – weiterhin attraktiv, aber durch den Kursanstieg etwas geringer als in der Vorwoche. Zum 28.12.2026 wurde die Refinanzierung planmäßig abgeschlossen (vorzeitige Rückzahlung der Anleihe 2023/2027), und mit der nun offiziell bestätigten Veräußerung von SFC India (Sealings & Fluids) sowie Berichten über eine Bündelung von Steinmüller mit Sofinter setzt Mutares seine Exit-/Portfoliostraffungsstrategie zum Jahreswechsel konsequent fort. Das schwächere Holding-Nettoergebnis für die ersten neun Monate 2026 (33 Mio. EUR vs. 84 Mio. EUR im Vorjahr) bleibt der zentrale Unsicherheitsfaktor für die Zielerreichung der FY2026-Guidance. Halten bleibt angesichts der soliden Kursentwicklung und der bereinigten Bilanzstruktur die passende Einschätzung; eine Neubewertung (ggf. Aufstocken) erscheint erst nach Veröffentlichung der Jahreszahlen 2026 (voraussichtlich Frühjahr 2027) sinnvoll.
 
 ## Aktuelle Meldungen
-- Am 03.12.2026 verkaufte die mittelbare Mutares-Tochter mutares Holding-99 GmbH 25.000.000 bestehende Aktien von Nord Gas Solutions im Vorfeld der geplanten Notierung an der Euronext Growth Oslo (Ticker "NGS") um den 09.12.2026; Mutares hält Berichten zufolge weiterhin rund 76% an Nord Gas Solutions.
-- Am 09.12.2026 meldete Mutares die erfolgreiche Aufstockung der variabel verzinsten Anleihe 2024/2029 um 165 Mio. EUR; rund 45% der Anleihe 2023/2027 wurden getauscht, die verbleibenden Schuldverschreibungen werden mit Wirkung zum 28.12.2026 vorzeitig zurückgezahlt.
-- Laut einem Bericht von Dealroom vom 17.12.2026 hat Mutares den Verkauf einer indischen Autoteile-Einheit für rund 45 Mio. USD angekündigt; der Abschluss wird für Q1 2027 erwartet, vorbehaltlich üblicher Vollzugsbedingungen. Eine offizielle Bestätigung über die eigene Mutares-Newsroom ließ sich nicht sicher verifizieren.
-- Bereits Ende November (26.11.2026) wurde der Verkauf der Mehrheitsbeteiligung an der Lapeyre Group an ein von italienischen Unternehmern unterstütztes Investmentvehikel abgeschlossen.
-- Berichten zufolge (Börse Express) wurde zudem der Verkauf von Cimos an Vero Automotive vermeldet; ein genaues Datum innerhalb des aktuellen Berichtszeitraums ließ sich nicht eindeutig verifizieren.
-- Mutares reduzierte laut Berichten Mitte Dezember seinen Anteil an der börsennotierten Terranor Group auf 57%, mit Brutto-Erlösen von rund 6 Mio. EUR.
-- Die Veräußerung der Feuerwehr-Sparte von Magirus an Morita wird laut Berichterstattung weiterhin bis Ende Q4 2026 erwartet, vorbehaltlich üblicher Vollzugsbedingungen und regulatorischer Freigaben.
+- Die Anleihe 2023/2027 wurde zum 28.12.2026 wie angekündigt vorzeitig zurückgezahlt; zusammen mit der bereits Anfang Dezember abgeschlossenen Aufstockung der Anleihe 2024/2029 um 165 Mio. EUR ist die Refinanzierung damit zum Jahresende vollständig abgeschlossen.
+- Mutares hat den zuvor nur über Dealroom kolportierten Verkauf einer indischen Einheit nun offiziell bestätigt: Am 17.12.2026 wurde eine Vereinbarung zum Verkauf von SFC India Sealings Private Limited und SFC India Fluids Private Limited an einen strategischen Käufer unterzeichnet.
+- Laut Berichterstattung von Börse Express bündelt Mutares sein Steinmüller-Geschäft mit Sofinter; ein genaues Veröffentlichungsdatum innerhalb des Berichtszeitraums (24.–31.12.2026) ließ sich nicht mit letzter Sicherheit verifizieren, der Artikel deutet aber auf eine aktuelle Meldung zum Jahresende hin.
+- Weiterhin in der Berichterstattung präsent, aber zeitlich nicht eindeutig auf den aktuellen Zeitraum einzugrenzen: der bereits in der Vorwoche vermeldete Verkauf von Cimos an Vero Automotive sowie der Verkauf von NEM Energy an Hyundai.
+- Keine neue, im Berichtszeitraum datierte Pressemitteilung zur Magirus-Transaktion (Verkauf der Feuerwehr-Sparte an Morita) gefunden; der Abschluss wurde zuvor bis Ende Q4 2026 erwartet.
 
 ## Management
-- CEO Robin Laik (Mitgründer, CEO seit Februar 2008) bleibt für Strategie, Unternehmensentwicklung und Investor Relations verantwortlich. Für den aktuellen Berichtszeitraum (20.–27.12.2026) wurde kein neues, eindeutig datiertes Interview mit ihm gefunden; ein Edison-Group-Videointerview ("Vantage: Turnaround titan") sowie ein Interview mit Unternehmeredition ("Wir wollen sehr breit aufgestellt sein") liegen ohne verifizierbares Veröffentlichungsdatum 2026 vor.
-- CIO Johannes Laumann äußerte sich im Jahresverlauf 2026 wiederholt (u.a. Edison Group) zur US-Expansion, zum SABIC-Deal und zu weiteren geplanten Stake-Verkäufen; ein neues Interview aus dem aktuellen Berichtszeitraum wurde nicht gefunden.
+- CEO Robin Laik (Mitgründer, CEO seit Februar 2008) bleibt unverändert für Strategie, Unternehmensentwicklung und Investor Relations verantwortlich. Für den aktuellen Berichtszeitraum (24.–31.12.2026) wurde kein neues, eindeutig datiertes Interview mit ihm gefunden.
+- CIO Johannes Laumann äußerte sich im Jahresverlauf 2026 wiederholt (u.a. DER AKTIONÄR im Juni, Edison Group) zu Exits, der US-Expansion und dem SABIC-Deal; ein neues Interview aus dem aktuellen Berichtszeitraum wurde nicht gefunden.
 - Das Executive Board besteht unverändert aus Robin Laik (CEO), Mark Friedrich (CFO), Johannes Laumann (CIO) und Dr. Lennart Schley (COO). Keine Hinweise auf personelle Veränderungen im Berichtszeitraum.
 
 ## Finanzielles
 - Konzernumsatz 9M 2026: 5,4 Mrd. EUR (Vorjahr 4,7 Mrd. EUR), getrieben vor allem durch Akquisitionen (Veröffentlichung 12.11.2026).
 - Holding-Nettoergebnis 9M 2026: ca. 33 Mio. EUR, deutlich unter dem Vorjahreswert von ca. 84 Mio. EUR.
-- Q1 2026 (zur Einordnung): Konzernumsatz 1.678,7 Mio. EUR (Vorjahr 1.526,2 Mio. EUR); Holding-Nettoergebnis -0,9 Mio. EUR (Vorjahr +29,5 Mio. EUR, begünstigt durch Teil-Exit bei Steyr Motors); bereinigtes EBITDA 11,1 Mio. EUR (Vorjahr -30,1 Mio. EUR).
+- H1 2026 (zur Einordnung): Konzernumsatz +9% auf 3,4 Mrd. EUR; bereinigtes EBITDA drehte ins Plus, FY2026-Guidance wurde bestätigt.
 - FY2026-Guidance (weiterhin bestätigt): Konzernumsatz 7,9–9,1 Mrd. EUR; Holding-Nettoergebnis 165–200 Mio. EUR.
-- Dividende: Hauptversammlung 2026 billigte 2,00 EUR je Aktie; bei aktuellem Kurs (28,35 EUR) entspricht das einer rechnerischen Dividendenrendite von rund 7,1%.
-- Refinanzierung abgeschlossen: Aufstockung der Anleihe 2024/2029 um 165 Mio. EUR (09.12.2026), vorzeitige Rückzahlung der Anleihe 2023/2027 zum 28.12.2026 – die zuvor offene Refinanzierungsfrage ist damit geklärt.
-- Mehrere Exit-Erlöse stärken die Monetarisierungsbilanz zum Jahresende: Nord-Gas-Solutions-Platzierung (03.12.2026), Terranor-Anteilsreduzierung (~6 Mio. EUR Brutto-Erlös) sowie die berichteten Verkäufe von Lapeyre Group und der indischen Autoteile-Einheit (~45 Mio. USD).
+- Dividende: Hauptversammlung 2026 billigte 2,00 EUR je Aktie; bei aktuellem Kurs (29,35 EUR) entspricht das einer rechnerischen Dividendenrendite von rund 6,8%.
+- Refinanzierung zum Jahresende vollständig abgeschlossen: Aufstockung der Anleihe 2024/2029 um 165 Mio. EUR (09.12.2026) sowie planmäßige vorzeitige Rückzahlung der Anleihe 2023/2027 zum 28.12.2026.
+- Weitere Monetarisierung zum Jahresende: offiziell bestätigter SFC-India-Verkauf (17.12.2026) ergänzt die bereits in der Vorwoche vermeldeten Exits (Nord Gas Solutions, Lapeyre Group, Terranor-Anteilsreduzierung).
 
 ## Strategie & Ausblick
-- Fortgesetzte Exit-/Harvesting-Strategie reifer Portfoliounternehmen zum Jahresende: Teil-Monetarisierung von Nord Gas Solutions, Verkauf der Mehrheitsbeteiligung an Lapeyre Group, berichteter Verkauf einer indischen Autoteile-Einheit sowie die Reduzierung des Terranor-Anteils auf 57%.
-- Parallel weiterhin aktive Akquisitionsstrategie 2026: SABIC Engineering Thermoplastics (größter Deal der Firmengeschichte, rund 2,5 Mrd. USD Umsatzbasis, Aufbau des neuen Segments Chemicals & Materials, Abschluss Anfang August 2026), TREPEL/MAFI (Abschluss September 2026, Segment Infrastructure & Defense), Synthomer-Acrylatgeschäft (EU-Freigabe erteilt), HARO-Flooring, AmeriTerpenes (USA) sowie Greer Steel.
-- Erfolgreicher Abschluss der Anleihe-Refinanzierung (Aufstockung 2024/2029, Ablösung 2023/2027 zum 28.12.2026) stärkt die Bilanzstruktur und reduziert kurzfristige Finanzierungsrisiken zum Jahreswechsel.
-- Strategischer Ausbau der US-Präsenz sowie der Segmente Chemicals & Materials und Infrastructure & Defense bleibt unverändert zentraler Wachstumspfad; die Veräußerung von Magirus an Morita soll bis Ende Q4 2026 abgeschlossen werden.
-- Management bestätigt weiterhin Jahresprognose (Umsatz 7,9–9,1 Mrd. EUR, Holding-Nettoergebnis 165–200 Mio. EUR) trotz rückläufigem Neunmonatsergebnis; die nächste wichtige Wegmarke ist die Veröffentlichung der Jahreszahlen 2026, voraussichtlich im Frühjahr 2027.
+- Fortgesetzte Exit-/Harvesting- und Portfoliostraffungsstrategie zum Jahresende: offiziell bestätigter Verkauf von SFC India, berichtete Bündelung von Steinmüller mit Sofinter sowie die bereits zuvor vermeldeten Exits (Nord Gas Solutions, Lapeyre, Terranor, Cimos, NEM Energy).
+- Parallel weiterhin aktive Akquisitionsstrategie 2026: SABIC Engineering Thermoplastics (größter Deal der Firmengeschichte, rund 2,5 Mrd. USD Umsatzbasis), TREPEL/MAFI, Synthomer-Acrylatgeschäft, HARO-Flooring, AmeriTerpenes und Greer Steel bleiben die zentralen Bausteine des 2026er-Wachstumspfads.
+- Mit Abschluss der Anleihe-Refinanzierung zum 28.12.2026 (Aufstockung 2024/2029, Ablösung 2023/2027) ist die Bilanzstruktur zum Jahreswechsel gestärkt und kurzfristige Finanzierungsrisiken sind reduziert.
+- Strategischer Ausbau der US-Präsenz sowie der Segmente Chemicals & Materials und Infrastructure & Defense bleibt unverändert zentraler Wachstumspfad.
+- Management bestätigt weiterhin die Jahresprognose (Umsatz 7,9–9,1 Mrd. EUR, Holding-Nettoergebnis 165–200 Mio. EUR) trotz rückläufigem Neunmonatsergebnis; nächste wichtige Wegmarke ist die Veröffentlichung der Jahreszahlen 2026, voraussichtlich im Frühjahr 2027.
 
 ## Quellen
 - [Mutares News-Übersicht](https://mutares.com/en/news)
 - [Mutares Pressemitteilungen](https://mutares.com/en/category/press-releases)
-- [Mutares, DE000A2NB650 – Stock completes EUR 165 million bond refinancing (ad-hoc-news.de)](https://www.ad-hoc-news.de/boerse/news/corporate-news/mutares-stock-completes-eur-165-million-bond-refinancing/70669205)
 - [Mutares exits Indian auto parts unit in $45m sale, keeps 76% of Nord Gas (Dealroom)](https://dealroom.co/news/183830-mutares-exits-indian-auto-parts-unit-in-45m-sale-keeps-76-of-nord-gas/)
+- [comdirect: Mutares-Nachricht zu Nord Gas Solutions / SFC India](https://www.comdirect.de/inf/old/news/detail.html?ID_NEWS=1170474146)
+- [Mutares, DE000A2NB650 – Stock completes EUR 165 million bond refinancing (ad-hoc-news.de)](https://www.ad-hoc-news.de/boerse/news/corporate-news/mutares-stock-completes-eur-165-million-bond-refinancing/70669205)
+- [Mutares Aktie: Steinmüller mit Sofinter bündeln (Börse Express)](https://www.boerse-express.com/news/articles/mutares-aktie-steinmueller-mit-sofinter-buendeln-949677)
 - [Mutares Aktie: Cimos an Vero Automotive verkauft (Börse Express)](https://www.boerse-express.com/news/articles/mutares-aktie-cimos-an-vero-automotive-verkauft-948332)
-- [Mutares Aktie: Doppelschlag zum Jahresende (Börse Express)](https://www.boerse-express.com/news/articles/mutares-aktie-doppelschlag-zum-jahresende-853320)
+- [Mutares Aktie: NEM Energy an Hyundai verkauft (Börse Express)](https://www.boerse-express.com/news/articles/mutares-aktie-nem-energy-an-hyundai-verkauft-946376)
+- [Mutares Aktie: 3,4 Milliarden Euro Umsatz in H1 (Börse Express)](https://www.boerse-express.com/news/articles/mutares-aktie-34-milliarden-euro-umsatz-in-h1-946604)
 - [EQS-News: Mutares advances growth and portfolio transformation in the first nine months of 2026 (Deutsche Börse)](https://live.deutsche-boerse.com/nachrichten/EQS-News-Mutares-advances-growth-and-portfolio-transformation-in-the-first-nine-months-of-2026-record-acquisition-dynamic-exit-activity-with-strong-outlook-and-guidance-confirmed-04c87e1c-d4b3-4985-aebc-90bbf0d48f97)
 - [Mutares Aktie: Holdinggewinn bricht auf 33 Millionen ein (Finanztrends)](https://www.finanztrends.de/news/mutares-aktie-holdinggewinn-bricht-auf-33-millionen-ein/)
 - [EQS-News: Mutares reports Group revenues of EUR 1,678.7 million for the first quarter of 2026 (Deutsche Börse)](https://live.deutsche-boerse.com/nachrichten/EQS-News-Mutares-reports-Group-revenues-of-EUR-16787-million-for-the-first-quarter-of-2026--Exit-transactions-signed-in-the-first-quarter-reflect-strong-harvesting-momentum-4dce3905-4c77-4023-8631-6cb82a5c9424)
-- [Mutares Aktie: EU genehmigt Synthomer-Übernahme (Börse Express)](https://www.boerse-express.com/news/articles/mutares-aktie-eu-genehmigt-synthomer-uebernahme-944671)
-- [Mutares Aktie: Morita kauft das Feuerwehrgeschäft von Magirus (trading-treff.de)](https://trading-treff.de/trading/mutares-aktie-morita-kauft-das-feuerwehrgeschaeft-von-magirus)
-- [Vantage: Turnaround titan – learning about Mutares's success and ambitions with CEO Robin Laik (Edison Group)](https://edisongroup.com/edison-tv/vantage-turnaround-titan-learning-about-mutaress-success-and-ambitions-with-ceo-robin-laik/33403)
+- ["Wir haben eine große Visibilität in den USA bekommen" – Interview CIO Johannes Laumann (Unternehmeredition)](https://www.unternehmeredition.de/wir-haben-eine-grosse-visibilitaet-in-den-usa-bekommen/)
 - [Robin Laik – Executive Board (Mutares)](https://mutares.com/en/mitarbeiter/robin-laik/)
