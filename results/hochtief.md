@@ -1,24 +1,23 @@
 # Hochtief (HOT.DE)
-_Aktualisiert: 29.12.2026 | Zeitraum: 22.12.2026 – 29.12.2026_
+_Aktualisiert: 02.01.2027 | Zeitraum: 26.12.2026 – 02.01.2027_
 
 ## Portfolio-Analyse
 - **Position:** 18 Aktien
 - **Kaufkurs (Ø):** 62,48 EUR
-- **Aktueller Kurs:** 358,20 EUR
-- **Marktwert:** 6.447,60 EUR
-- **Unrealisierter G/V:** +5.312,04 EUR (+467,79%)
-- **Portfolioanteil:** 3,17%
+- **Aktueller Kurs:** 350,63 EUR
+- **Marktwert:** 6.311,33 EUR
+- **Unrealisierter G/V:** +5.175,77 EUR (+455,79%)
+- **Portfolioanteil:** 3,11%
 - **Dividenden erhalten:** 719,00 EUR
-- **Bewertung:** Der Kurs hat sich in der Berichtswoche weiter stabilisiert und liegt mit 358,20 EUR am oberen Rand der Dezember-Spanne (345–360 EUR), aber weiterhin rund 35% unter dem Rekordhoch von 554 EUR (Mai 2026). Die Analystenmeinungen sind gemischt: Barclays ("Equal Weight", Kursziel 378 EUR, 8.12.), Deutsche Bank ("Hold", Kursziel 386 EUR, 14.12.) und Oddo BHF ("Outperform", Kursziel 458 EUR, 25.11.) signalisieren insgesamt nur noch begrenztes bis moderates Aufwärtspotenzial auf aktuellem Niveau. Operativ bleibt die Lage mit Rekord-Auftragsbestand (90 Mrd. EUR) und angehobener Gewinnprognose solide. Angesichts des außergewöhnlichen Gesamtgewinns (unrealisiert +467,79% zzgl. bereits realisierter +4.938,27 EUR) und der weiterhin ungeklärten ACS-Übernahmespekulation erscheint eine Teilgewinnmitnahme zur Risikoreduktion weiterhin sinnvoll, während der Rest der Position angesichts der robusten operativen Entwicklung gehalten werden kann.
+- **Bewertung:** Der Kurs hat sich zum Jahreswechsel leicht von den Dezember-Hochs zurückgebildet, bleibt aber weiterhin deutlich unter dem Rekordhoch von 554 EUR (Mai 2026). Es liegen weiterhin keine neuen Quartalszahlen vor (nächster Termin: Jahresergebnis 2026 voraussichtlich 23./25. Februar 2027), sodass sich die fundamentale Einschätzung gegenüber der Vorwoche nicht verändert hat: Rekord-Auftragsbestand von 90 Mrd. EUR und angehobene Gewinnprognose sprechen für eine solide operative Basis. Angesichts des außergewöhnlichen Gesamtgewinns (unrealisiert +455,79% zzgl. bereits realisierter +4.938,27 EUR) und der weiterhin ungeklärten ACS-Übernahmespekulation bleibt eine Teilgewinnmitnahme zur Risikoreduktion sinnvoll, während der Rest der Position angesichts der robusten operativen Entwicklung gehalten werden kann.
 
 ## Aktuelle Meldungen
-- Keine offizielle Hochtief-Pressemitteilung mit Datum im Dezember 2026 gefunden; letzte bestätigte Unternehmensmeldung bleibt der Neun-Monats-Zwischenbericht vom 5. November 2026.
-- Der Aktienkurs bewegte sich in der Berichtswoche weiter in der Spanne 345–360 EUR; zum 29.12.2026 werden rund 358,20 EUR notiert (Portfolio-Daten).
-- Deutsche Bank stufte die Aktie am 14. Dezember 2026 mit "Hold" und Kursziel 386 EUR ein.
-- Barclays hatte die Coverage bereits am 8. Dezember 2026 mit "Equal Weight" und Kursziel 378 EUR wieder aufgenommen; Oddo BHF bewertete die Aktie am 25. November 2026 mit "Outperform" und Kursziel 458 EUR.
+- Keine neue offizielle Hochtief-Pressemitteilung im Berichtszeitraum (26.12.2026–02.01.2027) gefunden; letzte bestätigte Unternehmensmeldung bleibt der Neun-Monats-Zwischenbericht vom 5. November 2026.
+- Der Aktienkurs bewegte sich zum Jahreswechsel bei rund 350,63 EUR, leicht unterhalb der Dezember-Spanne von 345–360 EUR (Portfolio-Daten).
+- Analystenmeinungen von Mitte Dezember 2026 weiterhin aktuellste Einschätzungen: Barclays ("Equal Weight", Kursziel 378 EUR, 8.12.), Deutsche Bank ("Hold", Kursziel 386 EUR, 14.12.), Oddo BHF ("Outperform", Kursziel 458 EUR, 25.11.).
 - Weiterhin keine Bestätigung oder Dementi-Aktualisierung zu einer möglichen Komplettübernahme/Fusion durch Mutterkonzern ACS (ursprüngliche Bloomberg-Meldung vom 6. November 2026, von ACS dementiert); ACS hält gut 75% der Hochtief-Aktien.
-- Hochtief, Turner Construction und Hyundai Engineering & Construction haben laut kapitalmarktexperten.de eine nicht-exklusive Absichtserklärung (Memorandum of Understanding) im Nuklear-/Infrastrukturbereich unterzeichnet ("Atom-Allianz"); genaues Datum und Details weiterhin nicht vollständig verifizierbar.
-- Nächster Termin: Geschäftszahlen für das Gesamtjahr 2026 werden für den 23. Februar 2027 erwartet.
+- Hochtief, Turner Construction und Hyundai Engineering & Construction sollen laut kapitalmarktexperten.de eine nicht-exklusive Absichtserklärung (Memorandum of Understanding) im Nuklear-/Infrastrukturbereich unterzeichnet haben ("Atom-Allianz"); Details weiterhin nicht vollständig verifizierbar.
+- Nächster Termin: Geschäftszahlen für das Gesamtjahr 2026 werden je nach Quelle für den 23. oder 25. Februar 2027 erwartet.
 
 ## Management
 - Konzern-CEO ist weiterhin Juan Santamaría (seit Juli 2022).
@@ -30,7 +29,8 @@ _Aktualisiert: 29.12.2026 | Zeitraum: 22.12.2026 – 29.12.2026_
 - Q3 2026 (isoliert): Umsatz +22,3% auf 11,9 Mrd. EUR; operativer Konzerngewinn +48,8% auf 271,9 Mio. EUR.
 - Rekord-Auftragsbestand von 90 Mrd. EUR zum Ende September 2026; Rechenzentren machen laut Berichten rund 28% des Auftragsbestands aus.
 - Prognose für operativen Konzerngewinn 2026 bestätigt bei 1.025–1.100 Mio. EUR (ca. 30–40% Wachstum ggü. Vorjahr).
-- Nächster Berichtstermin: Jahresergebnis 2026 am 23. Februar 2027.
+- Analystenschätzungen für 2027 (laut kapitalmarktexperten.de): Umsatz ca. 49,6 Mrd. EUR, Nettoertrag ca. 1,41 Mrd. EUR (Schätzungen, keine Unternehmensziele).
+- Nächster Berichtstermin: Jahresergebnis 2026 voraussichtlich 23./25. Februar 2027 (Quellenangaben uneinheitlich).
 - Hinweis: Angaben stammen teils aus Finanzportalen/Agenturmeldungen und nicht ausschließlich aus Originalquellen von Hochtief; Begrifflichkeiten (operativer Nettogewinn/Konzerngewinn) sind nicht vollständig deckungsgleich und sollten vor Investitionsentscheidungen gegengeprüft werden.
 
 ## Strategie & Ausblick
@@ -42,6 +42,8 @@ _Aktualisiert: 29.12.2026 | Zeitraum: 22.12.2026 – 29.12.2026_
 - Bewertungszweifel am KI-/Rechenzentrumssektor könnten den Kurs weiterhin belasten, auch wenn die operative Entwicklung bislang robust bleibt (Kurs rund 35% unter Rekordhoch von 554 EUR, Mai 2026).
 
 ## Quellen
+- [Hochtief Aktie: Bilanz zeigt, wo der Gewinn landet (kapitalmarktexperten.de)](https://www.kapitalmarktexperten.de/hochtief-aktie-bilanz-zeigt-wo-der-gewinn-landet/)
+- [HOCHTIEF (HOT) Q4 2026 earnings date (Quartr)](https://quartr.com/companies/hochtief_4764)
 - [hochtief news aktuell](https://aktiencheck.de/artikel/hochtief-news-aktuell)
 - [warum steigt hochtief aktie heute 17. Dezember 2026](https://aktiencheck.de/artikel/warum-steigt-hochtief-aktie-heute-17-dezember-2026)
 - [Hochtief wächst im Sog des Rechenzentrum-Booms rasant (cash.ch)](https://www.cash.ch/news/top-news/hochtief-wachst-im-sog-des-rechencenter-booms-rasant-982879)
