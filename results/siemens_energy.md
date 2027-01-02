@@ -1,59 +1,56 @@
 # Siemens Energy (ENR.DE)
-_Aktualisiert: 29.12.2026 | Zeitraum: 22.12.2026 – 29.12.2026_
+_Aktualisiert: 02.01.2027 | Zeitraum: 26.12.2026 – 02.01.2027_
 
 ## Portfolio-Analyse
 - **Position:** 18 Aktien
 - **Kaufkurs (Ø):** 146,67 EUR
-- **Aktueller Kurs:** 137,04 EUR
-- **Marktwert:** 2.466,72 EUR
-- **Unrealisierter G/V:** -230,24 EUR (-8,54%)
-- **Portfolioanteil:** 1,21%
+- **Aktueller Kurs:** 137,51 EUR
+- **Marktwert:** 2.475,12 EUR
+- **Unrealisierter G/V:** -221,84 EUR (-8,23%)
+- **Portfolioanteil:** 1,22%
 - **Dividenden erhalten:** 3,02 EUR
-- **Bewertung:** Der Kurs hat sich weiter erholt (von 134,58 EUR auf 137,04 EUR, +1,8%) und der Abstand zum eigenen Kaufkurs von 146,67 EUR ist auf rund 8,5% geschrumpft. Fundamental bleibt die Lage unverändert stark: Rekord-Geschäftsjahr 2026 mit 44,2 Mrd. EUR Umsatz, Auftragsbestand von 164 Mrd. EUR, ein für GJ 2027 avisiertes Umsatzwachstum von 14 bis 16% sowie ein laufendes Aktienrückkaufprogramm von bis zu 9 Mrd. EUR bis GJ 2030, das in der Berichtswoche weiter fortgesetzt wurde (1.500.061 zurückgekaufte Aktien vom 14.–20.12.2026, kumuliert rund 15,1 Mio. Aktien seit Programmstart). Konkrete KGV-/KBV-Kennzahlen lagen in der Recherche weiterhin nicht vor; angesichts des hohen Auftragsbestands, des fortlaufenden Kapitalrückführungsprogramms und des bereits sehr hohen realisierten Gesamtgewinns (+11.065,45 EUR) erscheint ein Halten bzw. eine selektive Aufstockung bei weiterer Kursschwäche weiterhin sinnvoll.
+- **Bewertung:** Der Kurs hat sich in der Berichtswoche leicht von 137,04 EUR auf 137,51 EUR erhöht (+0,3%), wodurch sich der Abstand zum eigenen Kaufkurs von 146,67 EUR auf -8,23% verringert hat. Fundamental bleibt das Bild konstruktiv: Nach dem Rekordgeschäftsjahr 2026 (Umsatz 44,2 Mrd. EUR) peilt Siemens Energy für GJ 2027 ein vergleichbares Umsatzwachstum von 14 bis 16%, einen Gewinn nach Steuern von rund 5 Mrd. EUR sowie einen Free Cashflow vor Steuern von rund 10 Mrd. EUR an; zudem wurde die erste, rund 2,0 Mrd. EUR schwere Tranche des bis zu 9 Mrd. EUR umfassenden Aktienrückkaufprogramms zum 22.12.2026 erfolgreich abgeschlossen. Konkrete KGV-/KBV-Kennzahlen lagen in der Recherche weiterhin nicht vor; angesichts der soliden operativen Dynamik, des laufenden Kapitalrückführungsprogramms und des bereits sehr hohen realisierten Gesamtgewinns aus früheren Teilverkäufen (+11.065,45 EUR) erscheint ein Halten der Restposition bzw. eine selektive Aufstockung bei weiterer Kursschwäche weiterhin sinnvoll.
 
 ## Aktuelle Meldungen
-- Fortsetzung des Aktienrückkaufprogramms: Zwischen dem 14. und 20.12.2026 wurden 1.500.061 eigene Aktien zu gewichteten Tagesdurchschnittskursen von rund 123–131 EUR zurückgekauft (Pflichtmitteilung vom 21.12.2026).
-- Kumuliert wurden seit Programmstart im September 2026 bis einschließlich 13.12.2026 rund 13,64 Mio. Aktien zurückgekauft; inklusive der jüngsten Tranche ergeben sich daraus rund 15,14 Mio. Aktien insgesamt.
-- Geschäftsbericht für das Geschäftsjahr 2026 (01.10.2025–30.09.2026) wurde am 10.12.2026 veröffentlicht; Umsatz von 44,2 Mrd. EUR bestätigt.
-- Vorbereitung der schrittweisen Einführung einer neuen, eigenständigen Marke „Omterra" für Siemens Energy und Siemens Gamesa dauert weiter an.
-- Keine neuen, über Pflichtmitteilungen zum Aktienrückkauf hinausgehenden Pressemitteilungen in der Berichtswoche 22.–29.12.2026 gefunden; nächster Termin ist das Q1-Ergebnis GJ 2027 am 11.02.2027, gefolgt von der Hauptversammlung am 25.02.2027.
+- Erste Tranche des bis zu 9 Mrd. EUR umfassenden Aktienrückkaufprogramms abgeschlossen: Zwischen dem 24.09. und 22.12.2026 wurden eigene Aktien im Gesamtwert von 1.999.999.925,32 EUR (rund 2,0 Mrd. EUR) erworben, was etwa 1,8% des Grundkapitals entspricht; weitere Tranchen des Gesamtprogramms bis GJ 2030 sind angekündigt.
+- Für den Berichtszeitraum 26.12.2026–02.01.2027 wurde keine eigenständige neue Pressemitteilung von Siemens Energy gefunden; nächster wichtiger Termin ist die Veröffentlichung der Q1-Zahlen GJ 2027 am 11.02.2027, gefolgt von der Hauptversammlung am 25.02.2027.
+- Geschäftsjahr 2026 (abgeschlossen 30.09.2026) bestätigt als Rekordjahr: Umsatz 44,2 Mrd. EUR, Auftragsbestand 164 Mrd. EUR; Q4 allein mit rund 12,83 Mrd. EUR Umsatz (+23% ggü. Vorjahresquartal).
+- Vorbereitung der schrittweisen Einführung der neuen, eigenständigen Marke „Omterra" für Siemens Energy und Siemens Gamesa dauert laut Unternehmensangaben weiter an.
+- Weitere, bereits länger zurückliegende Zukäufe im Netzgeschäft werden im Rahmen der Recherche sichtbar: Übernahme von Euto Energy (Niederlande und Türkei, softwaredefinierte Schaltanlagenlösungen), laut einer Mitteilung vom 21.09.2026; Details zu Kaufpreis und Closing liegen nicht vor.
 
 ## Management
-- CEO Christian Bruch sagte im November 2026 gegenüber Bloomberg Television, er sehe „keine grundsätzliche Änderung" der ursprünglichen Erwartungen zum Nachfragewachstum durch Rechenzentren und Elektrifizierung, warnte aber vor überzogenen Erwartungen beim Tempo des Infrastrukturausbaus.
-- Bereits im August 2026 hatte Bruch betont, KI bleibe ein wichtiges, aber nicht das einzige Treibersegment für den Gasturbinenmarkt; weltweit liefen viele weitere Projekte.
-- Auf der Hauptversammlung 2026 verwies Bruch auf ein globales Stromnachfragewachstum von 3% in 2025 und ein angestrebtes jährliches Wachstum von über 3% bis 2035.
-- Der Aufsichtsrat hatte Bruchs Vertrag bereits im September 2026 bis April 2030 verlängert.
-- Bruch sieht die Nachfrage nach Gasturbinen mindestens bis 2030, möglicherweise bis 2035, auf hohem Niveau anhalten.
+- CEO Christian Bruch bekräftigte zuletzt (Bloomberg Television, November 2026), dass sich an den ursprünglichen Erwartungen zum Nachfragewachstum durch Rechenzentren und Elektrifizierung „keine grundsätzliche Änderung" ergeben habe.
+- Bruch verzichtet laut eigenen Aussagen bewusst auf eine weitere Kapazitätsausweitung bei Gasturbinen, um eine Überkapazität zu vermeiden, und fokussiert sich stattdessen auf Produktivitätssteigerungen an bestehenden Standorten.
+- Aufsichtsratsvorsitzender Joe Kaeser äußerte sich in einem Interview mit der Börsen-Zeitung zu Führungsfragen und Unternehmenskultur bei Siemens Energy.
+- Der Vertrag von CEO Bruch wurde bereits im September 2026 bis April 2030 verlängert.
+- Im Berichtszeitraum wurden keine neuen personellen Veränderungen im Vorstand oder Aufsichtsrat bekannt.
 
 ## Finanzielles
-- GJ 2026 (Gesamtjahr, abgeschlossen 30.09.2026): Umsatz 44,2 Mrd. EUR; Auftragsbestand 164 Mrd. EUR; Auftragseingang +18,8% ggü. GJ 2025.
-- Ausblick GJ 2027: vergleichbares Umsatzwachstum von 14% bis 16% (ohne Währungs- und Portfolioeffekte); mittelfristiges Margenziel von 20 bis 22% bis 2030.
-- Aktienrückkaufprogramm von bis zu 9 Mrd. EUR bis Ende GJ 2030 läuft planmäßig weiter; aktuellster Stand rund 15,1 Mio. zurückgekaufte Aktien seit Programmstart (Stand 20.12.2026).
+- GJ 2026 (Gesamtjahr, abgeschlossen 30.09.2026): Umsatz 44,2 Mrd. EUR; Auftragsbestand 164 Mrd. EUR; Q4 2026 mit rund 12,83 Mrd. EUR Umsatz (+23% ggü. Vorjahr).
+- Ausblick GJ 2027: vergleichbares Umsatzwachstum von 14 bis 16%; Gewinn nach Steuern von rund 5 Mrd. EUR angestrebt; Free Cashflow vor Steuern von rund 10 Mrd. EUR; Gewinnmarge vor Sondereffekten von 14 bis 16% als Zwischenschritt zum mittelfristigen Margenziel von 20 bis 22% bis 2030.
+- Siemens-Gamesa-Ausblick GJ 2027: Umsatzrückgang von 1 bis 3% sowie eine Marge von 0 bis 2% erwartet.
+- Erste Tranche des bis zu 9 Mrd. EUR schweren Aktienrückkaufprogramms mit einem Gesamtvolumen von rund 2,0 Mrd. EUR (1,8% des Grundkapitals) zum 22.12.2026 abgeschlossen.
 - Dividendenvorschlag für GJ 2026 von 2,30 EUR je Aktie, Beschluss durch die Hauptversammlung am 25.02.2027 ausstehend.
-- Quartalsverlauf GJ 2026: Q1 Auftragseingang 17,6 Mrd. EUR (Rekord); Q2 Auftragseingang 17,7 Mrd. EUR, Ausblickserhöhung, Free-Cashflow-Ausblick auf rund 8 Mrd. EUR angehoben; Q3 Nettogewinn 1,188 Mrd. EUR (ggü. 697 Mio. EUR im Vorjahresquartal), Siemens Gamesa erstmals seit Jahren mit positivem Quartalsergebnis.
-- Laut Presseberichten wird für die Sparte „Transformation of Industry" (Dampfturbinengeschäft) weiterhin eine Verselbstständigung bzw. der Verkauf einer Mehrheitsbeteiligung geprüft; als Interessenten galten zuletzt u.a. CVC Capital Partners, EQT, Bain Capital, Brookfield und KKR (unbestätigt).
+- Nächster Berichtstermin: Q1 GJ 2027 am 11.02.2027.
 
 ## Strategie & Ausblick
+- Fortsetzung der Portfoliofokussierung durch Zukäufe im digitalen Netzgeschäft: Camlin Group (Nordirland, Netzüberwachung/Asset-Digitalisierung) sowie Euto Energy (Niederlande/Türkei, softwaredefinierte Schaltanlagenlösungen).
+- Mögliche Verselbstständigung bzw. ein Teilverkauf des Dampfturbinengeschäfts („Transformation of Industry") bleibt laut Presseberichten in Prüfung; als Interessenten galten zuletzt u.a. CVC Capital Partners, EQT, Bain Capital, Brookfield und KKR (unbestätigt).
 - Geplante Einführung der neuen Marke „Omterra" als Zeichen einer strategischen Neuausrichtung von Siemens Energy/Siemens Gamesa; konkretes Einführungsdatum weiterhin offen.
-- Camlin-Group-Übernahme (Juni 2026, Netzüberwachung/Asset-Digitalisierung, Nordirland) zur Stärkung der digitalen Netzsparte bleibt strategischer Baustein.
-- Mögliche Verselbstständigung bzw. ein Teilverkauf des Dampfturbinengeschäfts („Transformation of Industry") im Zuge der weiteren Portfoliofokussierung weiterhin in der Prüfung.
-- Fortlaufendes, auf bis zu 9 Mrd. EUR erhöhtes Aktienrückkaufprogramm bis GJ 2030 signalisiert anhaltendes Vertrauen des Managements in die mittelfristige Cashflow- und Margenentwicklung.
-- Management sieht die Nachfrage nach Gasturbinen, getrieben durch Elektrifizierung und Rechenzentren/KI, bis mindestens 2030 anhaltend hoch.
+- Fortlaufendes, auf bis zu 9 Mrd. EUR ausgelegtes Aktienrückkaufprogramm bis GJ 2030 (erste Tranche von rund 2,0 Mrd. EUR bereits abgeschlossen) signalisiert anhaltendes Vertrauen des Managements in die mittelfristige Cashflow- und Margenentwicklung.
+- Management sieht die Nachfrage nach Gasturbinen, getrieben durch Elektrifizierung und Rechenzentren/KI, mindestens bis 2030 auf hohem Niveau anhalten; bewusster Verzicht auf weitere Kapazitätsausweitung zur Vermeidung von Überkapazitäten.
 
 ## Quellen
-- [Disclosure pursuant to art. 5 para. 1 lit. b, para. 3 of the Regulation (EU) No. 596/2014 (Deutsche Börse, Aktienrückkauf 14.–20.12.2026)](https://live.deutsche-boerse.com/news/Siemens-Energy-AG-Disclosure-pursuant-to-art-5-para-1-lit-b-para-3-of-the-Regulation-EU-no-596-2014-80245dd9-7f83-46e7-b75a-ad94bad74c35)
-- [Pre-announcement of a financial report according to articles 114-117 WpHG](https://live.deutsche-boerse.com/news/Siemens-Energy-AG-Pre-announcement-of-a-financial-report-according-to-articles-114---117-WpHG-425962bf-2a75-4a35-9f71-1ed6888af6d4)
-- [PTA-CMS: Siemens Energy AG – Bekanntmachung nach Art. 5 Abs. 1 lit. b), Abs. 3 der Verordnung (EU) Nr. 596/2014, Erwerb eigener Aktien (finanznachrichten.de)](https://www.finanznachrichten.de/nachrichten-2026-12/70442103-pta-cms-siemens-energy-ag-bekanntmachung-nach-art-5-abs-1-lit-b-abs-3-der-verordnung-eu-nr-596-2014-erwerb-eigener-aktien-13-zwischenm-015.htm)
-- [Bilanzpressekonferenz 2026](https://www.siemens-energy.com/de/de/home/press-releases/bilanzpressekonferenz-2026.html)
-- [Siemens Energy fulfills all commitments and increases mid-term outlook](https://www.siemens-energy.com/global/en/home/press-releases/siemens-energy-fulfills-all-commitments---and-increases-mid-term.html)
+- [Earnings Release Q4 FY 2026: Siemens Energy reports a record year and targets a margin of 20 to 22 percent by 2030 (siemens-energy.com)](https://siemens-energy.com/global/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html)
+- [Siemens Energy Gains On Strong Q4, Positive Outlook, Dividend Hike, €9 Bln Buyback (rttnews.com)](https://www.rttnews.com/story.aspx?Id=3713160)
+- [Announcement according to art. 2 of the Regulation (EC) 2016/1052 – Aktienrückkauf-Gesamtübersicht (Deutsche Börse)](https://live.deutsche-boerse.com/news/Siemens-Energy-AG-Disclosure-pursuant-to-art-5-para-1-lit-b-para-3-of-the-Regulation-EU-no-596-2014-2c4eff6f-4136-4092-9e6b-ea511d961363)
+- [Siemens Energy Aktie: Quartalsgewinn schlägt Erwartungen, Ausblick 2027 setzt hohe Messlatte (goldesel.de)](https://goldesel.de/aktien/news/siemens-energy-aktie-quartalsgewinn-schlagt-erwartungen-ausblick-2027-setzt-hohe-messlatte)
+- [Termine Siemens Energy AG (de.marketscreener.com)](https://de.marketscreener.com/kurs/aktie/SIEMENS-ENERGY-AG-113013151/termine/)
+- [Rödl advises Siemens Energy on the acquisition of Euto Energy in the Netherlands and Turkey (chambers.com)](https://chambers.com/articles/r%C3%B6dl-advises-siemens-energy-on-the-acquisition-of-euto-energy-in-the-netherlands-and-turkey)
+- [Siemens Energy acquisition of Camlin Group (bakermckenzie.com)](https://www.bakermckenzie.com/de/newsroom/2026/06/siemens-energy-acquisition-of-camlin-group)
+- [Siemens Energy acquires Camlin Group (energyglobal.com)](https://www.energyglobal.com/other-renewables/02062026/siemens-energy-acquires-camlin-group/)
+- [Führung funktioniert nicht immer über Basisdemokratie – Gespräch mit Joe Kaeser (boersen-zeitung.de)](https://www.boersen-zeitung.de/unternehmen-branchen/fuehrung-funktioniert-nicht-immer-ueber-basisdemokratie)
 - [Speed to Power: Christian Bruch on Siemens Energy's turnaround (Columbia Energy Exchange)](https://www.energypolicy.columbia.edu/speed-to-power-christian-bruch-on-siemens-energys-turnaround/)
-- [Siemens Energy sees 2030 profit surge on power demand boom (energyconnects.com)](https://www.energyconnects.com/news/gas-lng/2026/november/siemens-energy-sees-2030-profit-surge-on-power-demand-boom/)
-- [Building resilience into the global energy infrastructure (energyconnects.com)](https://www.energyconnects.com/opinion/features/2026/november/building-resilience-into-the-global-energy-infrastructure/)
-- [HV2026 Rede Christian Bruch DE (PDF, siemens-energy.com)](https://assets.siemens-energy.com/dam/f26efbf3-753b-4736-ad13-b3f700cf514e/HV2026_Rede_Christian_Bruch_DE-pdf_Original%20file.pdf)
-- [Supervisory Board extends contract with CEO Christian Bruch](https://www.siemens-energy.com/global/en/home/press-releases/supervisory-board-extends-contract-with-ceo-christian-bruch-.html)
-- [Earnings Release Q3 FY 2026](https://www.siemens-energy.com/de/de/home/press-releases/earnings-release-q3-fy-2026.html)
-- [Earnings Release Q2 FY 2026: Following a strong second quarter, Siemens Energy raises its outlook](https://www.siemens-energy.com/global/en/home/press-releases/earnings-release-q2-fy-2026.html)
-- [Siemens Energy Raises FY2026 Outlook After Record Orders Surge (finance.yahoo.com)](https://finance.yahoo.com/sectors/energy/articles/siemens-energy-raises-fy2026-outlook-065132768.html)
-- [Press Release Camlin Group acquisition (PDF, siemens-energy.com)](https://assets.siemens-energy.com/dam/12e55cbb-d755-499c-a493-b45e007c58cc/Press-Release-Camlin-%28English%29_02062026-pdf_Original%20file.pdf)
-- [Siemens Energy will Transformation of Industry verselbstständigen (vermoegenszentrum.ch)](https://www.vermoegenszentrum.ch/boersen-und-maerkte/news/siemens-energy-will-tranformation-industry-verselbststaendigen)
+- [Siemens Energy CEO sees solid outlook on broad electrification (energynow.com)](https://energynow.com/2026/08/siemens-energy-ceo-sees-solid-outlook-on-broad-electrification/)
+- [Siemens Energy CEO: New spinoff will focus on R&D, service (power-eng.com)](https://www.power-eng.com/gas/siemens-energy-ceo-new-spinoff-will-balance-conventional-power-as-part-of-future-decarbonization/)
 - [Investor Relations – Siemens Energy](https://www.siemens-energy.com/global/en/home/investor-relations.html)
